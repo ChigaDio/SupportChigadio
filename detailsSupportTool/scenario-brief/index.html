@@ -239,7 +239,7 @@ button:disabled{opacity:.45;cursor:not-allowed}
 /* ===== 印刷 (PDFは #pdfarea だけを出力) ===== */
 #pdfarea{display:none}
 @media print{html,body{height:auto!important;overflow:visible!important;background:#fff!important}
- #shell,#sys,#dlg,#toast,#lib,#ex,#bgp{display:none!important}
+ #shell,#sys,#dlg,#toast,#newb,#lib,#ex,#bgp{display:none!important}
  #pdfarea{display:block!important}#pdfarea .pg{box-shadow:none;margin:0!important;transform:none!important;break-after:page}
  #pdfarea>:last-child{break-after:auto}.dpg{break-before:page;padding:18mm;color:#222;background:#fff;font:12px/1.7 sans-serif}.dpg h3{margin:14px 0 6px}}
 /* ===== v3: 印鑑・マーカー・章の操作 ===== */
@@ -328,6 +328,83 @@ body[data-vo="0"] .vo{display:none!important}
 @media(max-width:620px){.dlgb .tb2{min-width:600px}.my-tabs{flex-wrap:nowrap;overflow-x:auto;max-width:100%}.my-tabs button{white-space:nowrap}.top2{flex-wrap:wrap;gap:6px}.top2 button{white-space:nowrap}.top2 .thm{display:none}.top2 [data-a=my] .chip{display:none}}
 .top2 [data-a=my]{display:inline-flex;align-items:center;gap:6px}
 @media(max-width:560px){.my-hero{padding:20px 16px;gap:14px}.my-hero .av{width:62px;height:62px;font-size:28px}.my-hero h2{font-size:24px}.thmopts{gap:6px}.seg button{padding:6px 10px}}
+.t-sel .nq{cursor:pointer;text-decoration:underline dotted #8a8a8a}.t-sel .nq:hover{outline:2px solid var(--b)}
+.qsl{max-height:46vh;overflow:auto;display:grid;align-content:start;border:1px solid var(--rule);border-radius:8px}.qsr{display:flex!important;gap:8px;align-items:baseline;padding:4px 8px;border-bottom:1px solid var(--rule)}.qsr:last-child{border-bottom:0}.qsr .pre{color:var(--mute);font-size:12px;width:9em;flex:none;overflow:hidden;white-space:nowrap;display:flex;justify-content:flex-end}.qsr b{font-weight:500}
+/* ===== v7: TRPG ===== */
+.tr{display:grid;grid-template-columns:200px 1fr;gap:14px;max-width:1500px;margin:0 auto;padding:12px 16px 40px;align-items:start}
+.trn{position:sticky;top:8px;display:flex;flex-direction:column;gap:3px;background:var(--pn);border:1px solid var(--bd);border-radius:12px;padding:8px}
+.trn button{display:flex;align-items:center;gap:8px;text-align:left;border:0;background:none;padding:7px 9px;border-radius:8px;color:var(--tx);cursor:pointer;font-size:13.5px}
+.trn button:hover{background:color-mix(in srgb,var(--b) 10%,transparent)}.trn button.on{background:var(--b);color:#fff}
+.trn button em{margin-left:auto;font-style:normal;font-size:11px;opacity:.7}.trn hr{border:0;border-top:1px solid var(--bd);margin:6px 0;width:100%}
+.trm{min-width:0}.trcol{display:grid;grid-template-columns:260px 1fr;gap:12px;align-items:start}
+.trl{background:var(--pn);border:1px solid var(--bd);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:6px;position:sticky;top:8px;max-height:calc(100vh - 24px);overflow:auto}
+.tli{display:flex;align-items:center;gap:6px;padding:7px 8px;border-radius:8px;cursor:pointer;border:1px solid transparent;flex-wrap:wrap}.tli:hover{background:color-mix(in srgb,var(--b) 8%,transparent)}.tli.on{border-color:var(--b);background:color-mix(in srgb,var(--b) 12%,transparent)}
+.tli .no{font-size:11px;color:var(--mute);min-width:1.4em}.tli .nm{font-weight:600;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tli small{width:100%;color:var(--mute);padding-left:1.9em;font-size:11px}.sdot{width:8px;height:8px;border-radius:50%;flex:none}
+.tre{background:var(--pn);border:1px solid var(--bd);border-radius:12px;padding:14px;min-width:0}.tools{margin-bottom:8px}
+.tg{display:flex;flex-wrap:wrap;gap:10px 12px}.tf{display:flex;flex-direction:column;gap:3px;flex:1 1 100%;min-width:0}.tf.half{flex:1 1 calc(50% - 8px);min-width:200px}
+.tf>span{font-size:12px;color:var(--mute);font-weight:600}.tf input,.tf textarea,.tf select,.rt input,.rt textarea,.rt select{width:100%;box-sizing:border-box;font:inherit;padding:6px 8px;border:1px solid var(--bd);border-radius:7px;background:var(--bg);color:var(--tx)}
+.tf textarea{resize:vertical;line-height:1.6}.nmi{font-size:18px!important;font-weight:700}.tf.sec{background:color-mix(in srgb,#c24848 7%,transparent);border-left:3px solid #c24848;padding:6px 8px;border-radius:6px}
+.gmb{font-style:normal;font-size:10px;background:#c24848;color:#fff;border-radius:4px;padding:0 5px;margin-left:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0}.rc{display:inline-flex;align-items:center;gap:6px;background:color-mix(in srgb,var(--b) 14%,transparent);border-radius:999px;padding:3px 10px;font-size:12.5px;cursor:pointer}.rc.bad{background:#c2484833}.rc b{cursor:pointer;opacity:.6}.rc b:hover{opacity:1}
+.rt{width:100%;border-collapse:collapse}.rt th{font-size:11px;color:var(--mute);text-align:left;padding:2px 4px}.rt td{padding:2px 3px;vertical-align:top}.rt td.rb{white-space:nowrap;width:1%}.rt td.pn{width:2em;text-align:center;font-weight:700}.rb button{padding:2px 6px}
+.fbtn{display:inline-block;border:1px solid var(--bd);border-radius:8px;padding:5px 10px;cursor:pointer;background:var(--pn);font-size:13px}.tim{max-width:100%;max-height:280px;border-radius:8px;display:block;margin:4px 0}
+.pinw{position:relative;display:inline-block;max-width:100%}.pinw img{max-width:100%;display:block;border-radius:8px}.pinw.ed{cursor:crosshair}.pin{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#c24848;color:#fff;font:700 12px/22px sans-serif;text-align:center;box-shadow:0 1px 4px #0006;font-style:normal}
+.tcnts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-bottom:10px}.tcnt{background:var(--pn);border:1px solid var(--bd);border-radius:12px;padding:10px 12px;cursor:pointer;display:flex;flex-direction:column}.tcnt:hover{border-color:var(--b)}.tcnt b{font-size:26px;color:var(--ink)}.tcnt span{font-size:12px;color:var(--mute)}
+.trhome .card,.trout .card,.trdice .card,.trflow .card{margin-bottom:10px}.ogrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}.ogrid .card{margin:0}
+.flowbox{overflow:auto;background:var(--pn);border:1px solid var(--bd);border-radius:12px;padding:10px;margin-top:8px;background-image:radial-gradient(color-mix(in srgb,var(--mute) 25%,transparent) 1px,transparent 1px);background-size:18px 18px}
+.ck{padding:8px 10px;border-radius:8px;margin-top:6px;border:1px solid var(--bd);cursor:pointer;display:flex;flex-direction:column;gap:2px}.ck:hover{border-color:var(--b)}.ck.err{background:#c2484818}.ck.warn{background:#c98a2e18}.ck.ok{background:#2f7d6b18;cursor:default}.ck small{color:var(--mute)}
+.dres{margin-top:8px;font-size:20px;font-weight:700;padding:12px;border-radius:10px;background:var(--bg);min-height:1.4em}.dres.ok,.dl.ok{color:#2f7d6b}.dres.ng,.dl.ng{color:#c24848}.dres.crit,.dl.crit{color:#b8903a}.dres.fum,.dl.fum{color:#8d3fa0}.dl{padding:4px 0;border-bottom:1px dashed var(--bd);font-size:14px}
+.sgb{border:1px solid var(--bd);border-radius:10px;padding:8px;margin:8px 0;display:flex;flex-direction:column;gap:6px}.sgb input,.sgb select,.sgb textarea{padding:5px 7px;border:1px solid var(--bd);border-radius:7px;background:var(--bg);color:var(--tx);font:inherit}
+.shpv{background:#fff;color:#222;border-radius:8px;padding:14px;overflow:auto;border:1px solid var(--bd)}
+.tsh{font:12px/1.5 "Hiragino Sans","Yu Gothic",sans-serif;color:#222}.tsh h2{margin:0 0 4px;font-size:20px;border-bottom:3px solid #1f3a6e;padding-bottom:4px}.tshn{font-size:11px;color:#555;margin-bottom:6px}
+.tsh section{margin-top:10px;break-inside:avoid}.tsh h3{font-size:12px;margin:0 0 4px;background:#1f3a6e;color:#fff;padding:2px 8px;border-radius:3px}
+.tsh .gr{display:grid;gap:0;border-top:1px solid #444;border-left:1px solid #444}.tsh .gr>div{border-right:1px solid #444;border-bottom:1px solid #444;padding:2px 5px;min-height:34px}.tsh .gr small{display:block;font-size:9.5px;color:#555}.tsh .gr i{display:block;height:15px}
+.tsh table{width:100%;border-collapse:collapse}.tsh th,.tsh td{border:1px solid #444;padding:2px 5px;height:19px;font-size:11px;text-align:left}.tsh th{background:#e8ecf4}
+.tsh .fl i{display:block;height:24px;border-bottom:1px solid #999}
+.tbadge{display:inline-block;margin:3px 0;font-size:11px;background:#7b62b3;color:#fff;border-radius:999px;padding:1px 9px}
+/* 印刷物（PDF） */
+.tdoc{font:11pt/1.7 "Hiragino Sans","Yu Gothic",sans-serif;color:#222}.tdoc h1{font-size:30pt;margin:.3em 0}.tdoc h2{font-size:16pt;border-bottom:3px solid #1f3a6e;padding-bottom:3px;margin:0 0 10px;color:#1f3a6e}.tdoc h3{font-size:12.5pt;margin:0 0 4px;border-left:5px solid #1f3a6e;padding-left:8px}.tdoc h3 small{font-weight:400;color:#666;font-size:9.5pt}
+.tcov{min-height:250mm;display:flex;flex-direction:column;justify-content:center;gap:8px;break-after:page;text-align:center}.tcov .k{letter-spacing:.4em;color:#1f3a6e;font-size:10pt}.tcov .cvi{max-width:80%;max-height:110mm;margin:0 auto;border-radius:6px}.tcov .sub{font-size:13pt;color:#555;margin:0}.tcov dl{display:grid;grid-template-columns:auto auto;justify-content:center;gap:2px 14px;margin:14px 0;text-align:left}.tcov dt{color:#666}.tcov dd{margin:0}
+.ttoc{break-after:page}.ttoc ol{font-size:13pt;line-height:2}.tsec{break-before:page}.tdoc .pbk{break-inside:avoid;margin:0 0 12px;padding:0 0 8px;border-bottom:1px dotted #bbb}.tdoc .pf{display:flex;gap:10px;margin:3px 0;font-size:10.5pt}.tdoc .pf>b{flex:0 0 7em;color:#444;font-size:9.5pt}.tdoc .pf>div{flex:1;min-width:0}.tdoc .gmf{background:#c2484812}
+.tdoc .tg2{display:inline-block;border:1px solid #bbb;border-radius:999px;padding:0 8px;margin:0 4px 2px 0;font-size:9.5pt}.tdoc .pt{border-collapse:collapse;width:100%;font-size:9.5pt}.tdoc .pt th,.tdoc .pt td{border:1px solid #999;padding:2px 6px;text-align:left;vertical-align:top}.tdoc .pt th{background:#e8ecf4}
+.tdoc .tim{max-width:100%;max-height:120mm}.tdoc .fsv svg{max-width:100%;height:auto}.tdoc .gmb{background:#c24848;color:#fff;border-radius:3px;padding:0 4px;font-size:8pt;font-style:normal}
+.hopg{break-after:page;padding-top:6mm}.hopg .hk{color:#1f3a6e;letter-spacing:.2em;font-size:10pt}.hopg h2{font-size:24pt}.hopg .hbody{white-space:normal;font-size:12pt;line-height:2;margin:10px 0}.hopg .hbox{border:1.5px solid #1f3a6e;border-radius:8px;padding:8px 12px;margin:10px 0}.hopg .hbox b{display:block;color:#1f3a6e;font-size:10pt}.hopg .hbox.sec{border-style:dashed;border-color:#c24848}.hopg .hbox.sec b{color:#c24848}.hrel{color:#555;margin-bottom:6px}
+.tdoc .sheetp{break-before:page;border:0}.tdoc .shs .tsh,.shs{break-after:page}.tdoc .pinw img{max-height:150mm}
+@media(max-width:860px){.tr{grid-template-columns:1fr}.trn{position:static;flex-direction:row;flex-wrap:wrap}.trcol{grid-template-columns:1fr}.trl{position:static;max-height:260px}}
+@media print{#pdfarea .tdoc{display:block}}
+/* ===== v7b: ボード ===== */
+:root{--bde:#7b879b;--bdl:#fff;--bdb:#dfe4ec;--bdg:#e7ebf2;--bdbg:#f4f6fa;--bddot:#cfd6e2}
+:root[data-theme=dark]{--bde:#9aa6bb;--bdl:#252b34;--bdb:#3a424c;--bdg:#323a45;--bdbg:#171b21;--bddot:#2a313b}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bde:#9aa6bb;--bdl:#252b34;--bdb:#3a424c;--bdg:#323a45;--bdbg:#171b21;--bddot:#2a313b}}
+.bdw{display:grid;grid-template-columns:230px 1fr;gap:12px;padding:10px 14px 24px;max-width:1700px;margin:0 auto;align-items:start}
+.bdl{background:var(--pn);border:1px solid var(--bd);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:8px;position:sticky;top:8px;max-height:calc(100vh - 80px)}
+.bdl select{width:100%;padding:6px 8px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--tx)}
+.bdli{display:flex;flex-direction:column;gap:3px;overflow:auto}.bdi{display:grid;grid-template-columns:auto 1fr;gap:0 8px;padding:8px 9px;border-radius:10px;cursor:pointer;border:1px solid transparent;align-items:center}.bdi:hover{background:color-mix(in srgb,var(--b) 8%,transparent)}.bdi.on{border-color:var(--b);background:color-mix(in srgb,var(--b) 12%,transparent)}
+.bdi .ic{font-size:18px;grid-row:1/3}.bdi .nm{font-weight:600;font-size:13.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bdi small{color:var(--mute);font-size:11px}
+.bdm{min-width:0;display:flex;flex-direction:column;gap:8px}
+.bdhd{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.bdhd #bdnm{font-size:18px;font-weight:700;padding:5px 10px;border:1px solid transparent;border-radius:9px;background:transparent;color:var(--tx);min-width:200px;flex:1;max-width:420px}.bdhd #bdnm:hover,.bdhd #bdnm:focus{border-color:var(--bd);background:var(--pn)}
+.bdty{background:color-mix(in srgb,var(--b) 14%,transparent);border-radius:99px;padding:3px 12px;font-size:12.5px;font-weight:600}
+.bdt{display:flex;gap:7px;align-items:center;flex-wrap:wrap;background:var(--pn);border:1px solid var(--bd);border-radius:12px;padding:7px 10px;min-height:22px;box-shadow:0 2px 8px #0001}
+.bdt .sep{width:1px;height:22px;background:var(--bd)}.bdt select{padding:4px 6px;border-radius:7px;border:1px solid var(--bd);background:var(--bg);color:var(--tx)}.bdt .chk{font-size:12.5px;display:flex;gap:4px;align-items:center}
+.bsw{display:inline-flex;gap:4px;align-items:center}.bsw i,.sw1{width:20px;height:20px;border-radius:50%;border:2px solid;cursor:pointer;display:inline-block;flex:none}.bsw i.on{outline:2px solid var(--b);outline-offset:2px}.bsw i:hover,.sw1:hover{transform:scale(1.15)}
+.bdc{position:relative;height:calc(100vh - 230px);min-height:440px;border:1px solid var(--bd);border-radius:16px;overflow:hidden;background:var(--bdbg);background-image:radial-gradient(var(--bddot) 1.3px,transparent 1.3px);background-size:24px 24px;touch-action:none;user-select:none;-webkit-user-select:none}
+.bdc svg{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:visible;mix-blend-mode:normal;cursor:grab;font-family:"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif}
+.bdc canvas{all:unset}
+.bdc .bdn,.bdc .bde{cursor:pointer}.bdc .bdn:hover rect,.bdc .bdn:hover polygon,.bdc .bdn:hover ellipse,.bdc .bdn:hover path{stroke-width:2.6}.bdc .bde:hover path:nth-child(2){stroke-width:3.2}
+.bdc svg text{pointer-events:none}
+.bdz{position:absolute;right:12px;bottom:12px;display:flex;gap:4px;align-items:center;background:var(--pn);border:1px solid var(--bd);border-radius:12px;padding:4px 6px;box-shadow:0 4px 14px #0002;z-index:3}.bdz span{font-size:12px;min-width:3.2em;text-align:center;color:var(--mute)}.bdz button{padding:3px 9px}
+#bdhl{position:absolute;left:0;top:0;width:0;height:0;transform-origin:0 0}
+.stn{position:absolute;border:1.5px solid;border-radius:6px;box-shadow:0 6px 16px #0003,0 1px 0 #fff6 inset;display:flex;flex-direction:column;min-width:110px;min-height:80px}
+.stn .sth{height:22px;border-radius:5px 5px 0 0;cursor:grab;display:flex;align-items:center;justify-content:space-between;padding:0 4px 0 8px;font-size:11px;flex:none}.stn .sth .sact{display:flex;gap:2px;opacity:.5}.stn:hover .sact{opacity:1}.stn .sact button{border:0;background:transparent;padding:0 4px;font-size:13px;cursor:pointer;line-height:1}
+.stn textarea{flex:1;border:0;background:transparent;resize:none;padding:6px 10px;font:14px/1.5 "Hiragino Sans","Yu Gothic",sans-serif;outline:0;min-height:0;user-select:text;-webkit-user-select:text}
+.stn .srz{position:absolute;right:1px;bottom:1px;width:16px;height:16px;cursor:nwse-resize;background:linear-gradient(135deg,transparent 50%,#0004 50%);border-radius:0 0 5px 0}
+textarea.bded{position:absolute;z-index:5;resize:none;border:2px solid #3b82f6;border-radius:10px;background:var(--pn);color:var(--tx);padding:4px 6px;font-family:inherit;line-height:1.35;outline:0;box-shadow:0 6px 20px #0004;box-sizing:border-box}
+.bdp{background:var(--pn);border:1px solid var(--bd);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:8px}.bdp[hidden]{display:none}
+.scp{display:inline-flex;gap:5px;align-items:center;background:var(--bg);border:1px solid var(--bd);border-radius:99px;padding:3px 6px 3px 8px}.scp input{border:0;background:transparent;color:var(--tx);width:7em;font-weight:600}
+.bpn{width:2em;text-align:center;font-weight:700}.bdct-w{overflow:auto}.bdct input,.bdct select{font:inherit;font-size:13px;padding:4px 6px;border:1px solid var(--bd);border-radius:7px;background:var(--bg);color:var(--tx);box-sizing:border-box}.bdct tr.on td{background:color-mix(in srgb,var(--b) 10%,transparent)}
+.bdty-g{display:grid;grid-template-columns:1fr 1fr;gap:8px}.bdty-c{display:flex;gap:8px;align-items:flex-start;border:1px solid var(--bd);border-radius:12px;padding:8px 10px;cursor:pointer}.bdty-c:has(input:checked){border-color:var(--b);background:color-mix(in srgb,var(--b) 10%,transparent)}.bdty-c small{display:block;color:var(--mute);font-size:11.5px}.bdty-c{display:flex!important;grid-template-columns:none!important;justify-content:flex-start;text-align:left}.dlgb .bdty-c>input{width:18px!important;min-width:0!important;flex:none;margin:3px 0 0}.bdty-c span{display:flex;flex-direction:column;gap:2px;flex:1}
+.bdpr{color:#222;font-family:sans-serif}
+@media(max-width:900px){.bdw{grid-template-columns:1fr}.bdl{position:static;max-height:240px}.bdc{height:70vh}.bdty-g{grid-template-columns:1fr}}
 </style></head><body>
 <div id="shell">
 <header id="top" class="np"><button id="hm" title="プロジェクト一覧へ">🏠</button>
@@ -409,8 +486,8 @@ const col=()=>$('#co').value,wd=()=>+$('#wi').value;
 const api=(m,u,b)=>fetch(u,{method:m,body:b,headers:PID?{'X-Project':PID}:{}}).then(r=>{if(r.status==401&&SES){SES=null;showLogin()}if(!r.ok)throw Error(r.status);return r});
 const J=o=>JSON.stringify(o,null,1)+'\n';
 const jl=l=>`{\n"erased":${JSON.stringify(l.erased)},\n"speakers":${JSON.stringify(Object.fromEntries(Object.entries(l.speakers).sort()))},\n"done":${JSON.stringify(Object.fromEntries(Object.entries(l.done||{}).sort()))},\n"takes":${JSON.stringify(Object.fromEntries(Object.entries(l.takes||{}).sort()))},\n"cm":${JSON.stringify(Object.fromEntries(Object.entries(l.cm||{}).sort()))},\n"cr":${JSON.stringify(Object.fromEntries(Object.entries(l.cr||{}).sort()))},\n"strokes":[\n${l.strokes.map(s=>JSON.stringify(s)).join(',\n')}\n]\n}\n`;
-function cont(p){if(p=='project.json')return J({name:S.project,memoW:S.memoW,fs:S.fs,imgRefs:S.imgRefs,coverOri:S.coverOri,coverWm:S.coverWm,look:S.look});const[a,b,c]=p.split('/'),k=(b||'').slice(0,-5);
- if(a=='chapters')return S.chapters[k]?J(S.chapters[k]):null;if(a=='scenarios')return S.scenarios[k]?J(S.scenarios[k]):null;if(a=='dictionary')return S.dict[k]?J(S.dict[k]):null;const l=S.layers[b]?.[c.slice(0,-5)];return l?jl(l):null}
+function cont(p){if(p=='project.json')return J({name:S.project,memoW:S.memoW,fs:S.fs,imgRefs:S.imgRefs,coverOri:S.coverOri,coverWm:S.coverWm,look:S.look,trpg:S.kind=='trpg'?S.trpg:undefined});const[a,b,c]=p.split('/'),k=(b||'').slice(0,-5);
+ if(a=='boards')return S.boards?.[k]?J(S.boards[k]):null;if(a=='chapters')return S.chapters[k]?J(S.chapters[k]):null;if(a=='scenarios')return S.scenarios[k]?J(S.scenarios[k]):null;if(a=='dictionary')return S.dict[k]?J(S.dict[k]):null;if(a=='trpg'){const o=S.trpgData?.[b]?.[c.slice(0,-5)];return o?J(o):null}const l=S.layers[b]?.[c.slice(0,-5)];return l?jl(l):null}
 function save(){clearTimeout(tm);tm=setTimeout(flush,400);$('#st').textContent='…'}
 async function flush(){try{for(const p of[...dirty]){const t=cont(p);await api(t==null?'DELETE':'PUT','/api/file?path='+encodeURIComponent(p),t);dirty.delete(p)}stamp=await(await api('GET','/api/stamp')).text();$('#st').textContent='保存済み'}catch(e){$('#st').textContent='保存失敗: '+e.message}}
 async function load(){const c=S.cur,sc=S.sc;S=await(await api('GET','/api/all')).json();S.cur=c;S.sc=sc;hist=[];reds=[];stamp=await(await api('GET','/api/stamp')).text()}
@@ -487,7 +564,7 @@ function geo(ori,wm,free){const PW=ori=='l'?1122:793,PH=ori=='l'?793:1122,mw=fre
  g.tx1=g.pbx+g.tw;return g}
 const chCol=d=>d.col||'hsl('+parseInt(h(d.name),36)%360+',55%,38%)';
 let TK={};const PZ=/（間(?:(\d+(?:\.\d+)?)秒)?）/g,pzH=x=>x.replace(PZ,'<span class="pz">$&</span>'),rbT=r=>({ok:'OK',rt:'リテイク',rec:'録音'}[r.s]||'')+(r.n?' T'+r.n:''),rsA=k=>{const r=TK[k];return VO()&&r&&r.s?` data-rs="${r.s}" data-rb="${rbT(r)}"`:''};
-const line=(l,cnt,sp)=>pzH(rubyH(esc(l).replace(/「[^」]*」/g,m=>{const pm=plain(m),k=h(pm)+'.'+(cnt[pm]=(cnt[pm]||0)+1),d=S.dict[(sp[k]||[])[0]],ok=d&&!d.del;return(ok&&LK.lb?`<b class="sp" contenteditable="false" style="background:${chCol(d)}">${esc(d.name)}</b>`:'')+`<span class="dl${ok?' has':''}" data-k="${k}"${ok?` data-d="${d.id}"`:''}${rsA(k)}${LK.qn?` data-qn="${++QN.n}"`:''}>${m}</span>`})))||'<br>';
+const line=(l,cnt,sp)=>pzH(rubyH(esc(l).replace(/「[^」]*」/g,m=>{const pm=plain(m),k=h(pm)+'.'+(cnt[pm]=(cnt[pm]||0)+1),d=S.dict[(sp[k]||[])[0]],ok=d&&!d.del;if(NARQ(sp,k))return`<span class="nq" data-k="${k}">${m}</span>`;return(ok&&LK.lb?`<b class="sp" contenteditable="false" style="background:${chCol(d)}">${esc(d.name)}</b>`:'')+`<span class="dl${ok?' has':''}" data-k="${k}"${ok?` data-d="${d.id}"`:''}${rsA(k)}${LK.qn?` data-qn="${++QN.n}"`:''}>${m}</span>`})))||'<br>';
 /* 話者の印鑑: 横書きは本文左の余白、縦書きは本文上の余白に置く */
 const stTxt=(d,n)=>{const t=(d.stamp||'').trim()||[...String(d.name||'').trim()].slice(0,n).join('');return[...t].slice(0,3).join('')};
 const STSH={round:'丸',dbl:'二重丸',rr:'角丸四角',sq:'四角',oval:'楕円',hex:'六角形'},STFL={ring:'枠のみ（朱印風）',solid:'塗りつぶし',tint:'淡い塗り'};
@@ -534,11 +611,12 @@ $('#area').onclick=e=>{const c=cp(),bt=e.target.closest('.pside button');
   const s0=pg.st;return applyPage(pg,{...s0,ori:a=='ori'?(s0.ori=='l'?'p':'l'):s0.ori,wm:a=='wm'?(s0.wm=='v'?'h':'v'):s0.wm,free:a=='free'?(s0.free?0:1):s0.free})}
  if(tool=='rec')return recClick(e);
  if(tool=='brk'){const p=e.target.closest('.pb p');if(p){const i=+p.dataset.l,L=c.text.split('\n');if(!PARSE(L[i-1]||''))L.splice(i,0,'---');setText(L.join('\n'))}return}
- if(tool!='sel')return;const st=e.target.closest('.stp'),s=e.target.closest('.dl')||(st&&st.closest('.pg').querySelector(`.dl[data-k="${st.dataset.k}"]`));if(!s||!need())return;
+ if(tool!='sel')return;const st=e.target.closest('.stp'),s=e.target.closest('.dl,.nq')||(st&&st.closest('.pg').querySelector(`.dl[data-k="${st.dataset.k}"]`));if(!s||!need())return;
  const cs=ents().filter(d=>d.cat=='キャラクター');if(!cs.length)return alert('「キャラクター」タブでキャラクターを追加すると、ここから選べます。');
  const dd=document.createElement('select');dd.size=Math.min(9,cs.length+1);dd.style.cssText=`position:fixed;left:${e.clientX}px;top:${e.clientY}px;z-index:30`;
- dd.innerHTML='<option value="">(指定なし)</option>'+cs.map(d=>`<option value="${d.id}">${esc(d.name)}</option>`).join('');
- dd.onchange=()=>{const k=s.dataset.k,m=mine().speakers,o=m[k],v=dd.value;dd.onblur=null;if(dd.isConnected)dd.remove();act(()=>m[k]=[v,Date.now()],()=>o?m[k]=o:delete m[k],1)};
+ const isN=s.classList.contains('nq');dd.size=Math.min(10,cs.length+3);
+ dd.innerHTML=`<option value="">${isN?'(セリフに戻す)':'(指定なし)'}</option>`+cs.map(d=>`<option value="${d.id}">${esc(d.name)}</option>`).join('')+'<option value="-">── 地の文（セリフではない）</option><option value="-*">── 同じ言葉をすべて地の文に</option>';
+ dd.onchange=()=>{const k=s.dataset.k,m=mine().speakers,v=dd.value,pk=k.slice(0,k.lastIndexOf('.')+1),ks=v=='-*'?quotesOf(cp().text).map(q=>q.k).filter(x=>x.startsWith(pk)):[k],val=v=='-*'?'-':v,old=ks.map(x=>m[x]);dd.onblur=null;if(dd.isConnected)dd.remove();const ts=Date.now();act(()=>ks.forEach(x=>m[x]=[val,ts]),()=>ks.forEach((x,i)=>old[i]?m[x]=old[i]:delete m[x]),1)};
  dd.onblur=()=>{if(dd.isConnected)dd.remove()};document.body.append(dd);dd.focus()};
 $('#area').addEventListener('input',e=>{const b=e.target.closest?.('.pb');if(b)b.dirty=1});
 $('#area').addEventListener('focusout',e=>{const b=e.target.closest?.('.pb');if(tool!='edit'||!b||!b.dirty)return;b.dirty=0;const[r0,r1]=(b.dataset.r||'').split(',').map(Number);if(isNaN(r0))return;
@@ -685,7 +763,7 @@ const TOOLS=[['move','選択・移動','V'],['sel','話者（印鑑）'],['done'
 const IC={move:'M5 3l11 6.5-4.8 1.3L8.6 16z',sel:'M4 4h12v8H9l-4 3.5V12H4z',done:'M4 10.5l4 4 8-9',rec:'M10 3a2.5 2.5 0 012.5 2.5v4a2.5 2.5 0 01-5 0v-4A2.5 2.5 0 0110 3zM5.5 9.5a4.5 4.5 0 009 0M10 14v3',cmt:'M3.5 5h13v8h-6l-3.5 3v-3h-3.5zM7 8h6M7 10.5h4',pen:'M3.5 16.5l1-4 9-9 3 3-9 9zM11.5 5.5l3 3',marker:'M6 16l-2 1 1-2 8-10 3 3zM11 7l3 3',brush:'M5 16c0-2.2 1.2-3 3-3l7-9 1.5 1.5-8 8.5c0 1.8-1 3-3.5 2z',hl:'M5.5 14l4.5-10 4.5 10M7.3 10.5h5.4M3.5 17h13',eraser:'M4 12l7-7 5 5-5 5H7zM8.5 16.5H17',line:'M4 16L16 4',arrow:'M4 16L16 4M9 4h7v7',curve:'M4 15C5 5 13 17 16 5M16 5l-4 .8M16 5l.6 4',poly:'M3 15l5-9 4 6 5-8',rect:'M4 5h12v10H4z',text:'M4 5h12M10 5v11M7.5 16h5',tpl:'M3 6h9l5 4-5 4H3z',edit:'M3 15.5l1-3.5 8-8 2.5 2.5-8 8zM11 5l2.5 2.5',brk:'M3 10h3M8 10h4M14 10h3M6 5v3M14 12v3',un:'M7 7H12.5a3.2 3.2 0 010 6.4H8M7 7l3-3M7 7l3 3',re:'M13 7H7.5a3.2 3.2 0 000 6.4H12M13 7l-3-3M13 7l-3 3',pst:'M7 4h6v2H7zM5 5h10v12H5z',img:'M3 5h14v10H3zM3 13.5l4-4 3.5 3.5 2-2 4.5 4.5M13.5 8.2h.01'};
 const ico=k=>`<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${k=='ellipse'?'<ellipse cx="10" cy="10" rx="7" ry="5"/>':`<path d="${IC[k]}"/>`}</svg>`;
 const TN=Object.fromEntries(TOOLS.filter(Boolean).map(t=>[t[0],t[1]]));
-const TIP={move:'図形をクリックで選択。ドラッグで移動、四隅で拡大縮小（自分の書き込みのみ）',sel:'セリフ(「」)か印鑑をクリックして話者を選ぶと、余白に印鑑が入ります',done:'書き込みをクリックすると「対応済み ✔」になります',rec:'セリフをクリックして、収録の状態（OK・リテイク・録音済み）・テイク番号・メモを記録します',cmt:'書き込みをクリックして、コメントのやり取り（スレッド）を開きます',pen:'ペン・マウスでなぞって書き込み',marker:'半透明のマーカー',brush:'筆圧に応じて太さが変わる筆',hl:'本文をなぞって蛍光ペンのように色を付けます',eraser:'部分消し/線ごと消しは右の設定で切り替え',line:'ドラッグで直線。Shiftで角度を固定',arrow:'ドラッグで矢印',curve:'ドラッグで曲線矢印',poly:'クリックで点を追加。ダブルクリック・Enterで確定',rect:'ドラッグで四角。Shiftで正方形',ellipse:'ドラッグで丸。Shiftで正円',text:'クリックした位置に文字ボックスを置きます',tpl:'クリックした位置に演出ラベル(BGM・SEなど)を置きます',edit:'本文を直接書き換えます。文字を選んで右の「ルビ」でふりがな',brk:'本文の行をクリックすると、その行の前で改ページします'};
+const TIP={move:'図形をクリックで選択。ドラッグで移動、四隅で拡大縮小（自分の書き込みのみ）',sel:'セリフ(「」)か印鑑をクリックして話者を選ぶと、余白に印鑑が入ります。地の文の「」は「地の文」を選ぶとセリフから外れます',done:'書き込みをクリックすると「対応済み ✔」になります',rec:'セリフをクリックして、収録の状態（OK・リテイク・録音済み）・テイク番号・メモを記録します',cmt:'書き込みをクリックして、コメントのやり取り（スレッド）を開きます',pen:'ペン・マウスでなぞって書き込み',marker:'半透明のマーカー',brush:'筆圧に応じて太さが変わる筆',hl:'本文をなぞって蛍光ペンのように色を付けます',eraser:'部分消し/線ごと消しは右の設定で切り替え',line:'ドラッグで直線。Shiftで角度を固定',arrow:'ドラッグで矢印',curve:'ドラッグで曲線矢印',poly:'クリックで点を追加。ダブルクリック・Enterで確定',rect:'ドラッグで四角。Shiftで正方形',ellipse:'ドラッグで丸。Shiftで正円',text:'クリックした位置に文字ボックスを置きます',tpl:'クリックした位置に演出ラベル(BGM・SEなど)を置きます',edit:'本文を直接書き換えます。文字を選んで右の「ルビ」でふりがな',brk:'本文の行をクリックすると、その行の前で改ページします'};
 const tbtn=(k,l,h)=>`<button data-k="${k}" class="${k=='move'?'':'mm'}${k=='edit'||k=='brk'?' ed':''}${k=='rec'?' vo':''}" title="${l}${h?'（'+h+'）':''}">${ico(k)}${h?`<span class="kb">${h}</span>`:''}</button>`;
 (()=>{let g=[],o='';const fl=()=>{if(g.length)o+=`<div class="tg">${g.join('')}</div>`;g=[]};for(const t of TOOLS){if(!t){fl();o+='<div class="tsep"></div>';continue}g.push(tbtn(...t))}fl();
  o+=`<div class="tsep"></div><div class="tg"><button id="un" class="mm" title="元に戻す（Ctrl+Z）">${ico('un')}</button><button id="re" class="mm" title="やり直し（Ctrl+Shift+Z）">${ico('re')}</button><button id="pst" class="mm" title="コピーした図形を貼り付け（Ctrl+V）">${ico('pst')}</button><button id="img" class="mm" title="画像を貼る・画像ライブラリを開く（貼り付け Ctrl+V / ドラッグ&ドロップも可）">${ico('img')}</button></div><input type="file" id="imf" accept="image/*" multiple hidden>`;
@@ -698,6 +776,7 @@ function setTool(k){if(pcur&&k!='poly')polyEnd();tool=k;$$('#tools [data-k]').fo
 $('#tools').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.k)setTool(b.dataset.k);if(b.id=='un')undo();if(b.id=='re')redo()};
 $('#opt').onclick=e=>{const b=e.target.closest('[data-c]');if(b){$('#co').value=b.dataset.c;if(sel)setP({c:b.dataset.c})}};
 $('#uv').onchange=e=>{const u=e.target.dataset.u;if(u!=null){e.target.checked?hide.delete(u):hide.add(u);paintAll()}};
+$('#side').addEventListener('click',async e=>{const b=e.target.closest('[data-a]');if(!b)return;try{await ACT[b.dataset.a]?.(b)}catch(err){toast(err.message)}});
 $('#sdt').onclick=()=>{const s=$('#side');s.hidden=!s.hidden;prefSet('side',s.hidden?'0':'1')};
 const applySide=()=>{if(PF.side=='0'||innerWidth<900)$('#side').hidden=true};applySide();
 $('#mw').onchange=()=>{S.memoW=+$('#mw').value;mk('project.json');save();render()};
@@ -729,7 +808,7 @@ const setK=()=>{const ar=$('#area'),v=$('#zm').value,g=$$('#area .pg')[VM=='one'
  ar.style.setProperty('--k',v=='fit'?Math.max(.3,Math.min(1.6,aw/g.PW)):v=='fitp'?Math.max(.3,Math.min(1.6,aw/g.PW,ah/g.PH)):v)};
 $('#zm').onchange=setK;new ResizeObserver(()=>/^fit/.test($('#zm').value)&&setK()).observe($('#area'));if(innerWidth<1350)$('#zm').value='fit';setK();
 $('#csv').onclick=()=>{const c=cp();if(!c)return;const sp=spk(),cnt={},rows=[['章','行','話者','セリフ','文字数','秒','テイク','収録状態','収録メモ']],T=TMS();
- c.text.split('\n').forEach((l,i)=>{for(const m of l.matchAll(/「[^」]*」/g)){const e=plain(esc(m[0])),k=h(e)+'.'+(cnt[e]=(cnt[e]||0)+1);{const d=S.dict[(sp[k]||[])[0]],body=m[0].slice(1,-1),r=TK[k]||{};rows.push([c.title,i+1,d?.name||'',plain(m[0]),vch(body).length,(seg(body,T,T.sp*((d&&+d.spd)||100)/100)+pzSum(body)+T.gp).toFixed(1),r.n||'',{ok:'OK',rt:'リテイク',rec:'録音済'}[r.s]||'',r.m||''])}}});
+ c.text.split('\n').forEach((l,i)=>{for(const m of l.matchAll(/「[^」]*」/g)){const e=plain(esc(m[0])),k=h(e)+'.'+(cnt[e]=(cnt[e]||0)+1);if(NARQ(sp,k))continue;{const d=S.dict[(sp[k]||[])[0]],body=m[0].slice(1,-1),r=TK[k]||{};rows.push([c.title,i+1,d?.name||'',plain(m[0]),vch(body).length,(seg(body,T,T.sp*((d&&+d.spd)||100)/100)+pzSum(body)+T.gp).toFixed(1),r.n||'',{ok:'OK',rt:'リテイク',rec:'録音済'}[r.s]||'',r.m||''])}}});
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+rows.map(r=>r.map(x=>`"${String(x).replace(/"/g,'""')}"`).join(',')).join('\r\n')],{type:'text/csv'}));a.download=[S.project,c.title,'セリフ一覧'].filter(Boolean).join('_')+'.csv';a.click()};
 $('#pcl').onchange=()=>setP({cl:$('#pcl').checked?1:0});$('#po').onchange=()=>setP({op:+$('#po').value/100});
 $('#pfr').onclick=()=>setP({zi:Math.max(0,...vis(sel.pg).map(o=>o.s.zi||0))+1});$('#pbk').onclick=()=>setP({zi:Math.min(0,...vis(sel.pg).map(o=>o.s.zi||0))-1});
@@ -857,19 +936,26 @@ const pdfIds=(root,sid)=>[...root.querySelectorAll('[data-pc]:checked')].map(x=>
 async function pdfRun(sid,root){const ids=pdfIds(root);if(!ids.length)return toast('PDFに入れる章を選んでください');if(S.pdf?.[sid]===false)return toast('このシナリオのPDF出力は許可されていません');return pdfMake([{sid,ids}],pdfOpt(root))}
 /* plan=[{sid,ids}]: 1シナリオならそのシナリオだけ、複数ならプロジェクト全体として1つのPDFにまとめる */
 async function pdfMake(plan,o){plan=plan.filter(p=>p.ids.length&&S.pdf?.[p.sid]!==false);if(!plan.length)return toast('PDFに入れる章がありません（または出力が許可されていません）');
- const keep={cur:S.cur,sc:S.sc,tab:ct},out=$('#pdfarea'),multi=plan.length>1;out.innerHTML='';toast('PDFを作成しています…',60000);
- try{sel=null;S.sc=plan[0].sid;S.cur=plan[0].ids[0];tab('v');const pages=[],the=x=>{const t=document.createElement('div');t.innerHTML=x;return t.firstElementChild};
+ const keep={cur:S.cur,sc:S.sc,tab:ct},out=$('#pdfarea'),multi=plan.length>1;let okk=0,skip1=1;out.innerHTML='';const restore=()=>{if(!keep)return;S.sc=keep.sc;S.cur=keep.cur;chSel();ct=keep.tab;if(keep.tab)tab(keep.tab);else $$('#main>section').forEach(x=>x.classList.remove('on'));keep.done=1};toast('PDFを作成しています…',60000);
+ try{sel=null;S.sc=plan[0].sid;S.cur=plan[0].ids[0];tab('v');const pages=[],jobs=[],imgs=[],tot=plan.reduce((n,p)=>n+p.ids.length,0);let done=0;revokePdf();const the=x=>{const t=document.createElement('div');t.innerHTML=x;return t.firstElementChild};
   if(o.cover)pages.push(the(multi?coverHtml(null,null,plan):coverHtml(plan[0].sid,plan[0].ids)));
   for(const{sid,ids}of plan){S.sc=sid;if(multi&&o.door)pages.push(the(coverHtml(sid,ids)));
-   for(const id of ids){S.cur=id;render();const srcs=new Set();for(const l of Object.values(S.layers))for(const st of l[id]?.strokes||[])if(st.t=='img')srcs.add(st.src);
+   for(const id of ids){S.cur=id;if(skip1&&sid==plan[0].sid&&id==plan[0].ids[0])skip1=0;else render();const srcs=new Set();for(const l of Object.values(S.layers))for(const st of l[id]?.strokes||[])if(st.t=='img')srcs.add(st.src);
     await Promise.all([...srcs].map(x=>getImg(x).decode().catch(()=>{})));paintAll();
-    for(const pg of $$('#area .pg')){const c=pg.cloneNode(true),im=document.createElement('img');im.className='cv';im.src=pg.querySelector('canvas').toDataURL('image/png');c.querySelector('canvas').replaceWith(im);c.style.margin='0';c.classList.remove('cur');c.querySelectorAll('[contenteditable]').forEach(x=>x.removeAttribute('contenteditable'));c.classList.toggle('norule',!o.rule);pages.push(c)}
-    await new Promise(r=>setTimeout(r,0))}}
+    $$('#area .pg').forEach((pg,i)=>{const cv=pg.querySelector('canvas'),c=pg.cloneNode(true),cc=c.querySelector('canvas');
+     if(!vis(i).length)cc.remove();/* 書き込みのないページは画像にしない(速い・軽い) */
+     else{const im=document.createElement('img');im.className='cv';cc.replaceWith(im);imgs.push(im);jobs.push(new Promise(r=>{/* 書き込みの画像化: 明るいページは「白地のJPEG」(乗算で重ねるので見た目は同じ・印刷がとても速い)、暗いページは透明PNG */
+      const dk=pg.classList.contains('dark');let src=cv;if(!dk){src=document.createElement('canvas');src.width=cv.width;src.height=cv.height;const g2=src.getContext('2d');g2.fillStyle='#fff';g2.fillRect(0,0,src.width,src.height);g2.drawImage(cv,0,0)}
+      src.toBlob(bl=>{if(bl){const u=URL.createObjectURL(bl);PDFURLS.push(u);im.src=u}r()},dk?'image/png':'image/jpeg',.92)}))}/* 書き込みは非同期で画像化(ほかの章の処理と並行) */
+     c.style.margin='0';c.classList.remove('cur');c.querySelectorAll('[contenteditable]').forEach(x=>x.removeAttribute('contenteditable'));c.classList.toggle('norule',!o.rule);pages.push(c)});
+    toast(`PDFを作成しています… ${++done}/${tot}章`,60000);await new Promise(r=>setTimeout(r,0))}}
+  await Promise.all(jobs);await Promise.all(imgs.map(im=>im.decode().catch(()=>{})));
   if(o.dict){const x=dpHtml(plan.flatMap(p=>p.ids),plan.map(p=>p.sid));if(x)pages.push(the(x))}
-  out.append(...pages);document.title=[S.project,multi?'全体':S.scenarios[plan[0].sid]?.title,'演出依頼'].filter(Boolean).join('_')}
- finally{S.sc=keep.sc;S.cur=keep.cur;chSel();ct=keep.tab;if(keep.tab)tab(keep.tab);else $$('#main>section').forEach(x=>x.classList.remove('on'))}
- $('#toast').hidden=true;setTimeout(print,250)}
-onafterprint=()=>{$('#pdfarea').innerHTML='';document.title='シナリオ演出依頼資料集'};
+  out.append(...pages);document.title=[S.project,multi?'全体':S.scenarios[plan[0].sid]?.title,'演出依頼'].filter(Boolean).join('_');okk=1}
+ finally{if(!okk)restore()}
+ $('#toast').hidden=true;/* 元の画面に戻す処理は印刷を始めてから(待たせない) */setTimeout(()=>{try{print()}finally{if(!keep.done)restore()}},150)}
+const PDFURLS=[],revokePdf=()=>{PDFURLS.splice(0).forEach(u=>URL.revokeObjectURL(u))};
+onafterprint=()=>{$('#pdfarea').innerHTML='';revokePdf();document.title='シナリオ演出依頼資料集'};
 $('#pr').onclick=()=>{const sid=S.sc;if(!sid)return;dlgOpen(`<h3>📄 「${esc(curSc()?.title||'')}」をPDFにする</h3>${pdfBar(sid,1)}<div id="pdfch">${chs().map((c,i)=>`<label class="chl" style="cursor:default"><input type="checkbox" data-pc value="${c.id}" checked><span class="no">第${i+1}章</span><span class="ti">${esc(c.title)}</span><span></span></label>`).join('')}</div><div class="hint">印刷画面で送信先を「PDFに保存」、用紙 A4・余白なし・背景のグラフィックON にしてください。縦横が混在していても1つのPDFになります。</div><div class="r"><button data-a="dx">閉じる</button></div>`)};
 /* ---- ログイン ---- */
 async function showLogin(){PID=null;SES=null;VIEW=showLogin;let tr=[];try{tr=await(await fetch('/api/trusted')).json()}catch{}
@@ -879,21 +965,21 @@ async function showLogin(){PID=null;SES=null;VIEW=showLogin;let tr=[];try{tr=awa
 /* ---- プロジェクト一覧 (見られるプロジェクトだけが並ぶ) ---- */
 const themeSel=()=>'<select class="thm" title="表示テーマ"><option value="auto">🌓 端末に合わせる</option><option value="light">☀ ライト</option><option value="dark">🌙 ダーク</option></select>';
 const topBar=(left)=>`<div class="top2">${left}<span class="sp1"></span>${themeSel()}<button data-a="my">${avH(SES.user,'xs')}${esc(SES.user)}${SES.admin?' <span class="chip r-edit">管理者</span>':''}</button><button data-a="lo">ログアウト</button></div>`;
-const bookHtml=p=>`<div class="book"><div class="spine">${esc(p.name)}</div><div class="cov"><div class="go" data-a="op" data-p="${p.id}"><div class="nm">${esc(p.name)}</div><div class="meta"><span>${p.scenarios}シナリオ</span><span>${p.chapters}章</span><span>${p.members}人</span></div><div class="meta">${chip(p.role)}<span>更新 ${fmtT(p.updated)}</span></div></div>
- ${SES.admin?`<div class="tbar2"><button data-a="pr" data-p="${p.id}" title="プロジェクト名を変更">✎ 名前</button><button data-a="perm" data-p="${p.id}" title="ユーザーごとの許可・シナリオごとの詳細許可">👥 権限</button><button data-a="pd" data-p="${p.id}" title="削除（.trash に退避）">🗑 削除</button></div>`:''}</div></div>`;
+const bookHtml=p=>`<div class="book"><div class="spine">${esc(p.name)}</div><div class="cov"><div class="go" data-a="op" data-p="${p.id}"><div class="nm">${esc(p.name)}</div>${p.kind=='trpg'?`<div class="tbadge">🎲 TRPG・${esc(SYS[p.system]?.short||'汎用')}</div>`:''}<div class="meta"><span>${p.scenarios}シナリオ</span><span>${p.chapters}章</span><span>${p.members}人</span></div><div class="meta">${chip(p.role)}<span>更新 ${fmtT(p.updated)}</span></div></div>
+ ${SES.admin?`<div class="tbar2"><button data-a="pr" data-p="${p.id}" title="プロジェクト名を変更">✎ 名前</button><button data-a="perm" data-p="${p.id}" title="ユーザーごとの許可・シナリオごとの詳細許可">👥 権限</button><button data-a="pk" data-p="${p.id}" data-k="${p.kind=='trpg'?'':'trpg'}" title="TRPG用の画面を使えるようにします（台本データは消えません）">${p.kind=='trpg'?'通常に戻す':'🎲 TRPG化'}</button><button data-a="pd" data-p="${p.id}" title="削除（.trash に退避）">🗑 削除</button></div>`:''}</div></div>`;
 function showHome(){PID=null;VIEW=showHome;history.replaceState(0,'','#');
  sys(`${topBar('<b class="crumbb" style="padding:0">演出依頼資料集</b>')}<div class="sc wide"><div class="hero"><h1>プロジェクト</h1><div class="sub">${SES.projects.length?`参加中のプロジェクト ${SES.projects.length}件`:'参加しているプロジェクトはありません'}</div></div>
- <div class="pgrid">${SES.projects.map(bookHtml).join('')}${SES.admin?`<div class="book add"><div class="cov"><div class="nm">＋ 新しいプロジェクト</div><input id="npn" placeholder="プロジェクト名"><button data-a="pa">作成</button></div></div>`:''}</div>
+ <div class="pgrid">${SES.projects.map(bookHtml).join('')}${SES.admin?`<div class="book add"><div class="cov"><div class="nm">＋ 新しいプロジェクト</div><input id="npn" placeholder="プロジェクト名"><select id="npk" onchange="document.getElementById('nps').hidden=this.value!='trpg'"><option value="">通常（台本・演出）</option><option value="trpg">🎲 TRPGシナリオ</option></select><select id="nps" hidden>${Object.entries(SYS).map(([k,v])=>`<option value="${k}">${v.n}</option>`).join('')}</select><button data-a="pa">作成</button></div></div>`:''}</div>
  ${SES.projects.length||SES.admin?'':'<div class="card empty">管理者にプロジェクトへの参加を依頼してください。</div>'}<div class="msg"></div></div>`)}
 /* ---- プロジェクトページ → シナリオ(折り畳み) → 章 ---- */
 const OPEN=new Set();
 const scHtml=(sc,i,n)=>{const r=(S.roles||{})[sc.id]||S.base,pe=S.base=='edit',ed=r=='edit',cl=chsOf(sc.id);
  return`<details class="scn" data-sc="${sc.id}"${OPEN.has(sc.id)?' open':''}><summary><span class="ar">▸</span><span class="st"${pe?' title="ダブルクリックで名前を変更"':''}>${esc(sc.title)}</span><span class="meta" style="font-size:12px;color:var(--mute)">${cl.length}章${cl.length?'・'+tmShort(cl.map(chStats)):''}</span>${chip(r)}
-  <span class="tb">${SES.admin?`<button data-a="perm" data-p="${PID}" data-sc="${sc.id}" title="このシナリオを見られる人・詳細な許可">🔒 権限</button>`:''}${ed?`<button data-a="ca" data-sc="${sc.id}">＋ 章</button>`:''}${pe?`<button data-a="sr" data-sc="${sc.id}" title="シナリオ名を変更">✎ 名前</button><button data-a="su" data-sc="${sc.id}"${i?'':' disabled'} title="上へ">↑</button><button data-a="sdn" data-sc="${sc.id}"${i<n-1?'':' disabled'} title="下へ">↓</button><button data-a="sx" data-sc="${sc.id}" title="このシナリオを削除">🗑</button>`:''}</span></summary>
+  <span class="tb"><button data-a="bdo" data-sc="${sc.id}" title="このシナリオのフローチャート・マインドマップ・付箋・感情曲線">🗂 ボード</button>${SES.admin?`<button data-a="perm" data-p="${PID}" data-sc="${sc.id}" title="このシナリオを見られる人・詳細な許可">🔒 権限</button>`:''}${ed?`<button data-a="ca" data-sc="${sc.id}">＋ 章</button>`:''}${pe?`<button data-a="sr" data-sc="${sc.id}" title="シナリオ名を変更">✎ 名前</button><button data-a="su" data-sc="${sc.id}"${i?'':' disabled'} title="上へ">↑</button><button data-a="sdn" data-sc="${sc.id}"${i<n-1?'':' disabled'} title="下へ">↓</button><button data-a="sx" data-sc="${sc.id}" title="このシナリオを削除">🗑</button>`:''}</span></summary>
   <div class="body">${pdfBar(sc.id)}${cl.map((c,k)=>{const w=Object.values(S.layers).reduce((a,l)=>a+((l[c.id]?.strokes||[]).length),0);return`<div class="chl" data-a="oc" data-sc="${sc.id}" data-c="${c.id}"><span class="gh" ${ed?'data-a="nop" title="ドラッグで並べ替え・他のシナリオへ移動">⠿':'>'}</span><input type="checkbox" data-pc value="${c.id}" checked title="PDFに含める"><span class="no">第${k+1}章</span><span class="ti">${esc(c.title)}${chNew(c)}</span><span class="mt">${[tmShort([chStats(c)]),w?'書き込み '+w:''].filter(Boolean).join('　')}</span><span class="cb">${ed?`<button data-a="cr" data-c="${c.id}" title="章名を変更">✎</button><button data-a="cd" data-c="${c.id}" title="複製">⧉</button><button data-a="cm" data-c="${c.id}" title="別のシナリオへ移動">➜</button><button data-a="chd" data-c="${c.id}" title="削除">🗑</button>`:''}</span></div>`}).join('')||`<div class="empty">まだ章がありません。${ed?'「＋ 章」から追加できます。':''}</div>`}</div></details>`};
 function showProject(){VIEW=showProject;NEWM=null;applyVo();seenInit();const ss=scs(),pdfOk=ss.some(s=>S.pdf?.[s.id]!==false),anyCh=allChs().length>0;
  sys(`${topBar('<button data-a="hm">‹ プロジェクト一覧</button>')}<div class="sc wide"><div class="hero"><h1>${esc(S.project)}</h1><div class="sub">${chip(S.base)}　シナリオ ${ss.length}件　${tmShort(allChs().map(chStats))}</div></div>
- <div class="r">${S.base=='edit'?'<button data-a="sa" class="on">＋ シナリオを追加</button>':''}${anyCh?'<button data-a="dc" title="世界観・用語・キャラクター。同じプロジェクトのシナリオ・章すべてで共有されます">📚 設定資料（プロジェクト共通）</button>':''}<button data-a="tmo" title="章・シナリオ・プロジェクトの文字数と読み時間">📊 文字数<span class="vo">・読み時間</span></button><button data-a="sho" title="キャラクターごとのセリフだけを表にします（PDF・CSV）">🎙 話者別セリフシート</button><button data-a="ino" title="演出指示の一覧・未対応の絞り込み">📝 指示一覧</button><button data-a="cue" title="BGM・SEなど「種類：内容」の指示を台本の順に表にします">🎬 キューシート</button><button data-a="fnd" title="全章まとめて検索・置換">🔎 検索・置換</button><button data-a="imp" title="「名前：セリフ」形式の台本を取り込みます">📥 台本取り込み</button><button data-a="dlr" title="削除した章を元に戻します">🗑 削除した章</button>${SES.admin?`<button data-a="perm" data-p="${PID}">👥 プロジェクトの権限</button>`:''}<span class="hint">シナリオを開いて章を選ぶと、編集画面に進みます。章の左の ⠿ をドラッグで並べ替え・他のシナリオへ移動できます。</span></div>
+ <div class="r">${S.kind=='trpg'?'<button data-a="t_open" class="on">🎲 TRPG画面へ</button>':''}${S.base=='edit'?'<button data-a="sa" class="on">＋ シナリオを追加</button>':''}${anyCh?'<button data-a="dc" title="世界観・用語・キャラクター。同じプロジェクトのシナリオ・章すべてで共有されます">📚 設定資料（プロジェクト共通）</button>':''}<button data-a="bdo" data-sc="" title="フローチャート・マインドマップ・付箋・感情曲線（プロジェクト共通）">🗂 ボード</button><button data-a="tmo" title="章・シナリオ・プロジェクトの文字数と読み時間">📊 文字数<span class="vo">・読み時間</span></button><button data-a="sho" title="キャラクターごとのセリフだけを表にします（PDF・CSV）">🎙 話者別セリフシート</button><button data-a="ino" title="演出指示の一覧・未対応の絞り込み">📝 指示一覧</button><button data-a="cue" title="BGM・SEなど「種類：内容」の指示を台本の順に表にします">🎬 キューシート</button><button data-a="fnd" title="全章まとめて検索・置換">🔎 検索・置換</button><button data-a="imp" title="「名前：セリフ」形式の台本を取り込みます">📥 台本取り込み</button><button data-a="dlr" title="削除した章を元に戻します">🗑 削除した章</button>${SES.admin?`<button data-a="perm" data-p="${PID}">👥 プロジェクトの権限</button>`:''}<span class="hint">シナリオを開いて章を選ぶと、編集画面に進みます。章の左の ⠿ をドラッグで並べ替え・他のシナリオへ移動できます。</span></div>
  ${ss.length?pjPanel():''}
  ${ss.length?`<div class="card pjpdf"><b>📄 プロジェクト全体を1つのPDFにする</b><div class="pdfbar"><label><input type="checkbox" data-o="cover" checked>プロジェクト表紙</label><label><input type="checkbox" data-o="door" checked>シナリオごとの扉</label><label><input type="checkbox" data-o="dict" checked>設定資料</label><label><input type="checkbox" data-o="rule"${RULE()?' checked':''}>メモ罫線</label><button class="stamp" data-a="pdfall"${pdfOk?'':' disabled title="PDF出力が許可されたシナリオがありません"'}>📄 全体をPDF出力</button></div><div class="hint">各シナリオ内でチェックされた章が対象です（初期はすべて）。 <button data-a="chall" style="padding:1px 8px;font-size:12px">すべて選択</button> <button data-a="chnone" style="padding:1px 8px;font-size:12px">すべて解除</button></div></div>`:''}
  ${ss.map((s,i)=>scHtml(s,i,ss.length)).join('')||'<div class="card empty">このプロジェクトで見られるシナリオはありません。</div>'}<div class="msg"></div></div>`)}
@@ -1005,7 +1091,7 @@ async function boot(){try{const r=await fetch('/api/session');if(r.status==401)r
   if(m&&SES.projects.some(p=>p.id==m[1]))return openProject(m[1],m[2]);if(SES.mustChange)return showMy(true);showHome()}
  catch(e){document.body.innerHTML='<p style="padding:2em">サーバーに接続できません。run.bat / run.sh（または ScenarioBrief）から起動してください。<br>他のPC/iPadからは、起動した画面に表示されるURLで開いてください。</p>'}}
 async function openProject(pid,cid){PID=pid;for(const k in IMG)delete IMG[k];S.cur=undefined;S.sc=undefined;ct=undefined;hist=[];reds=[];
- try{await load();chSel();if(cid&&S.chapters[cid])return openChapter(S.chapters[cid].sc,cid);location.hash='p='+pid;showProject();if(SES.mustChange)showMy(true)}
+ try{await load();chSel();if(cid&&S.chapters[cid])return openChapter(S.chapters[cid].sc,cid);location.hash='p='+pid;if(S.kind=='trpg')showTr('home');else showProject();if(SES.mustChange)showMy(true)}
  catch(e){PID=null;showHome();toast('このプロジェクトを開けませんでした')}}
 function applyRole(){const r=S.role||'view';document.body.dataset.role=r;applyVo();
  $$('#nc,#cu,#cd,#cx,#bgch,#cori,#cwm,#rbn,#rub,#lfo,#fsz').forEach(x=>x.classList.add('ed'));
@@ -1031,9 +1117,9 @@ function mora(t){let n=0;for(const ch of t){if(/[ゃゅょャュョぁぃぅぇ�
 function seg(t,T,sp){t=RDG(t.replace(PZ,''));return mora(t)/sp+(t.match(/[、，,]+/g)||[]).length*T.cm+(t.match(/[。．！？!?…‥]+/g)||[]).length*T.pr}
 function chStats(c){const T=TMS(),sp=spkOf(c.id),tk=mg2('takes',c.id),cnt={},o={dc:0,nc:0,ds:0,ns:0,ps:0,dl:0,spk:{},rec:{ok:0,rt:0,rec:0,none:0}};
  for(const l of String(c.text||'').split('\n')){if(PARSE(l))continue;
-  for(const m of l.matchAll(/「[^」]*」/g)){const e=plain(esc(m[0])),k=h(e)+'.'+(cnt[e]=(cnt[e]||0)+1),d=S.dict[(sp[k]||[])[0]],body=m[0].slice(1,-1),pz=pzSum(body),ch=vch(body).length,spd=T.sp*((d&&+d.spd)||100)/100,sec=seg(body,T,spd)+T.gp;
+  const dm=[];for(const m of l.matchAll(/「[^」]*」/g)){const e=plain(esc(m[0])),k=h(e)+'.'+(cnt[e]=(cnt[e]||0)+1);if(NARQ(sp,k))continue;dm.push(m);const d=S.dict[(sp[k]||[])[0]],body=m[0].slice(1,-1),pz=pzSum(body),ch=vch(body).length,spd=T.sp*((d&&+d.spd)||100)/100,sec=seg(body,T,spd)+T.gp;
    o.dc+=ch;o.ds+=sec;o.ps+=pz;o.dl++;const nm=d&&!d.del?d.name:'（話者未指定）',q=o.spk[nm]??={n:0,ch:0,s:0};q.n++;q.ch+=ch;q.s+=sec+pz;const r=tk[k];o.rec[r&&r.s?r.s:'none']++}
-  const rest=l.replace(/「[^」]*」/g,'');o.ps+=pzSum(rest);o.nc+=vch(rest).length;o.ns+=seg(rest,T,T.np)}
+  const rest=dm.reduceRight((x,m)=>x.slice(0,m.index)+x.slice(m.index+m[0].length),l);o.ps+=pzSum(rest);o.nc+=vch(rest).length;o.ns+=seg(rest,T,T.np)}
  o.chars=o.dc+o.nc;o.sec=o.ds+o.ps+(TMS().nar?o.ns:0);return o}
 function sumSt(a){const o={dc:0,nc:0,ds:0,ns:0,ps:0,dl:0,chars:0,sec:0,spk:{},rec:{ok:0,rt:0,rec:0,none:0}};for(const s of a){for(const k of['dc','nc','ds','ns','ps','dl','chars','sec'])o[k]+=s[k];for(const k in s.rec)o.rec[k]+=s.rec[k];for(const[n,q]of Object.entries(s.spk)){const t=o.spk[n]??={n:0,ch:0,s:0};t.n+=q.n;t.ch+=q.ch;t.s+=q.s}}return o}
 const tmShort=a=>{const s=sumSt(a);return s.chars?`${fnum(s.chars)}字${VO()?`・約${fmtS(s.sec)}`:''}`:''};
@@ -1113,7 +1199,7 @@ Object.assign(ACT,{cmadd(){const x=$('#cmx').value.trim();if(!x||!need())return;
 /* ---- 話者別セリフシート ---- */
 let SHV={scope:'sc',names:null,ctx:0,rec:1,tm:1,rb:1};
 function sheetItems(scope,names){const T=TMS(),out=[];for(const c of scopeChs(scope)){const sp=spkOf(c.id),tk=mg2('takes',c.id),cnt={},L=String(c.text||'').split('\n');let qi=qnMode()==2?qBase(c):0;
-  L.forEach((l,i)=>{if(PARSE(l))return;for(const m of l.matchAll(/「[^」]*」/g)){const e=plain(esc(m[0])),k=h(e)+'.'+(cnt[e]=(cnt[e]||0)+1),d=S.dict[(sp[k]||[])[0]],nm=d&&!d.del?d.name:'（話者未指定）';qi++;if(!names.includes(nm))continue;const body=m[0].slice(1,-1),spd=T.sp*((d&&+d.spd)||100)/100;
+  L.forEach((l,i)=>{if(PARSE(l))return;for(const m of l.matchAll(/「[^」]*」/g)){const e=plain(esc(m[0])),k=h(e)+'.'+(cnt[e]=(cnt[e]||0)+1);if(NARQ(sp,k))continue;const d=S.dict[(sp[k]||[])[0]],nm=d&&!d.del?d.name:'（話者未指定）';qi++;if(!names.includes(nm))continue;const body=m[0].slice(1,-1),spd=T.sp*((d&&+d.spd)||100)/100;
    const near=j=>{const t=(L[j]||'').trim();return t&&!/「/.test(t)&&!PARSE(t)?vch(t)?BASE(t.replace(PZ,'')).trim():'':''};
    out.push({nm,c,qn:qi,ln:i+1,text:SHV.rb?m[0].replace(RB,(x,a,b,cc,dd)=>(a||cc)+'（'+(b||dd)+'）'):BASE(m[0]),ch:vch(body).length,sec:seg(body,T,spd)+pzSum(body)+T.gp,tk:tk[k]||{},pre:near(i-1),post:near(i+1)})}})}return out}
 function sheetNames(){const m={};for(const c of scopeChs(SHV.scope))for(const[n,q]of Object.entries(chStats(c).spk)){const t=m[n]??={n:0,s:0};t.n+=q.n;t.s+=q.s}return m}
@@ -1157,10 +1243,10 @@ const VO=()=>!S.look||S.look.vo!==0;
 function applyVo(){const v=VO();document.body.dataset.vo=v?'1':'0';$$('#tp optgroup').forEach(g=>{if(g.label=='ASMR専用'){g.hidden=!v;g.disabled=!v}});if(!v&&tool=='rec')setTool('move')}
 function setVo(v){if(S.base!='edit')return toast('プロジェクトの編集権限が必要です');S.look={...(S.look||{}),vo:v?1:0};mk('project.json');save();applyVo();refreshAll();toast(v?'ボイス・ASMR機能をオンにしました':'ボイス・ASMR機能をオフにしました（データは消えません）')}
 /* ---- 「」のセリフ一覧 (話者・テイクのキーと同じ数え方) ---- */
-const QRE=/「[^」]*」/g;
+const QRE=/「[^」]*」/g,NARQ=(sp,k)=>{const v=sp&&sp[k];return!!v&&v[0]=='-'};
 function quotesOf(text){const o=[],cnt={};String(text||'').split('\n').forEach((l,i)=>{if(PARSE(l))return;for(const m of l.matchAll(QRE)){const e=plain(esc(m[0])),k=h(e)+'.'+(cnt[e]=(cnt[e]||0)+1);o.push({k,t:BASE(m[0].slice(1,-1)),ln:i,ix:m.index})}});return o}
 const qcount=t=>{let n=0;for(const l of String(t||'').split('\n'))if(!PARSE(l))n+=(l.match(QRE)||[]).length;return n};
-const QN={n:0},qnMode=()=>LOOK().qn||1,qBase=c=>{let n=0;for(const x of chsOf(c.sc)){if(x.id==c.id)break;n+=qcount(x.text)}return n};
+const QN={n:0},qnMode=()=>LOOK().qn||1,qBase=c=>{let n=0;for(const x of chsOf(c.sc)){if(x.id==c.id)break;const sp=spkOf(x.id);n+=quotesOf(x.text).filter(q=>!NARQ(sp,q.k)).length}return n};
 /* ---- セリフを書き換えても、話者・収録メモが外れない仕組み ----
    章に「キー対応表 rl」を残す。 rl=[{t:時刻, m:{旧キー:新キー|null}}]。
    読み込み時、各ユーザーの記録(speakers/takes)のうち、対応表の時刻より古いものだけを新キーに読み替える。 */
@@ -1261,8 +1347,8 @@ Object.assign(ACT,{prg(){if(onPj()&&!$('#dlg').hidden===false)PRV.scope='pj';prg
  incsv(){const{list}=instFilt();csvDl([['章','ページ','種類','内容','担当','書いた人','対応','コメント数']].concat(list.map(r=>[r.c.title,r.pg,r.lab,r.st.s,r.as,r.u,r.done?'済':'未',r.cm])),[S.project,'指示一覧'].filter(Boolean).join('_'))}});
 /* ---- キューシート (BGM・SE・照明・カメラなど「種類：内容」の演出指示を、台本の順に表にする) ---- */
 function chTL(c){const T=TMS(),sp=spkOf(c.id),tk=0,cnt={},out=[];let t=0;
- for(const l of String(c.text||'').split('\n')){if(PARSE(l))continue;for(const m of l.matchAll(QRE)){const e=plain(esc(m[0])),k=h(e)+'.'+(cnt[e]=(cnt[e]||0)+1),d=S.dict[(sp[k]||[])[0]],body=m[0].slice(1,-1),spd=T.sp*((d&&+d.spd)||100)/100;out.push(t);t+=seg(body,T,spd)+T.gp+pzSum(body)}
-  const rest=l.replace(QRE,'');t+=pzSum(rest)+(T.nar?seg(rest,T,T.np):0)}return out}
+ for(const l of String(c.text||'').split('\n')){if(PARSE(l))continue;const dm=[];for(const m of l.matchAll(QRE)){const e=plain(esc(m[0])),k=h(e)+'.'+(cnt[e]=(cnt[e]||0)+1);if(NARQ(sp,k))continue;dm.push(m);const d=S.dict[(sp[k]||[])[0]],body=m[0].slice(1,-1),spd=T.sp*((d&&+d.spd)||100)/100;out.push(t);t+=seg(body,T,spd)+T.gp+pzSum(body)}
+  const rest=dm.reduceRight((x,m)=>x.slice(0,m.index)+x.slice(m.index+m[0].length),l);t+=pzSum(rest)+(T.nar?seg(rest,T,T.np):0)}return out}
 async function cueLayout(cl){const keep={cur:S.cur,sc:S.sc,tab:ct},res={};
  try{sel=null;tab('v');for(const c of cl){S.sc=c.sc;S.cur=c.id;render();const q=[],v={};$$('#area .pg').forEach((pg,pi)=>{const pr=pg.getBoundingClientRect(),k=pr.width/pg.offsetWidth||1;v[pi]=!!pg.g.vert;pg.querySelectorAll('.dl').forEach(sp=>{const r=sp.getClientRects()[0];if(!r)return;q.push({pg:pi,x:(r.left+r.width/2-pr.left)/k,y:(r.top+r.height/2-pr.top)/k,v:!!pg.g.vert})})});res[c.id]={q,v};await new Promise(r=>setTimeout(r,0))}}
  finally{S.sc=keep.sc;S.cur=keep.cur;chSel();ct=keep.tab;if(keep.tab)tab(keep.tab);else $$('#main>section').forEach(x=>x.classList.remove('on'))}return res}
@@ -1330,10 +1416,19 @@ async function delDlg(){let a=[];try{a=await(await api('GET','/api/history?delet
  dlgOpen(`<h3>🗑 削除した章を元に戻す</h3><div class="hint">削除した章は、削除前の本文が履歴に残っています。元のシナリオか、別のシナリオに戻せます。他の人が付けた書き込みも、データが残っていれば一緒に戻ります。</div>${a.map(x=>`<div class="card" data-c="${x.c}"><div class="r"><b style="flex:1">${esc(x.title||'(無題)')}</b><small class="hint">${fnum(x.len)}字・${esc(x.by||'?')}が削除（${fmtT(x.ts/1000)}）</small></div><div class="r"><label>戻す先 <select data-r="sc">${es.map(s=>`<option value="${s.id}"${s.id==x.sc?' selected':''}>${esc(s.title)}${s.id==x.sc?'（元の場所）':''}</option>`).join('')}</select></label><button data-a="delr" data-c="${x.c}" class="on">戻す</button></div>${x.scOk?'':'<div class="hint">元のシナリオはもうありません</div>'}</div>`).join('')||'<div class="empty">戻せる章はありません</div>'}<div class="r"><button data-a="dx">閉じる</button></div>`)}
 Object.assign(ACT,{dlr(){return delDlg()},async delr(b){const sc=b.closest('.card').querySelector('[data-r=sc]').value;if(!sc)return toast('戻す先のシナリオがありません');await api('POST','/api/history',JSON.stringify({restore:b.dataset.c,sc}));await load();chSel();OPEN.add(sc);dlgClose();if(onPj())showProject();else tab(ct||'v');toast('章を元に戻しました')}});
 /* ---- 台本ツールのメニュー ---- */
-function toolsDlg(){const vo=VO(),pe=S.base=='edit';dlgOpen(`<h3>🧰 台本ツール</h3><div class="grid2"><button data-a="tmo">📊 文字数${vo?'・読み時間':''}</button><button data-a="sho">🎙 話者別セリフシート</button><button data-a="ino">📝 指示一覧</button><button data-a="prg">📈 進行状況</button><button data-a="cue">🎬 キューシート</button><button data-a="fnd">🔎 検索・置換</button><button data-a="imp">📥 台本形式の取り込み</button><button data-a="hio"${cp()?'':' disabled'}>🕘 版履歴</button><button data-a="dlr">🗑 削除した章を戻す</button><button class="vo" data-a="auo">♪ 音源一覧</button></div>
+function toolsDlg(){const vo=VO(),pe=S.base=='edit';dlgOpen(`<h3>🧰 台本ツール</h3><div class="grid2"><button data-a="tmo">📊 文字数${vo?'・読み時間':''}</button><button data-a="sho">🎙 話者別セリフシート</button><button data-a="ino">📝 指示一覧</button><button data-a="prg">📈 進行状況</button><button data-a="cue">🎬 キューシート</button><button data-a="fnd">🔎 検索・置換</button><button data-a="qs"${cp()?'':' disabled'}>🧩 「」の仕分け</button><button data-a="imp">📥 台本形式の取り込み</button><button data-a="hio"${cp()?'':' disabled'}>🕘 版履歴</button><button data-a="dlr">🗑 削除した章を戻す</button><button class="vo" data-a="auo">♪ 音源一覧</button></div>
  <div class="card"><label><input type="checkbox" data-a="voc"${vo?' checked':''}${pe?'':' disabled'}> <b>ボイス・ASMR向けの機能を使う</b></label><div class="hint">オフにすると、読み時間・収録メモ・音源リンク・ASMR専用ラベルなどを画面から隠します（書き込んだデータは消えません）。${pe?'プロジェクト全員に反映されます。':'変更にはプロジェクトの編集権限が必要です。'}</div></div>
  <div class="hint">本文に <b>（間3秒）</b> のように書くと、ページ上で「間」として表示されます。${vo?'読み時間にも入ります。セリフは「収録メモ」ツール(マイクのアイコン)で、テイク番号・OK・リテイクを記録できます。':''}セリフに番号を振るには「🖋 印鑑・マーカー設定」の「セリフ番号」を使います。</div><div class="r"><button data-a="dx">閉じる</button></div>`)}
 Object.assign(ACT,{imp(){impDlg()}});
+/* ---- 「」の仕分け: 地の文の中の「」をセリフから外す ---- */
+function qsDlg(){const c=cp();if(!c)return toast('章を開いてから使ってください');const sp=spkOf(c.id),L=String(c.text||'').split('\n'),qs=quotesOf(c.text);
+ dlgOpen(`<h3>🧩 「」の仕分け</h3><div class="hint">地の文の中の「」（言葉の強調・思考・題名など）を、セリフから外します。チェックした「」は、話者・セリフ番号・セリフの文字数／読み時間・キューシートの対象外になり、地の文として数えます。あなたの書き込みとして保存され、本文は変わりません。</div>
+ <div class="r"><label>文字数が <input type="number" id="qsn" value="4" min="1" max="99"> 字以下の「」を</label><button data-a="qsm">まとめてチェック</button><button data-a="qsa">すべて外す</button><span class="hint">${qs.length}個</span></div>
+ <div class="qsl">${qs.length?qs.map(q=>`<label class="qsr"><input type="checkbox" data-qk="${q.k}"${NARQ(sp,q.k)?' checked':''}><span class="pre">${esc(BASE(L[q.ln].slice(Math.max(0,q.ix-10),q.ix)))}</span><b>「${esc(q.t)}」</b></label>`).join(''):'<div class="hint" style="padding:10px">この章には「」がありません。</div>'}</div>
+ <div class="r"><button data-a="qsv" class="on">この章に反映</button><button data-a="dx">閉じる</button></div>`)}
+Object.assign(ACT,{qs(){qsDlg()},qsm(){const n=+$('#qsn').value||4;const qs=quotesOf(cp().text),m=new Map(qs.map(q=>[q.k,q.t]));$$('#dlg [data-qk]').forEach(x=>{if(vch(m.get(x.dataset.qk)||'').length<=n)x.checked=true})},qsa(){$$('#dlg [data-qk]').forEach(x=>x.checked=false)},
+ qsv(){if(!need())return;const c=cp(),sp=spkOf(c.id),m=mine().speakers,ts=Date.now(),ch=[];$$('#dlg [data-qk]').forEach(x=>{const k=x.dataset.qk,was=NARQ(sp,k);if(x.checked&&!was)ch.push([k,['-',ts]]);else if(!x.checked&&was)ch.push([k,['',ts]])});
+  if(!ch.length){dlgClose();return toast('変更はありません')}const old=ch.map(([k])=>m[k]);act(()=>ch.forEach(([k,v])=>m[k]=v),()=>ch.forEach(([k],i)=>old[i]?m[k]=old[i]:delete m[k]),1);dlgClose();toast(ch.length+'個の「」の扱いを変えました')}});
 /* ---- プロジェクトページの上段（進み具合・更新・機能スイッチ） ---- */
 function pjPanel(){const rows=instAll('pj'),n=rows.length,d=rows.filter(r=>r.done).length,cm=rows.filter(r=>r.cm&&!r.res).length,nw=Object.entries(NEWM||(NEWM=newMap())),pe=S.base=='edit';
  return`<div class="tiles"><div class="tile"><div class="tl">指示の進み具合</div><div class="r"><div class="big">${pct(d,n)}<small>%</small></div><div style="flex:1;min-width:90px">${bar2(d,n)}</div></div><div class="hint">対応済み ${d} / ${n}件${cm?`・未解決コメント ${cm}件`:''}</div><div class="r"><button data-a="prg">詳しく見る</button><button data-a="ino">指示一覧</button></div></div>
@@ -1378,5 +1473,690 @@ Object.assign(ACT,{avp(){$('#avf').click()},
 document.addEventListener('change',e=>{const t=e.target;if(t.id=='avf'&&t.files[0]){const f=t.files[0];t.value='';const im=new Image(),u=URL.createObjectURL(f);im.onload=()=>{URL.revokeObjectURL(u);AVIMG=im;AVT={z:1,x:0,y:0};dlgOpen(`<h3>アイコンを切り抜く</h3><div class="avcrop"><canvas id="avc" width="440" height="440"></canvas><label>拡大<input type="range" id="avz" min="1" max="4" step="0.05" value="1"></label><label>左右<input type="range" id="avx" min="-100" max="100" value="0"></label><label>上下<input type="range" id="avy" min="-100" max="100" value="0"></label><div class="r"><button data-a="avok" class="on">この画像にする</button><button data-a="dx">やめる</button></div></div>`);$('#dlg .dlgb').oninput=ev=>{if(ev.target.id=='avz')AVT.z=+ev.target.value;if(ev.target.id=='avx')AVT.x=+ev.target.value;if(ev.target.id=='avy')AVT.y=+ev.target.value;avDraw()};avDraw()};im.onerror=()=>{URL.revokeObjectURL(u);toast('画像を読み込めませんでした')};im.src=u}});
 document.addEventListener('input',e=>{if(e.target.id=='hc1'||e.target.id=='hc2'){prefSet('hero',{c1:$('#hc1').value,c2:$('#hc2').value});heroApply()}});
 $('#pas').onchange=()=>{if(sel&&sel.t=='text')setP({as:$('#pas').value.trim()||undefined})};
+/* ================= v7: TRPGシナリオ制作 ================= */
+/* データ: S.trpgData[コレクション][id] = 項目。1項目=1ファイル(trpg/<コレクション>/<id>.json)。設定は project.json の trpg に保存。 */
+const TRC=['scene','npc','enemy','clue','handout','place','item','table','event','doc','sheet'];
+let TR={v:'home',sel:{},q:'',flow:'scene',log:[]},TRSKIP=false;
+const TRD=()=>S.trpgData??={},trc=c=>(TRD()[c]??={}),trCfg=()=>S.trpg??={system:'generic'};
+const trEd=()=>S.base=='edit',trPath=(c,i)=>`trpg/${c}/${i}.json`;
+const trItems=c=>Object.values(trc(c)).sort((a,b)=>(a.ord??1e9)-(b.ord??1e9)||String(a.id).localeCompare(b.id));
+const trTouch=(c,it)=>{it.upd=Date.now();it.upby=S.me;mk(trPath(c,it.id));save()};
+const trMeta=()=>trc('meta').main??(trc('meta').main={id:'main'});
+const trName=(c,i)=>{const x=trc(c)[i];return x?(x.name||x.title||'（無題）'):''};
+
+/* ---- システムごとの雛形 ---- */
+const ST_COMMON=['導入','探索','調査','会話','交渉','戦闘','イベント','判定','クライマックス','エンディング','幕間','その他'];
+const R_=(...a)=>a.map(x=>({l:x,v:''}));
+const SYS={
+ generic:{n:'システム非依存（汎用）',short:'汎用',sceneTypes:ST_COMMON,
+  npc:R_('HP','MP','攻撃','防御','素早さ'),enemy:R_('HP','MP','攻撃','防御','素早さ'),
+  atk:[['n','攻撃・技'],['hit','命中'],['dmg','ダメージ'],['note','備考']],chk:'例：目星 / 難易度12 / 2d6+技能',
+  extra:{}},
+ coc:{n:'クトゥルフ神話TRPG',short:'CoC',sceneTypes:[...ST_COMMON,'SANチェック','資料調査','ホラー演出'],
+  npc:R_('STR','CON','SIZ','DEX','INT','POW','APP','EDU','HP','MP','SAN','DB','ビルド','移動'),
+  enemy:R_('STR','CON','SIZ','DEX','INT','POW','HP','MP','DB','ビルド','移動','装甲','SAN喪失'),
+  atk:[['n','攻撃'],['hit','技能値%'],['dmg','ダメージ'],['note','備考']],chk:'例：目星 / 通常 / 成功：…',
+  extra:{handout:[{k:'bg',l:'背景・推奨職業',t:'long'},{k:'rec',l:'推奨技能',t:'text'}],npc:[{k:'job',l:'職業',t:'text',w:'half'}]}},
+ sw:{n:'ソード・ワールド2.5',short:'SW',sceneTypes:[...ST_COMMON,'冒険・探索','ダンジョン','野営'],
+  npc:R_('種族','レベル','HP','MP','生命抵抗力','精神抵抗力','回避力','防護点'),
+  enemy:R_('知名度/弱点値','レベル','知能','知覚','言語','生息地','弱点','先制値','移動速度','生命抵抗力','精神抵抗力','HP','MP'),
+  atk:[['n','部位・攻撃'],['hit','命中力'],['dmg','打撃点'],['note','回避力/防護点/HP/MP'],],chk:'例：冒険者＋敏捷 / 目標値10 / 失敗：…',
+  extra:{handout:[{k:'rec',l:'推奨種族・クラス',t:'text'}],enemy:[{k:'know',l:'魔物知識判定の内容',t:'long'}]}},
+ insane:{n:'インセイン（情報共有型ホラー）',short:'インセイン',sceneTypes:['オープニング','ミドル','クライマックス','エンディング','幕間','その他'],
+  npc:R_('種別','能力','特技','弱点'),enemy:R_('種別','攻撃','特殊能力','弱点'),
+  atk:[['n','行動・攻撃'],['hit','判定'],['dmg','効果'],['note','備考']],chk:'例：特技 / 目標値 / 失敗：…',
+  extra:{handout:[{k:'fear',l:'恐怖心',t:'text',w:'half'},{k:'bond',l:'縁・関係',t:'text',w:'half'}]}}
+};
+const sysN=()=>SYS[trCfg().system]||SYS.generic;
+
+/* ---- 項目のスキーマ。t: text long num sel bool tags img ref refs rows / sec:GMだけ / ph:例 ---- */
+const mk1=(k,l,t,o,x)=>({k,l,t,o,...x});
+function FLD(c){const Y=sysN(),ex=Y.extra[c]||[];let f;
+ const T=(k,l,x)=>mk1(k,l,'text',0,x),L=(k,l,x)=>mk1(k,l,'long',0,x);
+ if(c=='meta')f=[T('title','タイトル'),T('sub','サブタイトル・キャッチコピー'),T('author','作者',{w:'half'}),T('version','バージョン',{w:'half'}),T('players','人数',{w:'half',ph:'例：3〜4人'}),T('time','プレイ時間',{w:'half',ph:'例：3〜4時間（ボイセ/テキセ可）'}),T('diff','難易度・推奨',{w:'half'}),T('date','公開日・更新日',{w:'half'}),mk1('genre','ジャンル・タグ','tags'),mk1('cover','表紙画像','img'),L('synopsis','あらすじ（公開用）'),L('pcCond','PCの条件・作成ガイド'),L('tone','注意事項（ショッキングな表現・配慮）'),L('prep','準備するもの'),L('rules','特別ルール・ハウスルール'),L('credit','クレジット・配布条件・二次利用'),L('truth','真相（GMのみ）',{sec:1}),L('flow','全体の流れ（GMのみ）',{sec:1}),L('gmnotes','GMへのアドバイス',{sec:1})];
+ else if(c=='scene')f=[mk1('type','種別','sel','@st',{w:'half'}),mk1('place','場所','ref','place',{w:'half'}),T('time','時間・日時',{w:'half'}),mk1('min','目安時間（分）','num',0,{w:'half'}),L('summary','概要'),L('read','読み上げ・描写（プレイヤーに見せる）'),L('gm','GM向け進行・裏事情',{sec:1}),L('enter','開始条件・きっかけ'),mk1('npcs','登場NPC','refs','npc'),mk1('enemies','登場する敵','refs','enemy'),mk1('clues','得られる手がかり','refs','clue'),mk1('items','入手できるもの','refs','item'),mk1('checks','判定','rows',[{k:'skill',l:'技能・判定'},{k:'diff',l:'難易度・目標'},{k:'ok',l:'成功'},{k:'ng',l:'失敗'}],{ph:Y.chk}),mk1('exits','分岐・次のシーン','rows',[{k:'to',l:'行き先',t:'ref:scene'},{k:'cond',l:'条件'},{k:'note',l:'備考'}]),T('reward','報酬・成長'),T('cue','演出（BGM・SE・照明）')];
+ else if(c=='npc')f=[T('kana','よみがな',{w:'half'}),T('role','立場・役割',{w:'half'}),T('age','年齢',{w:'half'}),T('gender','性別',{w:'half'}),mk1('img','立ち絵・イメージ','img'),L('appearance','外見・第一印象'),L('personality','性格・口調'),T('speech','セリフ例'),T('goal','目的・動機'),L('secret','秘密・裏の顔（GMのみ）',{sec:1}),mk1('stats','能力値','rows',[{k:'l',l:'項目'},{k:'v',l:'値'}],{preset:'npc'}),L('skills','技能・特技・装備'),mk1('rel','関係','rows',[{k:'who',l:'相手',t:'ref:npc'},{k:'rel',l:'関係'}]),...ex];
+ else if(c=='enemy')f=[T('kind','種別',{w:'half'}),T('lv','レベル・脅威度',{w:'half'}),T('count','数・出現数',{w:'half'}),mk1('img','画像','img'),L('desc','外見・描写'),mk1('stats','能力値','rows',[{k:'l',l:'項目'},{k:'v',l:'値'}],{preset:'enemy'}),mk1('atk','攻撃・行動','rows',Y.atk.map(([k,l])=>({k,l}))),mk1('abil','特殊能力','rows',[{k:'n',l:'名称'},{k:'t',l:'効果',t:'long'}]),L('tactics','戦術・行動方針'),T('weak','弱点'),T('loot','ドロップ・報酬'),...ex];
+ else if(c=='clue')f=[mk1('kind','種別','sel',['情報','物証','証言','秘密','手がかり','噂'],{w:'half'}),mk1('imp','重要度','sel',['必須','重要','補足'],{w:'half'}),mk1('place','入手場所','ref','place',{w:'half'}),mk1('scene','入手シーン','ref','scene',{w:'half'}),T('how','入手方法・判定'),L('body','内容（プレイヤーに伝える文）'),L('gm','真相との関係・GM向け',{sec:1}),mk1('req','前提となる手がかり','refs','clue'),mk1('unlock','わかること・つながる先','refs','clue')];
+ else if(c=='handout')f=[mk1('kind','種類','sel',['PC用ハンドアウト','共通配布物','導入','手紙・文書','メモ','地図','その他'],{w:'half'}),T('pc','対象（PC1・探索者A など）',{w:'half'}),T('rel','立場・関係'),L('body','本文（そのまま渡す文章）'),L('mission','使命・目的・達成条件'),L('secret','秘密（そのPCだけが知ること）'),mk1('img','画像・資料','img'),T('timing','配布タイミング（GM向け）',{sec:1}),...ex];
+ else if(c=='place')f=[mk1('kind','種類','sel',['屋内','屋外','街','施設','ダンジョン','乗り物','その他'],{w:'half'}),mk1('map','地図・画像','img'),mk1('pins','地図の印','pins'),L('desc','説明（公開）'),L('read','読み上げ・描写'),L('gm','GM向け・仕掛け',{sec:1})];
+ else if(c=='item')f=[T('kind','種類',{w:'half'}),T('value','価値・価格',{w:'half'}),mk1('img','画像','img'),L('desc','説明'),L('effect','効果・データ'),T('where','入手場所'),L('gm','GM向け',{sec:1})];
+ else if(c=='table')f=[T('dice','ダイス',{w:'half',ph:'例：1d6 / 2d6 / 1d100 / d66'}),mk1('rows','表','rows',[{k:'roll',l:'出目'},{k:'text',l:'結果',t:'long'}]),L('note','使い方・補足')];
+ else if(c=='event')f=[T('when','時刻・ターン',{w:'half'}),mk1('trig','きっかけ','sel',['時限','条件','PCの行動','常時'],{w:'half'}),mk1('scene','関連シーン','ref','scene',{w:'half'}),mk1('clock','カウントダウン（残り）','num',0,{w:'half'}),L('desc','起こること'),L('gm','GM向け・対処',{sec:1})];
+ else if(c=='doc')f=[mk1('kind','種類','sel',['導入','世界観','背景','ルール補足','エンディング','GM注意','クレジット','その他'],{w:'half'}),L('body','本文',{big:1})];
+ else f=[];
+ return f}
+const CN={scene:['シーン','🎬'],npc:['NPC・登場人物','🧑'],enemy:['敵・エネミー','👹'],clue:['手がかり・情報','🔎'],handout:['ハンドアウト・配布資料','📜'],place:['場所・マップ','🗺'],item:['アイテム・報酬','🎁'],table:['表（ランダム表など）','🎲'],event:['年表・時限イベント','⏳'],doc:['資料・文章','📄'],sheet:['キャラクターシート','📋']};
+const CNEW={scene:'新しいシーン',npc:'新しいNPC',enemy:'新しい敵',clue:'新しい手がかり',handout:'新しいハンドアウト',place:'新しい場所',item:'新しいアイテム',table:'新しい表',event:'新しいイベント',doc:'新しい資料',sheet:'新しいキャラクターシート'};
+const PLAYC=new Set(['handout','place','table','doc','sheet']); /* プレイヤー版に出せる種類 */
+const SCN_COL={導入:'#2f7d6b',探索:'#4a74b8',調査:'#4a74b8',会話:'#7b62b3',交渉:'#7b62b3',戦闘:'#c24848',イベント:'#c98a2e',判定:'#b8903a',クライマックス:'#b0366c',エンディング:'#3d7f9e',幕間:'#7a7f87',その他:'#7a7f87',SANチェック:'#8d3fa0',資料調査:'#4a74b8',ホラー演出:'#8d3fa0','冒険・探索':'#4a74b8',ダンジョン:'#8a6b3a',野営:'#5c8a4f',オープニング:'#2f7d6b',ミドル:'#4a74b8'};
+const scCol=t=>SCN_COL[t]||'#7a7f87';
+const optsOf=f=>f.o=='@st'?sysN().sceneTypes:Array.isArray(f.o)?f.o:[];
+const refCol=f=>f.t=='ref'||f.t=='refs'?f.o:null;
+
+/* ---- 入力欄の描画 ---- */
+const trOpts=(arr,v,blank)=>(blank?'<option value=""></option>':'')+arr.map(x=>`<option${x==v?' selected':''}>${esc(x)}</option>`).join('')+(v&&!arr.includes(v)?`<option selected>${esc(v)}</option>`:'');
+const trRefOpts=(col,sel)=>'<option value=""></option>'+trItems(col).map(x=>`<option value="${x.id}"${x.id==sel?' selected':''}>${esc(x.name||x.title||'（無題）')}</option>`).join('');
+const trRowCols=f=>f.preset?[{k:'l',l:'項目'},{k:'v',l:'値'}]:f.o;
+function trFld(c,it,f){const ro=!trEd(),v=it[f.k],dis=ro?' disabled':'',d=`data-tc="${c}" data-ti="${it.id}" data-tk="${f.k}"`,cl=`tf ${f.w||''}${f.sec?' sec':''}`,
+ lab=`<label class="${cl}"><span>${esc(f.l)}${f.sec?' <i class="gmb">GM</i>':''}</span>`,gh=`<div class="${cl}"><span>${esc(f.l)}${f.sec?' <i class="gmb">GM</i>':''}</span>`;
+ switch(f.t){
+ case'text':return`${lab}<input ${d} value="${esc(v)}" placeholder="${esc(f.ph||'')}"${dis}></label>`;
+ case'long':return`${lab}<textarea ${d} rows="${f.big?20:4}" placeholder="${esc(f.ph||'')}"${dis}>${esc(v)}</textarea></label>`;
+ case'num':return`${lab}<input type="number" ${d} value="${esc(v)}"${dis}></label>`;
+ case'sel':return`${lab}<select ${d}${dis}>${trOpts(optsOf(f),v,1)}</select></label>`;
+ case'tags':return`${lab}<input ${d} data-tags="1" value="${esc((v||[]).join('、'))}" placeholder="読点（、）か , で区切る"${dis}></label>`;
+ case'ref':return`${lab}<select ${d}${dis}>${trRefOpts(f.o,v)}</select></label>`;
+ case'refs':{const a=Array.isArray(v)?v:[];return`${gh}<div class="chips">${a.map(i=>`<span class="rc${trc(f.o)[i]?'':' bad'}" data-a="t_go" data-c="${f.o}" data-i="${i}" title="開く">${esc(trc(f.o)[i]?trName(f.o,i):'（削除済み）')}${ro?'':`<b data-a="t_rx" data-tc="${c}" data-ti="${it.id}" data-tk="${f.k}" data-v="${i}" title="外す">×</b>`}</span>`).join('')||'<span class="hint">なし</span>'}</div>${ro?'':`<select data-tadd="1" ${d}><option value="">＋ 追加…</option>${trItems(f.o).filter(x=>!a.includes(x.id)).map(x=>`<option value="${x.id}">${esc(x.name||x.title||'（無題）')}</option>`).join('')}</select>`}</div>`}
+ case'rows':{const cols=trRowCols(f),a=Array.isArray(v)?v:[];
+  return`${gh}<table class="rt"><thead><tr>${cols.map(x=>`<th>${esc(x.l)}</th>`).join('')}<th></th></tr></thead><tbody>${a.map((r,n)=>`<tr>${cols.map(x=>{const dd=`data-tc="${c}" data-ti="${it.id}" data-tk="${f.k}" data-rr="${n}" data-rk="${x.k}"`,val=r[x.k];
+    if(x.t&&x.t.startsWith('ref:'))return`<td><select ${dd}${dis}>${trRefOpts(x.t.slice(4),val)}</select></td>`;
+    if(x.t=='long')return`<td><textarea ${dd} rows="2"${dis}>${esc(val)}</textarea></td>`;
+    return`<td><input ${dd} value="${esc(val)}" placeholder="${esc(x.k==cols[0].k&&f.ph?f.ph:'')}"${dis}></td>`}).join('')}<td class="rb">${ro?'':`<button data-a="t_ru" data-tc="${c}" data-ti="${it.id}" data-tk="${f.k}" data-n="${n}" title="上へ">↑</button><button data-a="t_rd" data-tc="${c}" data-ti="${it.id}" data-tk="${f.k}" data-n="${n}" title="下へ">↓</button><button data-a="t_rx2" data-tc="${c}" data-ti="${it.id}" data-tk="${f.k}" data-n="${n}" title="削除">×</button>`}</td></tr>`).join('')}</tbody></table>
+  ${ro?'':`<div class="r"><button data-a="t_ra" data-tc="${c}" data-ti="${it.id}" data-tk="${f.k}">＋ 行を追加</button>${f.preset?`<button data-a="t_preset" data-tc="${c}" data-ti="${it.id}" data-tk="${f.k}" title="${esc(sysN().short)}の標準項目を入れます">⚙ ${esc(sysN().short)}の標準項目</button>`:''}</div>`}</div>`}
+ case'img':return`${gh}${v?`<img class="tim" src="${imgUrl(v)}" alt="">`:''}${ro?'':`<div class="r"><label class="fbtn">🖼 画像を選ぶ<input type="file" accept="image/*" hidden data-tup="1" ${d}></label>${v?`<button data-a="t_ix" ${d}>画像を外す</button>`:''}</div>`}</div>`;
+ case'pins':return`${gh}${it.map?trPinMap(it,!ro):'<div class="hint">先に「地図・画像」を選ぶと、地図の上をクリックして印を置けます。</div>'}</div>`;
+ }return''}
+function trPinMap(it,ed,pr){const p=it.pins||[];return`<div class="pinw${ed?' ed':''}" ${ed?`data-a="t_pin" data-ti="${it.id}"`:''}><img src="${imgUrl(it.map)}" alt="">${p.map((x,n)=>`<i class="pin" style="left:${x.x*100}%;top:${x.y*100}%" title="${esc(x.l)}">${n+1}</i>`).join('')}</div>
+ ${p.length&&pr?`<table class="pt"><tbody>${p.map((x,n)=>`<tr><td>${n+1}</td><td>${esc(x.l||'')}</td></tr>`).join('')}</tbody></table>`:''}${p.length&&!pr?`<table class="rt"><tbody>${p.map((x,n)=>`<tr><td class="pn">${n+1}</td><td><input data-pn="${n}" data-ti="${it.id}" data-pk="l" value="${esc(x.l)}" placeholder="名前・メモ"${ed?'':' disabled'}></td><td><select data-pn="${n}" data-ti="${it.id}" data-pk="scene"${ed?'':' disabled'}>${trRefOpts('scene',x.scene)}</select></td><td class="rb">${ed?`<button data-a="t_pinx" data-ti="${it.id}" data-n="${n}">×</button>`:''}</td></tr>`).join('')}</tbody></table>`:''}`}
+
+/* ---- 一覧と編集欄 ---- */
+const trSub=(c,x)=>c=='scene'?[x.type,x.place&&trName('place',x.place)].filter(Boolean).join('・'):c=='npc'?x.role||'':c=='enemy'?x.kind||'':c=='clue'?[x.kind,x.imp].filter(Boolean).join('・'):c=='handout'?[x.kind,x.pc].filter(Boolean).join('・'):c=='place'?x.kind||'':c=='item'?x.kind||'':c=='event'?x.when||'':c=='table'?x.dice||'':c=='doc'?x.kind||'':c=='sheet'?(x.groups||[]).length+'ブロック':'';
+const trLiH=c=>{const L=trItems(c),q=(TR.fq||'').toLowerCase();return L.map((x,n)=>({x,n})).filter(({x})=>!q||JSON.stringify(x).toLowerCase().includes(q)).map(({x,n})=>`<div class="tli${TR.sel[c]==x.id?' on':''}" data-a="t_sel" data-c="${c}" data-i="${x.id}">${c=='scene'?`<i class="sdot" style="background:${scCol(x.type)}"></i>`:''}<span class="no">${n+1}</span><span class="nm">${esc(x.name||'（無題）')}</span><small>${esc(trSub(c,x))}</small></div>`).join('')||'<div class="hint">まだありません</div>'};
+function trListH(c){const ed=trEd();
+ return`<div class="trl"><div class="r"><b>${CN[c][1]} ${CN[c][0]}</b><span class="hint">${trItems(c).length}件</span></div>${ed?`<button class="on" data-a="t_new" data-c="${c}">＋ ${esc(CNEW[c])}</button>`:''}<input id="trfq" placeholder="絞り込み" value="${esc(TR.fq||'')}"><div class="tli-w">${trLiH(c)}</div></div>`}
+function trEdH(c){const it=trc(c)[TR.sel[c]];if(!it)return`<div class="tre"><div class="card empty">左の一覧から選ぶか、${trEd()?'「＋」で新しく作ります。':'項目を選んでください。'}</div></div>`;
+ const ed=trEd();
+ const head=`<label class="tf"><span>名前（タイトル）</span><input data-tc="${c}" data-ti="${it.id}" data-tk="name" value="${esc(it.name)}" class="nmi"${ed?'':' disabled'}></label>`;
+ const flds=FLD(c).filter(f=>ed||!f.sec);
+ let body;if(c=='sheet')body=trSheetEd(it);else body=`<div class="tg">${flds.map(f=>trFld(c,it,f)).join('')}</div>`;
+ const pub=['place','item','table','doc'].includes(c)?`<label class="tf half"><span>配布</span><select data-tc="${c}" data-ti="${it.id}" data-tk="pub"${ed?'':' disabled'}><option value=""${it.pub?'':' selected'}>GMのみ（プレイヤー版に出さない）</option><option value="1"${it.pub?' selected':''}>配る（プレイヤー版に入れる）</option></select></label>`:'';
+ const tools=`<div class="r tools">${ed?`<button data-a="t_dup" data-c="${c}" data-i="${it.id}">⧉ 複製</button><button data-a="t_del" data-c="${c}" data-i="${it.id}">🗑 削除</button>`:''}${c=='handout'?`<button data-a="t_pho" data-i="${it.id}">🖨 このハンドアウトだけPDF</button>`:''}${c=='sheet'?`<button data-a="t_psh" data-i="${it.id}">🖨 白紙のシートをPDF</button>`:''}${c=='npc'||c=='enemy'?`<button data-a="t_cc" data-c="${c}" data-i="${it.id}" title="ココフォリアにそのまま貼れる駒データをコピーします">📋 ココフォリア用にコピー</button>`:''}${c=='table'?`<button data-a="t_troll" data-i="${it.id}">🎲 この表を振る</button>`:''}${c=='scene'?`<button data-a="t_ccm" data-i="${it.id}" title="読み上げ文をコピー（テキストセッション用）">📋 読み上げをコピー</button>`:''}<span class="hint">${it.upby?`更新 ${esc(it.upby)} ${fmtT((it.upd||0)/1000)}`:''}</span></div>`;
+ return`<div class="tre">${tools}${head}${pub}${body}</div>`}
+function trColView(c){const L=TRC.includes(c)?c:'scene';if(!TR.sel[L]||!trc(L)[TR.sel[L]])TR.sel[L]=trItems(L)[0]?.id;
+ return`<div class="trcol">${trListH(L)}<div id="tred">${trEdH(L)}</div></div>`}
+const trEditorRefresh=()=>{const e=$('#tred');if(e&&TRC.includes(TR.v))e.innerHTML=trEdH(TR.v)};
+
+/* ---- 概要 ---- */
+function trHome(){const m=trMeta(),ed=trEd(),tot=trItems('scene').reduce((n,x)=>n+(+x.min||0),0),ck=trCheck();
+ const cards=['scene','npc','enemy','clue','handout','place','item','table','event','doc','sheet'].map(c=>`<div class="tcnt" data-a="t_nav" data-v="${c}"><b>${trItems(c).length}</b><span>${CN[c][1]} ${CN[c][0]}</span></div>`).join('');
+ return`<div class="trhome"><div class="hero" style="margin-bottom:10px"><h1>${esc(m.title||S.project)}</h1><div class="sub">🎲 ${esc(sysN().n)}${tot?`　目安 ${Math.floor(tot/60)}時間${tot%60}分`:''}　${ck.filter(x=>x.lv=='err').length?`⚠ 要確認 ${ck.filter(x=>x.lv=='err').length}件`:'✓ 大きな不整合なし'}</div></div>
+ <div class="tcnts">${cards}</div>
+ <div class="card"><b>🧭 システム</b><div class="r"><select id="trsys"${ed?'':' disabled'}>${Object.entries(SYS).map(([k,v])=>`<option value="${k}"${trCfg().system==k?' selected':''}>${esc(v.n)}</option>`).join('')}</select><span class="hint">シーン種別・能力値の標準項目・判定欄・キャラシート雛形が切り替わります（入力済みの内容は変わりません）。</span></div></div>
+ <div class="card"><b>📘 シナリオ情報</b><div class="tg">${FLD('meta').filter(f=>ed||!f.sec).map(f=>trFld('meta',m,f)).join('')}</div></div></div>`}
+
+/* ---- 画面本体 ---- */
+const TRNAV=[['home','🏠','概要・設定'],['scene',CN.scene[1],CN.scene[0]],['flow','🧭','フロー図'],['npc',CN.npc[1],CN.npc[0]],['enemy',CN.enemy[1],CN.enemy[0]],['clue',CN.clue[1],CN.clue[0]],['handout',CN.handout[1],CN.handout[0]],['place',CN.place[1],CN.place[0]],['item',CN.item[1],CN.item[0]],['table',CN.table[1],CN.table[0]],['event',CN.event[1],CN.event[0]],['doc',CN.doc[1],CN.doc[0]],['sheet',CN.sheet[1],CN.sheet[0]],['bd','🗂','ボード'],['dice','🎲','ダイス'],['check','✅','整合性チェック'],['search','🔎','検索'],['out','📤','出力・配布']];
+function trBody(){const v=TR.v,e=$('#trm');if(!e)return;
+ e.innerHTML=v=='home'?trHome():v=='flow'?trFlowView():v=='dice'?trDiceView():v=='check'?trCheckView():v=='search'?trSearchView():v=='out'?trOutView():trColView(v);
+ $$('.trn button').forEach(b=>b.classList.toggle('on',b.dataset.v==v));trNavCount();e.scrollTop=0;if(v=='dice')trLogPaint()}
+function showTr(v){if(!PID||S.kind!='trpg')return showProject();if(v)TR.v=v;VIEW=showTr;location.hash='p='+PID;NEWM=null;
+ sys(`${topBar(`<button data-a="hm">‹ プロジェクト一覧</button><b class="crumbb">🎲 ${esc(S.project)}</b>`)}<div class="tr"><nav class="trn">${TRNAV.map(([k,i,n])=>`<button data-a="t_nav" data-v="${k}"${k==TR.v?' class="on"':''}><span>${i}</span>${esc(n)}${TRC.includes(k)?`<em>${trItems(k).length||''}</em>`:''}</button>`).join('')}<hr><button data-a="t_script" title="読み上げ台本・演出指示書を作る画面（従来の画面）">📖 台本・演出画面へ</button><button data-a="t_reload" title="他の人の変更を取り込みます">🔄 最新に更新</button><span id="st" class="hint"></span>${trEd()?'':'<div class="hint" style="padding:6px">閲覧のみ（編集できません）</div>'}</nav><main id="trm" class="trm"></main></div>`);trBody()}
+const trNavCount=()=>$$('.trn button').forEach(b=>{const e=b.querySelector('em');if(e)e.textContent=trItems(b.dataset.v).length||''});
+
+/* ---- 入力の反映 ---- */
+function trSetVal(t){const c=t.dataset.tc,it=trc(c)[t.dataset.ti];if(!it||!trEd())return;const k=t.dataset.tk;let v=t.value;
+ if(t.dataset.pn!=null){const p=it.pins[+t.dataset.pn];p[t.dataset.pk]=v;trTouch(c,it);return}
+ if(t.dataset.rr!=null){const a=it[k]??=[];(a[+t.dataset.rr]??={})[t.dataset.rk]=v}
+ else{if(t.type=='number')v=v===''?'':+v;if(t.dataset.tags)v=v.split(/[、,，]/).map(x=>x.trim()).filter(Boolean);if(k=='pub')v=v?1:0;it[k]=v}
+ trTouch(c,it);
+ if(k=='name'||k=='title'){const li=$(`.tli[data-i="${it.id}"] .nm`);if(li)li.textContent=v||'（無題）'}}
+$('#sys').addEventListener('click',e=>{TR.ev=e},true);
+$('#sys').addEventListener('input',e=>{const t=e.target;if(t.id=='trfq'){TR.fq=t.value;const w=$('.tli-w');if(w)w.innerHTML=trLiH(TR.v);return}
+ if(t.dataset?.sg!=null)return trSheetSet(t);if(t.dataset?.pn!=null||(t.dataset?.tc&&!t.dataset.tadd&&!t.dataset.tup))trSetVal(t)});
+$('#sys').addEventListener('change',async e=>{const t=e.target;if(t.id=='trsys'){trCfg().system=t.value;mk('project.json');save();trBody();return toast('システムを切り替えました')}
+ if(t.dataset?.tadd&&t.value){const it=trc(t.dataset.tc)[t.dataset.ti];(it[t.dataset.tk]??=[]).push(t.value);trTouch(t.dataset.tc,it);trEditorRefresh();if(TR.v=='home')trBody();return}
+ if(t.dataset?.tup&&t.files[0]){try{toast('画像を取り込み中…');const r=await(await api('POST','/api/image?name='+encodeURIComponent(t.files[0].name||'img.png'),t.files[0])).json(),it=trc(t.dataset.tc)[t.dataset.ti];it[t.dataset.tk]=r.path;$('#toast').hidden=true;trTouch(t.dataset.tc,it);TR.v=='home'?trBody():trEditorRefresh()}catch(x){toast('画像を取り込めませんでした')}return}
+ if(t.dataset?.sg!=null){trSheetSet(t);trSheetPrev();return}
+ if(t.dataset?.tc&&(t.tagName=='SELECT'||t.dataset.tags)){trSetVal(t);const c=t.dataset.tc,x=trc(c)[t.dataset.ti],li=x&&$(`.tli[data-i="${x.id}"]`);if(li){li.querySelector('small').textContent=trSub(c,x);const d=li.querySelector('.sdot');if(d)d.style.background=scCol(x.type)}}});
+
+/* ---- キャラクターシート ---- */
+const G_=(title,kind,items,o)=>({title,kind,items,cols:4,head:'',n:0,...o});
+const SHT={
+ generic:{n:'汎用',g:[G_('基本情報','grid','名前\n年齢\n性別\n職業・立場\n出身\nプレイヤー名',{cols:3}),G_('能力値','grid','能力値1\n能力値2\n能力値3\n能力値4\n能力値5\n能力値6\nHP\nMP',{cols:4}),G_('技能・特技','table','',{head:'名称,値,備考',n:12}),G_('装備・持ち物','free','',{n:6}),G_('メモ・背景','free','',{n:8})]},
+ coc:{n:'クトゥルフ神話TRPG',g:[G_('基本情報','grid','探索者名\n職業\n年齢\n性別\n出身地\n住所\nプレイヤー名',{cols:3}),G_('能力値','grid','STR\nCON\nPOW\nDEX\nAPP\nSIZ\nINT\nEDU',{cols:4}),G_('副次能力','grid','HP\nMP\nSAN（現在／初期）\n幸運\nダメージボーナス\nビルド\n移動率\nアイデア\n知識',{cols:3}),
+  G_('技能（初期値の目安・必ずルールブックで確認）','table','言いくるめ|05\n威圧|15\n医学|01\n運転（自動車）|20\n応急手当|30\nオカルト|05\n回避|DEX÷2\n鍵開け|01\n隠密|20\n聞き耳|20\n機械修理|10\n経理|05\n考古学|01\nコンピューター|05\n心理学|10\n人類学|01\n水泳|20\n説得|10\n精神分析|01\n跳躍|20\n追跡|10\n電気修理|10\n投擲|20\n登攀|20\n図書館|20\n博物学|10\n変装|05\n法律|05\n歴史|05\n目星|25\n魅惑|15\n母国語|EDU\n拳（パンチ）|50\n組み付き|25\nキック|25\n拳銃|20\nライフル|25\nショットガン|25',{head:'技能名,初期値,職業,趣味,その他,現在値',n:6}),
+  G_('武器','table','',{head:'名称,技能%,ダメージ,射程,攻撃回数,装弾数,故障',n:4}),G_('所持品・財産','free','',{n:6}),G_('バックストーリー（信念・大切な人・意味のある場所・秘蔵の品・特徴）','free','',{n:10})]},
+ sw:{n:'ソード・ワールド2.5',g:[G_('基本情報','grid','キャラクター名\n種族\n年齢\n性別\n生まれ\n信仰\nプレイヤー名\n経験点\n所持金',{cols:3}),G_('能力値','grid','器用度\n敏捷度\n筋力\n生命力\n知力\n精神力',{cols:6}),G_('戦闘データ','grid','冒険者レベル\nHP\nMP\n生命抵抗力\n精神抵抗力\n防護点\n回避力\n命中力\n追加ダメージ\n先制力\n魔物知識\n移動力',{cols:4}),
+  G_('技能','table','ファイター\nグラップラー\nフェンサー\nシューター\nソーサラー\nコンジャラー\nプリースト\nフェアリーテイマー\nマギテック\nスカウト\nレンジャー\nセージ\nエンハンサー\nバード\nライダー\nアルケミスト\nウォーリーダー\nミスティック\nデーモンルーラー\nフィジカルマスター',{head:'技能,Lv,備考'}),G_('戦闘特技・一般技能','free','',{n:6}),G_('武器','table','',{head:'名称,用法,必筋,命中,威力,C値,追加D,備考',n:3}),G_('防具・装飾品','table','',{head:'部位,名称,必筋,回避,防護点,備考',n:4}),G_('所持品','free','',{n:6})]},
+ insane:{n:'インセイン',g:[G_('基本情報','grid','名前\n年齢\n性別\n職業\n趣味\nプレイヤー名',{cols:3}),G_('使命・秘密・恐怖','grid','使命\n秘密\n恐怖心\n傷\n狂気',{cols:2}),G_('特技','table','',{head:'特技名,系統,備考',n:10}),G_('縁','table','',{head:'相手,関係,傷・メモ',n:4}),G_('所持品','free','',{n:5}),G_('メモ','free','',{n:8})]}};
+function trSheetEd(it){const ed=trEd(),g=it.groups||[],dis=ed?'':' disabled';
+ return`<div class="tg"><label class="tf"><span>メモ・使い方（印刷にも入ります）</span><textarea data-tc="sheet" data-ti="${it.id}" data-tk="note" rows="2"${dis}>${esc(it.note)}</textarea></label></div>
+ ${ed?`<div class="r"><select id="trshs">${Object.entries(SHT).map(([k,v])=>`<option value="${k}"${k==trCfg().system?' selected':''}>${esc(v.n)}の雛形</option>`).join('')}</select><button data-a="t_shtpl" data-i="${it.id}" title="いまのブロックを置き換えます">雛形を読み込む</button><button data-a="t_sga" data-i="${it.id}">＋ ブロックを追加</button></div>`:''}
+ ${g.map((x,n)=>`<div class="sgb"><div class="r"><b>${n+1}</b><input data-sg="${n}" data-sk="title" value="${esc(x.title)}" style="flex:1;min-width:140px"${dis}><select data-sg="${n}" data-sk="kind"${dis}>${[['grid','項目欄'],['table','表'],['free','自由記入（罫線）']].map(([k,l])=>`<option value="${k}"${x.kind==k?' selected':''}>${l}</option>`).join('')}</select>${x.kind=='grid'?`<label class="hint">列数 <input type="number" min="1" max="8" data-sg="${n}" data-sk="cols" value="${x.cols||4}" style="width:60px"${dis}></label>`:''}${x.kind!='grid'?`<label class="hint">${x.kind=='table'?'空行':'行数'} <input type="number" min="0" max="60" data-sg="${n}" data-sk="n" value="${x.n||0}" style="width:60px"${dis}></label>`:''}${ed?`<button data-a="t_sgu" data-i="${it.id}" data-n="${n}">↑</button><button data-a="t_sgd" data-i="${it.id}" data-n="${n}">↓</button><button data-a="t_sgx" data-i="${it.id}" data-n="${n}">×</button>`:''}</div>
+  ${x.kind=='table'?`<input data-sg="${n}" data-sk="head" value="${esc(x.head)}" placeholder="列の名前（カンマ区切り）" style="width:100%"${dis}>`:''}
+  ${x.kind!='free'?`<textarea data-sg="${n}" data-sk="items" rows="${x.kind=='grid'?3:4}" placeholder="${x.kind=='grid'?'項目名（1行に1つ）':'最初に入れておく行（1行に1つ。「名前|初期値」で2列目も入る）'}"${dis}>${esc(x.items)}</textarea>`:''}</div>`).join('')||'<div class="hint">ブロックがありません。雛形を読み込むか、ブロックを追加してください。</div>'}
+ <b style="display:block;margin:12px 0 4px">プレビュー</b><div id="shp" class="shpv">${trSheetHtml(it)}</div>`}
+function trSheetHtml(it){const L=s=>String(s||'').split('\n').map(x=>x.trim()).filter(Boolean);
+ return`<div class="tsh"><h2>${esc(it.name||'キャラクターシート')}</h2>${it.note?`<div class="tshn">${trH(it.note)}</div>`:''}${(it.groups||[]).map(g=>{let b='';
+  if(g.kind=='grid')b=`<div class="gr" style="grid-template-columns:repeat(${Math.max(1,+g.cols||4)},1fr)">${L(g.items).map(x=>`<div><small>${esc(x)}</small><i></i></div>`).join('')}</div>`;
+  else if(g.kind=='table'){const h=String(g.head||'').split(/[,，、]/).map(x=>x.trim()).filter(Boolean),rows=L(g.items).map(x=>x.split('|')),nc=Math.max(h.length,2,...rows.map(r=>r.length));b=`<table><thead><tr>${Array.from({length:nc},(_,i)=>`<th>${esc(h[i]||'')}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${Array.from({length:nc},(_,i)=>`<td>${esc(r[i]||'')}</td>`).join('')}</tr>`).join('')}${Array.from({length:+g.n||0},()=>`<tr>${Array.from({length:nc},()=>'<td></td>').join('')}</tr>`).join('')}</tbody></table>`}
+  else b=`<div class="fl">${Array.from({length:+g.n||6},()=>'<i></i>').join('')}</div>`;
+  return`<section><h3>${esc(g.title)}</h3>${b}</section>`}).join('')}</div>`}
+function trSheetSet(t){const it=trc('sheet')[TR.sel.sheet];if(!it||!trEd())return;const g=it.groups[+t.dataset.sg];if(!g)return;g[t.dataset.sk]=t.type=='number'?+t.value:t.value;trTouch('sheet',it);if(t.dataset.sk!='kind')trSheetPrev()}
+const trSheetPrev=()=>{const it=trc('sheet')[TR.sel.sheet],e=$('#shp');if(it&&e)e.innerHTML=trSheetHtml(it)};
+
+/* ---- フロー図 ---- */
+function trFlowSvg(kind){const N=trItems(kind);if(!N.length)return'';const idx={};N.forEach((x,i)=>idx[x.id]=i);const E=[],seen=new Set(),ad=(a,b,l)=>{const k=a+'>'+b;if(!seen.has(k)&&idx[a]!=null&&idx[b]!=null){seen.add(k);E.push([a,b,l||''])}};
+ if(kind=='scene')N.forEach(x=>(x.exits||[]).forEach(e=>ad(x.id,e.to,e.cond)));else N.forEach(x=>{(x.req||[]).forEach(r=>ad(r,x.id));(x.unlock||[]).forEach(r=>ad(x.id,r))});
+ const Ly={};N.forEach(x=>Ly[x.id]=0);for(let n=0;n<N.length;n++){let ch=0;E.forEach(([a,b])=>{if(a!=b&&Ly[b]<Ly[a]+1&&Ly[a]+1<N.length){Ly[b]=Ly[a]+1;ch=1}});if(!ch)break}
+ const cols=[];N.forEach(x=>(cols[Ly[x.id]]??=[]).push(x));const W=178,H=56,GX=74,GY=22,pos={};let mh=0;
+ cols.forEach((c,ci)=>{c=c||[];c.forEach((x,ri)=>pos[x.id]={x:20+ci*(W+GX),y:20+ri*(H+GY)});mh=Math.max(mh,c.length)});
+ const tw=20+cols.length*(W+GX),th=40+mh*(H+GY)+30,cut=(s,n)=>{s=String(s||'（無題）');return s.length>n?s.slice(0,n-1)+'…':s};
+ const edge=E.map(([a,b,l])=>{const A=pos[a],B=pos[b];if(!A||!B)return'';let d,lx,ly;if(Ly[b]>Ly[a]){const x1=A.x+W,y1=A.y+H/2,x2=B.x,y2=B.y+H/2;d=`M${x1},${y1}C${x1+40},${y1} ${x2-40},${y2} ${x2},${y2}`;lx=(x1+x2)/2;ly=(y1+y2)/2-4}
+  else{const x1=A.x+W/2,y1=A.y+H,x2=B.x+W/2,y2=B.y+H;d=`M${x1},${y1}C${x1},${y1+46} ${x2},${y2+46} ${x2},${y2}`;lx=(x1+x2)/2;ly=Math.max(y1,y2)+36}
+  return`<path d="${d}" fill="none" stroke="#8a93a3" stroke-width="1.6" marker-end="url(#ar)"/>${l?`<text x="${lx}" y="${ly}" text-anchor="middle" font-size="10" fill="#555" stroke="#fff" stroke-width="3" paint-order="stroke">${esc(cut(l,12))}</text>`:''}`}).join('');
+ const nodes=N.map(x=>{const P=pos[x.id],col=kind=='scene'?scCol(x.type):({必須:'#c24848',重要:'#c98a2e',補足:'#7a7f87'}[x.imp]||'#4a74b8');
+  return`<g data-a="t_go" data-c="${kind}" data-i="${x.id}" style="cursor:pointer"><rect x="${P.x}" y="${P.y}" width="${W}" height="${H}" rx="9" fill="#fff" stroke="#c9ced8"/><rect x="${P.x}" y="${P.y}" width="7" height="${H}" rx="3" fill="${col}"/><text x="${P.x+17}" y="${P.y+24}" font-size="13" font-weight="600" fill="#222">${esc(cut(x.name,11))}</text><text x="${P.x+17}" y="${P.y+43}" font-size="10.5" fill="#6b7482">${esc(cut(kind=='scene'?[x.type,x.min?x.min+'分':''].filter(Boolean).join('・'):[x.kind,x.imp].filter(Boolean).join('・'),16))}</text></g>`}).join('');
+ return`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${tw} ${th}" width="${tw}" height="${th}" font-family="Hiragino Sans,Yu Gothic,sans-serif"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#8a93a3"/></marker></defs>${edge}${nodes}</svg>`}
+function trFlowView(){const k=TR.flow;return`<div class="trflow"><div class="r"><b>🧭 フロー図</b><button data-a="t_flowk" data-k="scene" class="${k=='scene'?'on':''}">🎬 シーンの流れ</button><button data-a="t_flowk" data-k="clue" class="${k=='clue'?'on':''}">🔎 手がかりの関係</button><button data-a="t_psvg">🖨 PDF</button><span class="hint">シーンの「分岐・次のシーン」から自動で描きます。ノードをクリックで編集へ。自由に描くフローチャートは「構想ボード」へ。</span></div><div class="flowbox">${trFlowSvg(k)||'<div class="card empty">まだ描くものがありません。シーンを追加して「分岐・次のシーン」を入力してください。</div>'}</div></div>`}
+
+/* ---- ダイス ---- */
+const trRnd=n=>1+Math.floor(Math.random()*n);
+const trNorm=s=>String(s||'').trim().replace(/[０-９]/g,c=>String.fromCharCode(c.charCodeAt(0)-65248)).replace(/[Ｄ]/g,'d').replace(/＋/g,'+').replace(/[－−]/g,'-').replace(/＜/g,'<').replace(/＞/g,'>').replace(/≦/g,'<=').replace(/≧/g,'>=').replace(/＝/g,'=');
+function trRollExpr(src){const e=trNorm(src);if(!e)return null;
+ if(/^d66$/i.test(e)){const a=trRnd(6),b=trRnd(6);return{e,t:`d66 → ${a}${b}`,v:+(''+a+b)}}
+ const m=/^(\d*)d(\d+)\s*([+-]\s*\d+)?\s*(?:(<=|>=|<|>)\s*(\d+))?$/i.exec(e);if(!m)return{e,t:'式を読み取れません（例：2d6+3 ／ 1d100<=60 ／ d66）',bad:1};
+ const n=+m[1]||1,s=+m[2];if(n<1||n>100||s<1||s>100000)return{e,t:'ダイスは100個まで・面数は1〜100000です',bad:1};
+ const rs=Array.from({length:n},()=>trRnd(s)),sum=rs.reduce((a,b)=>a+b,0),mod=m[3]?+m[3].replace(/\s/g,''):0,tot=sum+mod,sy=trCfg().system;
+ let t=`${e.replace(/\s/g,'')} → ${n>1||mod?`[${rs.join(',')}]${mod?(mod>0?'+':'')+mod:''} = `:''}${tot}`,cls='';
+ if(m[4]){const tg=+m[5],ok=m[4]=='<='?tot<=tg:m[4]=='<'?tot<tg:m[4]=='>='?tot>=tg:tot>tg;cls=ok?'ok':'ng';let r=ok?'成功':'失敗';
+  if(sy=='coc'&&n==1&&s==100&&mod==0&&m[4]=='<='){if(tot==100||(tg<50&&tot>=96)){r='ファンブル';cls='fum'}else if(tot==1){r='クリティカル';cls='crit'}else if(tot<=Math.floor(tg/5))r='イクストリーム成功';else if(tot<=Math.floor(tg/2))r='ハード成功'}
+  t+=`　${r}`}
+ else if(sy=='sw'&&n==2&&s==6){if(rs[0]==1&&rs[1]==1){t+='　自動的失敗（ファンブル）';cls='fum'}else if(rs[0]==6&&rs[1]==6){t+='　自動的成功（クリティカル）';cls='crit'}}
+ return{e,t,v:tot,cls}}
+function trRollTable(it){const r=trRollExpr(it.dice||'1d6');if(!r||r.bad)return{err:r?.t||'ダイスが未設定です'};const v=r.v;
+ const row=(it.rows||[]).find(x=>{const q=trNorm(x.roll).replace(/[〜~～－]/g,'-');if(!q)return false;const m=/^(\d+)\s*-\s*(\d+)$/.exec(q);return m?v>=+m[1]&&v<=+m[2]:+q==v});return{r,v,row}}
+const trQuick=()=>({coc:['1d100','1d3','1d4','1d6','1d8','1d10','1d20','3d6','2d6+6'],sw:['2d6','1d6','2d6+3','3d6','d66','1d100'],insane:['2d6','1d6','d66'],generic:['1d6','2d6','1d10','1d20','1d100','3d6','d66']})[trCfg().system]||['1d6','2d6','1d20','1d100'];
+function trDiceView(){const sy=trCfg().system;return`<div class="trdice"><div class="card"><b>🎲 ダイス</b><div class="r"><input id="dexp" placeholder="例：2d6+3 ／ 1d100<=60 ／ d66" style="flex:1;min-width:200px"><button class="on" data-a="t_dice">振る</button></div>
+ <div class="r">${trQuick().map(x=>`<button data-a="t_dice" data-e="${x}">${x}</button>`).join('')}</div>
+ ${sy=='coc'?`<div class="r"><label>技能値 <input id="dsk" type="number" min="1" max="99" style="width:80px"></label><button data-a="t_dsk">1d100で判定</button><span class="hint">成功・ハード・イクストリーム・クリティカル・ファンブルを自動で判定します</span></div>`:''}
+ ${sy=='sw'?'<div class="hint">2d6は自動的成功（6ゾロ）・失敗（1ゾロ）を表示します。</div>':''}
+ <div id="dres" class="dres"></div></div>
+ <div class="card"><b>🎲 ランダム表を振る</b><div class="r"><select id="dtb">${trItems('table').map(x=>`<option value="${x.id}">${esc(x.name||'（無題）')}（${esc(x.dice||'')}）</option>`).join('')||'<option value="">表がありません</option>'}</select><button data-a="t_troll" data-i="">振る</button></div></div>
+ <div class="card"><div class="r"><b>履歴</b><button data-a="t_dclr">消す</button></div><div id="dlog"></div></div></div>`}
+function trLogPaint(){const e=$('#dlog');if(e)e.innerHTML=TR.log.map(x=>`<div class="dl ${x.cls||''}"><small>${x.tm}</small> ${esc(x.t)}</div>`).join('')||'<div class="hint">まだ振っていません</div>';const r=$('#dres'),l=TR.log[0];if(r&&l){r.className='dres '+(l.cls||'');r.textContent=l.t}}
+function trLogAdd(r){TR.log.unshift({t:r.t,cls:r.cls,tm:new Date().toLocaleTimeString('ja-JP',{hour:'2-digit',minute:'2-digit',second:'2-digit'})});TR.log.length=Math.min(TR.log.length,60);trLogPaint()}
+
+/* ---- 整合性チェック ---- */
+function trCheck(){const R=[],add=(lv,msg,c,i)=>R.push({lv,msg,c,i}),m=trMeta(),SC=trItems('scene'),nm=(c,i)=>trName(c,i);
+ if(!m.title)add('warn','シナリオのタイトルが未入力です','home');if(!m.synopsis)add('warn','あらすじ（公開用）が未入力です','home');if(!SC.length)add('warn','シーンがまだありません','scene');
+ const inc={},gotC=new Set(),inScene={npc:new Set(),enemy:new Set()};
+ SC.forEach((x,n)=>{const ex=x.exits||[];ex.forEach(e=>{if(!e.to)return;if(!trc('scene')[e.to])add('err',`シーン「${x.name}」の分岐先が見つかりません（削除された？）`,'scene',x.id);else inc[e.to]=1});
+  if(!ex.some(e=>e.to)&&n<SC.length-1&&!/エンディング|クライマックス|幕間/.test(x.type||''))add('warn',`シーン「${x.name}」から先の分岐がありません（行き止まり）`,'scene',x.id);
+  [['npcs','npc'],['enemies','enemy'],['clues','clue'],['items','item']].forEach(([k,c])=>(x[k]||[]).forEach(i=>{if(!trc(c)[i])add('err',`シーン「${x.name}」の${CN[c][0]}に削除済みの項目があります`,'scene',x.id);else{if(c=='clue')gotC.add(i);if(inScene[c])inScene[c].add(i)}}));
+  if(x.place&&!trc('place')[x.place])add('err',`シーン「${x.name}」の場所が見つかりません`,'scene',x.id);if(!x.read&&!x.summary)add('warn',`シーン「${x.name}」に概要も読み上げもありません`,'scene',x.id)});
+ SC.forEach((x,n)=>{if(n>0&&!inc[x.id])add('warn',`シーン「${x.name}」へ来る分岐がありません（孤立しているかも）`,'scene',x.id)});
+ trItems('clue').forEach(x=>{const got=gotC.has(x.id)||(x.scene&&trc('scene')[x.scene]);if(!got)add(x.imp=='必須'?'err':'warn',`${x.imp=='必須'?'必須の':''}手がかり「${x.name}」をどのシーンでも得られません`,'clue',x.id);(x.req||[]).forEach(i=>{if(!trc('clue')[i])add('err',`手がかり「${x.name}」の前提が見つかりません`,'clue',x.id)});if(!x.body)add('warn',`手がかり「${x.name}」の内容が空です`,'clue',x.id)});
+ trItems('npc').forEach(x=>{if(!inScene.npc.has(x.id)&&SC.length)add('warn',`NPC「${x.name}」はどのシーンにも登場しません`,'npc',x.id)});
+ trItems('enemy').forEach(x=>{if(!inScene.enemy.has(x.id)&&SC.length)add('warn',`敵「${x.name}」はどのシーンにも登場しません`,'enemy',x.id)});
+ trItems('handout').forEach(x=>{if(!x.body&&!x.mission&&!x.img)add('warn',`ハンドアウト「${x.name}」の中身が空です`,'handout',x.id)});
+ trItems('table').forEach(x=>{if(!(x.rows||[]).some(r=>r.text))add('warn',`表「${x.name}」に結果がありません`,'table',x.id)});
+ if(trEd()&&!R.length)R.push({lv:'ok',msg:'問題は見つかりませんでした'});return R}
+function trCheckView(){const R=trCheck(),ic={err:'⛔',warn:'⚠',ok:'✅'};return`<div class="card"><b>✅ 整合性チェック</b><div class="hint">配布する前に、つながりの抜け・空欄を確認します。クリックでその項目を開きます。</div>${R.map(x=>`<div class="ck ${x.lv}" ${x.c?`data-a="t_go" data-c="${x.c}" data-i="${x.i||''}"`:''}>${ic[x.lv]} ${esc(x.msg)}</div>`).join('')}</div>`}
+
+/* ---- 検索 ---- */
+function trSearchPaint(){const q=($('#trsq')?.value||'').trim().toLowerCase(),e=$('#trsr');if(!e)return;if(!q){e.innerHTML='<div class="hint">キーワードを入れると、すべての項目から探します。</div>';return}
+ const out=[];['meta',...TRC].forEach(c=>Object.values(trc(c)).forEach(x=>{const tx=(function w(o){return typeof o=='string'?o:o&&typeof o=='object'?Object.entries(o).filter(([k])=>!['id','ord','upd','upby','pub'].includes(k)).map(([,v])=>w(v)).join(' ／ '):''})(x);const i=tx.toLowerCase().indexOf(q);if(i>=0)out.push(`<div class="ck" data-a="t_go" data-c="${c=='meta'?'home':c}" data-i="${x.id}"><b>${c=='meta'?'📘 概要':CN[c][1]+' '+esc(x.name||x.title||'（無題）')}</b><small>${esc(tx.slice(Math.max(0,i-20),i+50))}</small></div>`)}));e.innerHTML=out.join('')||'<div class="hint">見つかりませんでした</div>'}
+const trSearchView=()=>`<div class="card"><b>🔎 検索</b><input id="trsq" placeholder="キーワード" style="width:100%"><div id="trsr"></div></div>`;
+
+/* ---- 出力（PDF・Markdown・配布パッケージ・ココフォリア） ---- */
+const trH=s=>esc(s).replace(/\n/g,'<br>'),dlBlob=(b,n)=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)};
+const hasV=v=>Array.isArray(v)?v.some(x=>typeof x=='object'?Object.values(x).some(Boolean):x):v!==''&&v!=null&&v!==false;
+function trVal(f,it,md){const v=it[f.k];if(!hasV(v))return'';
+ switch(f.t){case'text':case'num':case'sel':return md?String(v):esc(v);case'long':return md?String(v):trH(v);case'tags':return md?v.join('、'):v.map(x=>`<span class="tg2">${esc(x)}</span>`).join('');
+ case'ref':return md?trName(f.o,v):esc(trName(f.o,v));case'refs':return(md?x=>x:esc)(v.filter(i=>trc(f.o)[i]).map(i=>trName(f.o,i)).join('、'));
+ case'img':return md?`(画像: ${v})`:`<img class="tim" src="${imgUrl(v)}" alt="">`;
+ case'pins':return it.map?(md?v.map((p,n)=>`${n+1}. ${p.l||''}`).join('\n'):trPinMap(it,false,1)):'';
+ case'rows':{const cols=trRowCols(f),a=v.filter(r=>Object.values(r).some(Boolean)),cell=(r,x)=>x.t&&x.t.startsWith('ref:')?trName(x.t.slice(4),r[x.k]):r[x.k]||'';
+  if(md)return'| '+cols.map(x=>x.l).join(' | ')+' |\n|'+cols.map(()=>'---').join('|')+'|\n'+a.map(r=>'| '+cols.map(x=>String(cell(r,x)).replace(/\n/g,' ').replace(/\|/g,'/')).join(' | ')+' |').join('\n');
+  return`<table class="pt"><thead><tr>${cols.map(x=>`<th>${esc(x.l)}</th>`).join('')}</tr></thead><tbody>${a.map(r=>`<tr>${cols.map(x=>`<td>${trH(cell(r,x))}</td>`).join('')}</tr>`).join('')}</tbody></table>`}}return''}
+function trBlock(c,it,gm){const F=FLD(c).filter(f=>gm||!f.sec);const sub=trSub(c,it);
+ if(c=='sheet')return`<div class="pbk sheetp">${trSheetHtml(it)}</div>`;
+ return`<div class="pbk"><h3>${esc(it.name||'（無題）')}${sub?` <small>${esc(sub)}</small>`:''}</h3>${F.map(f=>{const x=trVal(f,it);return x?`<div class="pf${f.sec?' gmf':''}"><b>${esc(f.l)}${f.sec?' <i class="gmb">GM</i>':''}</b><div>${x}</div></div>`:''}).join('')}</div>`}
+function trHandoutPage(it){return`<section class="hopg"><div class="hk">${esc(it.kind||'ハンドアウト')}${it.pc?` ／ ${esc(it.pc)}`:''}</div><h2>${esc(it.name||'（無題）')}</h2>${it.rel?`<div class="hrel">${esc(it.rel)}</div>`:''}${it.img?`<img class="tim" src="${imgUrl(it.img)}" alt="">`:''}${it.body?`<div class="hbody">${trH(it.body)}</div>`:''}${it.mission?`<div class="hbox"><b>使命・目的</b>${trH(it.mission)}</div>`:''}${it.secret?`<div class="hbox sec"><b>あなただけの秘密</b>${trH(it.secret)}</div>`:''}${FLD('handout').filter(f=>!f.sec&&!['kind','pc','rel','body','mission','secret','img'].includes(f.k)).map(f=>{const x=trVal(f,it);return x?`<div class="pf"><b>${esc(f.l)}</b><div>${x}</div></div>`:''}).join('')}</section>`}
+function trCover(){const m=trMeta(),r=[['作者',m.author],['システム',sysN().n],['人数',m.players],['プレイ時間',m.time],['難易度',m.diff],['バージョン',m.version],['更新',m.date]].filter(x=>x[1]);
+ return`<section class="tcov"><div class="k">TRPG SCENARIO</div>${m.cover?`<img class="cvi" src="${imgUrl(m.cover)}" alt="">`:''}<h1>${esc(m.title||S.project)}</h1>${m.sub?`<p class="sub">${esc(m.sub)}</p>`:''}<dl>${r.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>${(m.genre||[]).length?`<div>${m.genre.map(x=>`<span class="tg2">${esc(x)}</span>`).join('')}</div>`:''}</section>`}
+function trDocHtml(mode,o){const gm=mode=='gm',m=trMeta(),sec=[],mf=FLD('meta').filter(f=>!['title','sub','author','version','players','time','diff','date','genre','cover'].includes(f.k)&&(gm||!f.sec));
+ const meta=mf.map(f=>{const x=trVal(f,m);return x?`<div class="pf${f.sec?' gmf':''}"><b>${esc(f.l)}${f.sec?' <i class="gmb">GM</i>':''}</b><div>${x}</div></div>`:''}).join('');
+ if(meta)sec.push(['概要・注意事項',`<div class="pbk">${meta}</div>`]);
+ if(gm&&o.flow!==false&&trItems('scene').length)sec.push(['シーンの流れ（フロー図）',`<div class="fsv">${trFlowSvg('scene')}</div>`]);
+ const order=gm?['scene','npc','enemy','clue','place','item','table','event','doc']:['place','item','table','doc'];
+ order.forEach(c=>{const L=trItems(c).filter(x=>gm||x.pub);if(L.length)sec.push([CN[c][0],L.map((x,n)=>c=='scene'?trBlock(c,{...x,name:`${n+1}. ${x.name}`},gm):trBlock(c,x,gm)).join('')])});
+ const ho=trItems('handout');if(ho.length)sec.push([gm?'ハンドアウト（配布資料）':'ハンドアウト',ho.map(x=>gm?trBlock('handout',x,true):trBlock('handout',x,false)).join('')]);
+ const sh=trItems('sheet');if(sh.length)sec.push(['キャラクターシート',sh.map(x=>trBlock('sheet',x,gm)).join('')]);
+ const toc=o.toc!==false?`<section class="ttoc"><h2>目次</h2><ol>${sec.map(s=>`<li>${esc(s[0])}</li>`).join('')}</ol></section>`:'';
+ return`${trCover()}${toc}${sec.map(([t,b],n)=>`<section class="tsec${t.startsWith('キャラクターシート')?' shs':''}"><h2>${esc(t)}</h2>${b}</section>`).join('')}`}
+async function trPrint(html,title,margin){const out=$('#pdfarea');out.innerHTML=`<div class="tdoc">${html}</div>`;const old=document.title;document.title=title;
+ await Promise.all([...out.querySelectorAll('img')].map(x=>x.decode?x.decode().catch(()=>{}):0));
+ let st=$('#trps');if(!st){st=document.createElement('style');st.id='trps';document.head.append(st)}st.textContent=`@media print{@page{size:A4 portrait;margin:${margin||'14mm 15mm'}}}`;
+ const done=()=>{st.textContent='';document.title=old;removeEventListener('afterprint',done)};addEventListener('afterprint',done);setTimeout(()=>{print()},120)}
+const trTitle=()=>trMeta().title||S.project;
+function trMd(mode){const gm=mode=='gm',m=trMeta(),o=[`# ${trTitle()}`];if(m.sub)o.push(`_${m.sub}_`);
+ o.push([['作者',m.author],['システム',sysN().n],['人数',m.players],['プレイ時間',m.time],['難易度',m.diff],['バージョン',m.version]].filter(x=>x[1]).map(x=>`- ${x[0]}：${x[1]}`).join('\n'));
+ const fl=(c,it)=>FLD(c).filter(f=>gm||!f.sec).map(f=>{const x=trVal(f,it,1);return x?(f.t=='rows'?`**${f.l}${f.sec?'（GM）':''}**\n\n${x}`:`**${f.l}${f.sec?'（GM）':''}**：${f.t=='long'&&x.includes('\n')?'\n'+x:x}`):''}).filter(Boolean).join('\n\n');
+ const mm=fl('meta',m);if(mm)o.push('## 概要・注意事項\n\n'+mm);
+ (gm?['scene','npc','enemy','clue','place','item','table','event','doc','handout']:['place','item','table','doc','handout']).forEach(c=>{const L=trItems(c).filter(x=>gm||c=='handout'||x.pub);if(L.length)o.push(`## ${CN[c][0]}\n\n`+L.map((x,n)=>`### ${c=='scene'?n+1+'. ':''}${x.name||'（無題）'}\n\n${fl(c,x)}`).join('\n\n'))});
+ return o.filter(Boolean).join('\n\n')+'\n'}
+async function trPkg(){await flush();const data={};['meta',...TRC].forEach(c=>{if(Object.keys(trc(c)).length)data[c]=trc(c)});const txt=JSON.stringify(data),im=[...new Set([...txt.matchAll(/"(images\/[^"]+)"/g)].map(x=>x[1]))],images={};
+ for(const p of im){try{const b=await(await fetch(imgUrl(p))).blob();images[p]=await new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(b)})}catch{}}
+ dlBlob(new Blob([JSON.stringify({format:'scenario-brief-trpg',v:1,exported:new Date().toISOString(),name:S.project,trpg:trCfg(),data,images},null,1)],{type:'application/json'}),trTitle()+'_配布パッケージ.json');toast(`書き出しました（画像${Object.keys(images).length}枚を含む）`)}
+async function trImport(file){let pk;try{pk=JSON.parse(await file.text())}catch{return toast('読み込めませんでした（JSONではありません）')}
+ if(pk?.format!='scenario-brief-trpg'||!pk.data)return toast('このツールの配布パッケージではありません');const n=Object.values(pk.data).reduce((a,b)=>a+Object.keys(b).length,0);
+ if(!confirm(`「${pk.name||'無題'}」の ${n}件を読み込みます。\n同じIDの項目は上書きされます（現在の内容は、先に書き出しておくと安全です）。続けますか？`))return;
+ toast('読み込み中…',60000);let txt=JSON.stringify(pk.data);
+ for(const[p,u]of Object.entries(pk.images||{})){try{const b=await(await fetch(u)).blob(),r=await(await api('POST','/api/image?name='+encodeURIComponent(p.split('/').pop()),b)).json();txt=txt.split('"'+p+'"').join('"'+r.path+'"')}catch{}}
+ const data=JSON.parse(txt);let k=0;for(const c of['meta',...TRC]){for(const[i,x]of Object.entries(data[c]||{})){if(!/^[\w\-]+$/.test(i)||typeof x!='object')continue;x.id=i;trc(c)[i]=x;mk(trPath(c,i));k++}}
+ if(SYS[pk.trpg?.system]&&confirm(`システムを「${SYS[pk.trpg.system].n}」にしますか？`)){trCfg().system=pk.trpg.system;mk('project.json')}save();await flush();toast(`${k}件を読み込みました`);showTr()}
+async function trCopy(text,label){try{await navigator.clipboard.writeText(text);toast(label+'をコピーしました')}catch{dlgOpen(`<h3>コピーしてください</h3><textarea id="trcp" readonly rows="10" style="width:100%">${esc(text)}</textarea><div class="r"><button data-a="dx">閉じる</button></div>`);setTimeout(()=>{$('#trcp')?.select()},50)}}
+function trCocofolia(c,it){const st=[],pr=[];(it.stats||[]).forEach(r=>{if(!r.l)return;const n=parseInt(String(r.v).replace(/[^\d-]/g,''),10);if(/^(HP|MP|SAN)/i.test(r.l)&&!isNaN(n))st.push({label:r.l.slice(0,6),value:n,max:n});else pr.push({label:r.l,value:r.v})});
+ const memo=[it.role||it.kind,it.appearance||it.desc,it.personality,it.skills].filter(Boolean).join('\n');
+ return JSON.stringify({kind:'character',data:{name:it.name||'',memo,initiative:0,externalUrl:'',status:st,params:pr,iconUrl:null,faces:[],x:0,y:0,z:0,angle:0,width:4,height:4,active:true,secret:false,invisible:false,hideStatus:false,color:c=='enemy'?'#c24848':'#4a74b8',commands:'',owner:null}})}
+function trOutView(){const sh=trItems('sheet'),ho=trItems('handout');return`<div class="trout"><div class="hero" style="margin-bottom:10px"><h1>出力・配布</h1><div class="sub">進行資料（GM用）と配布資料（プレイヤー用）を分けて作れます</div></div>
+ <div class="ogrid">
+ <div class="card"><b>🧑‍⚖️ GM用 進行資料</b><p class="hint">表紙・目次・あらすじ・真相・フロー図・全シーン・NPC・敵・手がかり・ハンドアウトまで、GM欄も含めてすべて。</p><label class="hint"><input type="checkbox" id="otoc" checked> 目次</label> <label class="hint"><input type="checkbox" id="ofl" checked> フロー図</label><div class="r"><button class="on" data-a="t_out" data-k="gm">PDFにする</button><button data-a="t_out" data-k="md_gm">Markdown</button></div></div>
+ <div class="card"><b>🎲 プレイヤー配布用</b><p class="hint">GM専用欄を除き、あらすじ・注意事項・ハンドアウト、「配る」にした場所・アイテム・表・資料、キャラシートだけ。</p><div class="r"><button class="on" data-a="t_out" data-k="pl">PDFにする</button><button data-a="t_out" data-k="md_pl">Markdown</button></div></div>
+ <div class="card"><b>📜 ハンドアウトを1枚ずつ</b><p class="hint">PC1人につき1ページ。切り分けて個別に渡せます（${ho.length}件）。</p><div class="r"><button class="on" data-a="t_out" data-k="ho"${ho.length?'':' disabled'}>全部をPDFにする</button></div></div>
+ <div class="card"><b>📋 白紙のキャラクターシート</b><p class="hint">配布用の空欄シート。雛形はキャラクターシートで編集できます。</p><div class="r"><select id="osh">${sh.map(x=>`<option value="${x.id}">${esc(x.name)}</option>`).join('')||'<option value="">シートがありません</option>'}</select><button class="on" data-a="t_out" data-k="sh"${sh.length?'':' disabled'}>PDFにする</button></div></div>
+ <div class="card"><b>📦 配布パッケージ（JSON）</b><p class="hint">このシナリオの全データ（画像込み）を1ファイルに。別のプロジェクトに読み込めます。</p><div class="r"><button class="on" data-a="t_out" data-k="pkg">書き出す</button>${trEd()?'<label class="fbtn">読み込む<input type="file" accept=".json,application/json" hidden id="trimp"></label>':''}</div></div>
+ <div class="card"><b>🦊 ココフォリア</b><p class="hint">NPC・敵の編集画面にある「ココフォリア用にコピー」で、駒データをコピーできます。貼り付けはココフォリアの画面上で Ctrl+V。</p></div></div></div>`}
+
+/* ---- ボタンの動作 ---- */
+const trNeedEd=()=>trEd()||(toast('このプロジェクトを編集する権限がありません'),false);
+function trNew(c,over){if(!trNeedEd())return;const L=trItems(c),it={id:id(c[0]+'_'),name:CNEW[c],ord:(L.length?Math.max(...L.map(x=>x.ord??0)):0)+1,...over};
+ if(c=='npc'||c=='enemy')it.stats=sysN()[c].map(x=>({...x}));if(c=='table'){it.dice='1d6';it.rows=[1,2,3,4,5,6].map(n=>({roll:String(n),text:''}))}
+ if(c=='sheet'&&!it.groups)it.groups=JSON.parse(JSON.stringify((SHT[trCfg().system]||SHT.generic).g));
+ trc(c)[it.id]=it;TR.sel[c]=it.id;TR.fq='';trTouch(c,it);trBody();return it}
+Object.assign(ACT,{
+ t_nav(b){if(b.dataset.v=='bd')return ACT.bdo({dataset:{sc:''}});TR.v=b.dataset.v;TR.fq='';trBody()},
+ t_go(b){const c=b.dataset.c;if(c=='home'){TR.v='home'}else{TR.v=c;if(b.dataset.i)TR.sel[c]=b.dataset.i}TR.fq='';trBody();if(c=='home'&&b.dataset.i)toast('概要で確認してください')},
+ t_sel(b){const c=b.dataset.c;TR.sel[c]=b.dataset.i;$('.tli-w').innerHTML=trLiH(c);trEditorRefresh()},
+ t_new(b){trNew(b.dataset.c)},
+ t_dup(b){if(!trNeedEd())return;const c=b.dataset.c,o=trc(c)[b.dataset.i];if(o)trNew(c,{...JSON.parse(JSON.stringify(o)),id:id(c[0]+'_'),name:(o.name||'')+'（複製）',ord:(o.ord??0)+.5})},
+ t_del(b){if(!trNeedEd())return;const c=b.dataset.c,o=trc(c)[b.dataset.i];if(!o||!confirm(`「${o.name||'（無題）'}」を削除しますか？\n（他の項目からの参照は「削除済み」と表示されます）`))return;delete trc(c)[o.id];mk(trPath(c,o.id));save();TR.sel[c]=undefined;trBody()},
+ t_rx(b){const it=trc(b.dataset.tc)[b.dataset.ti];it[b.dataset.tk]=(it[b.dataset.tk]||[]).filter(x=>x!=b.dataset.v);trTouch(b.dataset.tc,it);trEditorRefresh();if(TR.v=='home')trBody()},
+ t_ra(b){const it=trc(b.dataset.tc)[b.dataset.ti];(it[b.dataset.tk]??=[]).push({});trTouch(b.dataset.tc,it);trEditorRefresh()},
+ t_rx2(b){const it=trc(b.dataset.tc)[b.dataset.ti];it[b.dataset.tk].splice(+b.dataset.n,1);trTouch(b.dataset.tc,it);trEditorRefresh()},
+ t_ru(b){const a=trc(b.dataset.tc)[b.dataset.ti][b.dataset.tk],n=+b.dataset.n;if(n>0){[a[n-1],a[n]]=[a[n],a[n-1]];trTouch(b.dataset.tc,trc(b.dataset.tc)[b.dataset.ti]);trEditorRefresh()}},
+ t_rd(b){const a=trc(b.dataset.tc)[b.dataset.ti][b.dataset.tk],n=+b.dataset.n;if(n<a.length-1){[a[n+1],a[n]]=[a[n],a[n+1]];trTouch(b.dataset.tc,trc(b.dataset.tc)[b.dataset.ti]);trEditorRefresh()}},
+ t_preset(b){const c=b.dataset.tc,it=trc(c)[b.dataset.ti],a=it[b.dataset.tk]??=[],have=new Set(a.map(x=>x.l));sysN()[c].forEach(x=>{if(!have.has(x.l))a.push({...x})});trTouch(c,it);trEditorRefresh()},
+ t_ix(b){const it=trc(b.dataset.tc)[b.dataset.ti];delete it[b.dataset.tk];trTouch(b.dataset.tc,it);TR.v=='home'?trBody():trEditorRefresh()},
+ t_pin(b){if(!trEd())return;const e=TR.ev,w=b.closest('.pinw')||b,r=w.getBoundingClientRect(),it=trc('place')[b.dataset.ti];if(!e||e.target.closest('.pin'))return;(it.pins??=[]).push({x:+Math.min(1,Math.max(0,(e.clientX-r.left)/r.width)).toFixed(4),y:+Math.min(1,Math.max(0,(e.clientY-r.top)/r.height)).toFixed(4),l:''});trTouch('place',it);trEditorRefresh()},
+ t_pinx(b){const it=trc('place')[b.dataset.ti];it.pins.splice(+b.dataset.n,1);trTouch('place',it);trEditorRefresh()},
+ t_ccm(b){const it=trc('scene')[b.dataset.i];trCopy([it.name,it.read||it.summary].filter(Boolean).join('\n\n'),'読み上げ')},
+ t_cc(b){const it=trc(b.dataset.c)[b.dataset.i];trCopy(trCocofolia(b.dataset.c,it),'ココフォリア用データ')},
+ t_pho(b){const it=trc('handout')[b.dataset.i];trPrint(trHandoutPage(it),(it.name||'ハンドアウト')+'_'+trTitle())},
+ t_psh(b){const it=trc('sheet')[b.dataset.i];trPrint(`<section class="shs">${trSheetHtml(it)}</section>`,(it.name||'シート')+'_'+trTitle())},
+ t_psvg(){trPrint(`<section class="tsec"><h2>${TR.flow=='scene'?'シーンの流れ':'手がかりの関係'}</h2><div class="fsv">${trFlowSvg(TR.flow)}</div></section>`,'フロー図_'+trTitle(),'12mm')},
+ t_troll(b){const id=b.dataset.i||$('#dtb')?.value,it=trc('table')[id];if(!it)return toast('表を選んでください');const r=trRollTable(it);if(r.err)return toast(r.err);
+  trLogAdd({t:`${it.name}（${it.dice}）→ ${r.v}：${r.row?.text||'（該当なし）'}`});dlgOpen(`<h3>🎲 ${esc(it.name)}</h3><div class="dres">${esc(r.r.t)}</div><div class="hbody">${trH(r.row?.text||'該当する行がありません')}</div><div class="r"><button class="on" data-a="t_troll" data-i="${it.id}">もう一度</button><button data-a="dx">閉じる</button></div>`)},
+ t_dice(b){const r=trRollExpr(b.dataset.e||$('#dexp')?.value);if(!r)return toast('式を入れてください');trLogAdd(r)},
+ t_dsk(){const n=parseInt($('#dsk')?.value,10);if(!n)return toast('技能値を入れてください');trLogAdd(trRollExpr(`1d100<=${n}`))},
+ t_dclr(){TR.log=[];trLogPaint()},
+ t_flowk(b){TR.flow=b.dataset.k;trBody()},
+ t_sga(b){const it=trc('sheet')[b.dataset.i];(it.groups??=[]).push(G_('新しいブロック','grid','項目1\n項目2',{cols:2}));trTouch('sheet',it);trEditorRefresh()},
+ t_sgx(b){const it=trc('sheet')[b.dataset.i];it.groups.splice(+b.dataset.n,1);trTouch('sheet',it);trEditorRefresh()},
+ t_sgu(b){const g=trc('sheet')[b.dataset.i].groups,n=+b.dataset.n;if(n>0){[g[n-1],g[n]]=[g[n],g[n-1]];trTouch('sheet',trc('sheet')[b.dataset.i]);trEditorRefresh()}},
+ t_sgd(b){const g=trc('sheet')[b.dataset.i].groups,n=+b.dataset.n;if(n<g.length-1){[g[n+1],g[n]]=[g[n],g[n+1]];trTouch('sheet',trc('sheet')[b.dataset.i]);trEditorRefresh()}},
+ t_shtpl(b){const it=trc('sheet')[b.dataset.i],k=$('#trshs').value;if((it.groups||[]).length&&!confirm('いまのブロックを雛形で置き換えます。よろしいですか？'))return;it.groups=JSON.parse(JSON.stringify(SHT[k].g));trTouch('sheet',it);trEditorRefresh()},
+ async t_out(b){const k=b.dataset.k,T=trTitle();
+  if(k=='gm')return trPrint(trDocHtml('gm',{toc:$('#otoc')?.checked,flow:$('#ofl')?.checked}),T+'_GM用進行資料');
+  if(k=='pl')return trPrint(trDocHtml('pl',{}),T+'_プレイヤー配布用');
+  if(k=='ho')return trPrint(trItems('handout').map(trHandoutPage).join(''),T+'_ハンドアウト');
+  if(k=='sh'){const it=trc('sheet')[$('#osh').value];return it&&trPrint(`<section class="shs">${trSheetHtml(it)}</section>`,it.name+'_'+T)}
+  if(k=='md_gm'||k=='md_pl')return dlBlob(new Blob([trMd(k.slice(3))],{type:'text/markdown'}),T+(k=='md_gm'?'_GM用':'_配布用')+'.md');
+  if(k=='pkg')return trPkg()},
+ t_script(){showProject()},t_open(){showTr('home')},
+ async t_reload(){await flush();await load();showTr();toast('最新の内容にしました')},
+ async pk(b){const k=b.dataset.k;if(!confirm(k=='trpg'?'このプロジェクトをTRPG用にしますか？（いまの台本・データは消えません。TRPG画面が追加されます）':'通常のプロジェクトに戻しますか？（TRPGのデータは残ります）'))return;await adm('project_kind',{id:b.dataset.p,kind:k,system:'generic'});await refSes();showHome()},
+ async pa(){const n=$('#npn').value.trim();if(!n)return msg('プロジェクト名を入力してください');const k=$('#npk')?.value=='trpg'?'trpg':'';await adm('project_add',{name:n,kind:k,system:$('#nps')?.value||'generic'});await refSes();showHome()}});
+$('#sys').addEventListener('input',e=>{if(e.target.id=='trsq')trSearchPaint()});
+$('#sys').addEventListener('change',e=>{if(e.target.id=='trimp'&&e.target.files[0])trImport(e.target.files[0])});
+
+
+/* ================= v7b: ボード（フローチャート・マインドマップ・付箋・感情曲線） =================
+   データ: S.boards[id] = {id,name,type,sc(''=プロジェクト共通 / シナリオID),ord,...}。1ボード=1ファイル(boards/<id>.json)。 */
+const BDT={flow:['🔀','フローチャート','図形を線でつないで流れを描く'],mind:['🧠','マインドマップ','アイデアを枝分かれで広げる'],sticky:['🗒','付箋ボード','自由に貼って並べる。付箋は本文にもできる'],curve:['📈','感情曲線','章・シーンごとの感情や緊張の動き']};
+const BDC={blue:['#dbe8ff','#4a74b8','#1d3a6b'],teal:['#d3f1ea','#2f9c86','#0f4d42'],green:['#dcf3d4','#5aa245','#245016'],yellow:['#fff1b8','#d9a920','#5c4400'],orange:['#ffe1c4','#e08a2e','#6b3a00'],red:['#ffd8d4','#d4564e','#6e1912'],purple:['#e5dbfb','#7b62b3','#3a2470'],pink:['#ffdbeb','#d1558f','#6b1a40'],gray:['#e8ebf0','#8a94a6','#2f3644'],white:['#ffffff','#9aa5b8','#222222'],dark:['#2e3a55','#2e3a55','#ffffff']};
+const BDK=Object.keys(BDC),BDM=['blue','teal','orange','purple','green','red','pink','yellow'];
+const BDSH=[['round','角丸'],['rect','四角'],['term','端子'],['diamond','判断'],['para','入出力'],['circle','円'],['doc','書類'],['frame','枠'],['text','文字']];
+const BDS0={round:[170,64],rect:[170,64],term:[150,52],diamond:[170,100],para:[180,64],circle:[120,120],doc:[160,76],frame:[380,240],text:[140,40]};
+let BD={cur:'',sc:'',sel:[],view:{x:80,y:80,k:1},undo:[],redo:[],tool:'pan',snap:true,from:null,drag:null,esel:'',ed:null,pt:null};
+const bdAll=()=>Object.values(S.boards||{}),bdList=()=>bdAll().filter(b=>(b.sc||'')==BD.sc).sort((a,b)=>(a.ord||0)-(b.ord||0)||String(a.id).localeCompare(b.id));
+const bdCur=()=>S.boards?.[BD.cur],bdCan=()=>BD.sc&&(BD.sc in(S.scenarios||{}))?(S.roles||{})[BD.sc]=='edit':S.base=='edit';
+const bdPath=i=>`boards/${i}.json`,bdSave=()=>{const b=bdCur();if(!b)return;b.upd=Date.now();b.upby=S.me;mk(bdPath(b.id));save()};
+const bdId=()=>id('b');
+/* ---- 文字の折り返し(日本語は1文字ずつ) ---- */
+const bdCw=(c,fs)=>/[\x00-\x7f]/.test(c)?fs*.56:fs;
+function bdWrap(t,w,fs){const o=[];String(t??'').split('\n').forEach(p=>{let l='',lw=0;for(const c of p){const a=bdCw(c,fs);if(lw+a>w&&l){o.push(l);l='';lw=0}l+=c;lw+=a}o.push(l)});return o}
+const bdTw=(ls,fs)=>Math.max(0,...ls.map(l=>[...l].reduce((a,c)=>a+bdCw(c,fs),0)));
+const bdEsc=esc;
+const bdInk=ex=>ex?'#222':'var(--tx)',bdEdge=ex=>ex?'#7b879b':'var(--bde)';
+function bdTxt(lines,cx,cy,fs,col,anchor,bold){const lh=fs*1.38,y0=cy-(lines.length*lh)/2+fs*1.02;return`<text text-anchor="${anchor||'middle'}" font-size="${fs}" fill="${col}"${bold?' font-weight="700"':''}>${lines.map((l,i)=>`<tspan x="${cx}" y="${y0+i*lh}">${bdEsc(l)||'&#8203;'}</tspan>`).join('')}</text>`}
+
+/* ================= フローチャート ================= */
+const bdN=b=>Object.fromEntries((b.nodes||[]).map(n=>[n.id,n]));
+const bdPort=(n,s)=>s=='t'?{x:n.x+n.w/2,y:n.y}:s=='b'?{x:n.x+n.w/2,y:n.y+n.h}:s=='l'?{x:n.x,y:n.y+n.h/2}:{x:n.x+n.w,y:n.y+n.h/2};
+const bdNor={t:[0,-1],b:[0,1],l:[-1,0],r:[1,0]};
+function bdAuto(a,b){const dx=b.x+b.w/2-(a.x+a.w/2),dy=b.y+b.h/2-(a.y+a.h/2);return Math.abs(dx)>Math.abs(dy)*1.05?(dx>0?['r','l']:['l','r']):(dy>0?['b','t']:['t','b'])}
+function bdRound(p,r){if(p.length<3)return'M'+p.map(a=>a.x+','+a.y).join('L');let d=`M${p[0].x},${p[0].y}`;for(let i=1;i<p.length-1;i++){const a=p[i-1],b=p[i],c=p[i+1],l1=Math.hypot(b.x-a.x,b.y-a.y),l2=Math.hypot(c.x-b.x,c.y-b.y),k=Math.min(r,l1/2,l2/2);if(k<1){d+=`L${b.x},${b.y}`;continue}const p1={x:b.x+(a.x-b.x)/l1*k,y:b.y+(a.y-b.y)/l1*k},p2={x:b.x+(c.x-b.x)/l2*k,y:b.y+(c.y-b.y)/l2*k};d+=`L${p1.x},${p1.y}Q${b.x},${b.y} ${p2.x},${p2.y}`}const z=p[p.length-1];return d+`L${z.x},${z.y}`}
+function bdEdgeGeo(e,N){const A=N[e.a],B=N[e.b];if(!A||!B||A==B)return null;const[as,bs]=bdAuto(A,B),fs=e.fs||as,ts=e.ts||bs,p1=bdPort(A,fs),p2=bdPort(B,ts),n1=bdNor[fs],n2=bdNor[ts],st=e.st||'curve';let d,mid,ang;
+ if(st=='straight'){d=`M${p1.x},${p1.y}L${p2.x},${p2.y}`;mid={x:(p1.x+p2.x)/2,y:(p1.y+p2.y)/2};ang=Math.atan2(p2.y-p1.y,p2.x-p1.x)}
+ else if(st=='ortho'){const s1={x:p1.x+n1[0]*20,y:p1.y+n1[1]*20},s2={x:p2.x+n2[0]*20,y:p2.y+n2[1]*20},H=s=>s=='l'||s=='r';let pts;
+  if(H(fs)&&H(ts)){const mx=(s1.x+s2.x)/2;pts=[p1,s1,{x:mx,y:s1.y},{x:mx,y:s2.y},s2,p2]}else if(!H(fs)&&!H(ts)){const my=(s1.y+s2.y)/2;pts=[p1,s1,{x:s1.x,y:my},{x:s2.x,y:my},s2,p2]}else if(H(fs))pts=[p1,s1,{x:s2.x,y:s1.y},s2,p2];else pts=[p1,s1,{x:s1.x,y:s2.y},s2,p2];
+  pts=pts.filter((q,i)=>!i||Math.hypot(q.x-pts[i-1].x,q.y-pts[i-1].y)>.5);d=bdRound(pts,12);let tot=0;const sg=[];for(let i=1;i<pts.length;i++){const l=Math.hypot(pts[i].x-pts[i-1].x,pts[i].y-pts[i-1].y);sg.push(l);tot+=l}let h=tot/2,i=0;while(i<sg.length-1&&h>sg[i]){h-=sg[i];i++}const q=pts[i],q2=pts[i+1]||q,t=sg[i]?h/sg[i]:0;mid={x:q.x+(q2.x-q.x)*t,y:q.y+(q2.y-q.y)*t};const z=pts[pts.length-1],y=pts[pts.length-2]||z;ang=Math.atan2(z.y-y.y,z.x-y.x)}
+ else{const k=Math.max(46,Math.hypot(p2.x-p1.x,p2.y-p1.y)*.42),c1={x:p1.x+n1[0]*k,y:p1.y+n1[1]*k},c2={x:p2.x+n2[0]*k,y:p2.y+n2[1]*k};d=`M${p1.x},${p1.y}C${c1.x},${c1.y} ${c2.x},${c2.y} ${p2.x},${p2.y}`;mid={x:(p1.x+3*c1.x+3*c2.x+p2.x)/8,y:(p1.y+3*c1.y+3*c2.y+p2.y)/8};ang=Math.atan2(p2.y-c2.y,p2.x-c2.x)}
+ const st0=(()=>{if(st=='ortho')return null;return null})();return{d,mid,ang,p1,p2,a0:null}}
+const bdArrow=(p,ang,col)=>{const L=11,W=5.5,c=Math.cos(ang),s=Math.sin(ang);return`<polygon points="${p.x},${p.y} ${p.x-L*c+W*s},${p.y-L*s-W*c} ${p.x-L*c-W*s},${p.y-L*s+W*c}" fill="${col}"/>`};
+function bdEdgeSvg(e,N,sel,ex){const g=bdEdgeGeo(e,N);if(!g)return'';const col=e.c&&BDC[e.c]?BDC[e.c][1]:bdEdge(ex),w=sel?3:2,dash=e.ds?' stroke-dasharray="7 5"':'',ar=e.ar??1;let h='';
+ const geoStart=(()=>{return null})();
+ h+=`<g class="bde${sel?' sel':''}" data-eid="${e.id}"><path d="${g.d}" fill="none" stroke="transparent" stroke-width="16"/><path d="${g.d}" fill="none" stroke="${sel?'#3b82f6':col}" stroke-width="${w}" stroke-linecap="round"${dash}/>`;
+ if(ar==1||ar==2)h+=bdArrow(g.p2,g.ang,sel?'#3b82f6':col);
+ if(ar==2){const g2=bdEdgeGeo({...e,a:e.b,b:e.a,fs:e.ts,ts:e.fs},N);if(g2)h+=bdArrow(g2.p2,g2.ang,sel?'#3b82f6':col)}
+ if(e.l){const ls=bdWrap(e.l,150,12),tw=bdTw(ls,12)+14,hh=ls.length*17+6;h+=`<rect x="${g.mid.x-tw/2}" y="${g.mid.y-hh/2}" width="${tw}" height="${hh}" rx="${hh/2>12?9:hh/2}" fill="${ex?'#fff':'var(--bdl)'}" stroke="${ex?'#d3d9e3':'var(--bdb)'}"/>`+bdTxt(ls,g.mid.x,g.mid.y,12,bdInk(ex))}
+ return h+'</g>'}
+function bdNodeSvg(n,sel,ex){const[f,s,tx]=BDC[n.c||'blue']||BDC.blue,{x,y,w,h}=n,sh=n.sh||'round',fs=n.fs||14,st=`fill="${f}" stroke="${s}" stroke-width="${sel?2.6:1.8}"`;let b,ins=24;
+ if(sh=='rect')b=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="5" ${st}/>`;
+ else if(sh=='round')b=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="16" ${st}/>`;
+ else if(sh=='term')b=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" ${st}/>`;
+ else if(sh=='diamond'){b=`<polygon points="${x+w/2},${y} ${x+w},${y+h/2} ${x+w/2},${y+h} ${x},${y+h/2}" ${st}/>`;ins=w*.42}
+ else if(sh=='para'){const k=Math.min(24,w*.16);b=`<polygon points="${x+k},${y} ${x+w},${y} ${x+w-k},${y+h} ${x},${y+h}" ${st}/>`;ins=k*2+16}
+ else if(sh=='circle'){b=`<ellipse cx="${x+w/2}" cy="${y+h/2}" rx="${w/2}" ry="${h/2}" ${st}/>`;ins=w*.3}
+ else if(sh=='doc')b=`<path d="M${x},${y}H${x+w}V${y+h-12}C${x+w*.8},${y+h-2} ${x+w*.7},${y+h-24} ${x+w/2},${y+h-12}C${x+w*.3},${y+h} ${x+w*.2},${y+h-22} ${x},${y+h-12}Z" ${st}/>`;
+ else if(sh=='frame')b=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="14" fill="${s}" fill-opacity=".07" stroke="${s}" stroke-width="${sel?2.6:1.6}" stroke-dasharray="8 6" pointer-events="stroke"/><rect x="${x}" y="${y}" width="${w}" height="34" rx="14" fill="transparent"/>`;
+ else b=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="transparent" ${sel?`stroke="${s}" stroke-dasharray="4 3"`:''}/>`;
+ const ls=bdWrap(n.t,w-ins,fs),col=sh=='text'||sh=='frame'?(sh=='frame'?s:bdInk(ex)):tx;
+ const t=sh=='frame'?bdTxt(ls,x+16,y+22,fs+1,col,'start',true):bdTxt(ls,x+w/2,y+h/2,fs,col,'middle',n.b);
+ return`<g class="bdn${sel?' sel':''}${sh=='frame'?' fr':''}" data-nid="${n.id}"${ex||sh=='frame'?'':' filter="url(#bdsh)"'}>${b}${t}</g>`}
+function bdFlowSvg(b,ex){const N=bdN(b),sel=new Set(BD.sel),nodes=[...(b.nodes||[])].sort((p,q)=>(p.sh=='frame'?0:1)-(q.sh=='frame'?0:1));
+ return nodes.filter(n=>n.sh=='frame').map(n=>bdNodeSvg(n,!ex&&sel.has(n.id),ex)).join('')+(b.edges||[]).map(e=>bdEdgeSvg(e,N,!ex&&BD.esel==e.id,ex)).join('')+nodes.filter(n=>n.sh!='frame').map(n=>bdNodeSvg(n,!ex&&sel.has(n.id),ex)).join('')}
+
+/* ================= マインドマップ ================= */
+function bdMindLayout(b){const N=b.nodes||[],K={};N.forEach(n=>{(K[n.p||'']??=[]).push(n)});Object.values(K).forEach(a=>a.sort((x,y)=>(x.o||0)-(y.o||0)));const root=N.find(n=>!n.p);if(!root)return{M:{},root:null,K};
+ const M={},GY=12,GX=52;
+ const meas=(n,d,c)=>{const fs=d==0?20:d==1?15:14,mw=d==0?260:220,ls=bdWrap(n.t||'',mw,fs),tw=bdTw(ls,fs),w=Math.max(d==0?90:56,tw+(d==0?44:d==1?32:14)),h=Math.max(d==0?52:d==1?36:28,ls.length*fs*1.38+(d==0?24:d==1?16:10)),cc=d==0?'':d==1?(n.c||BDM[((K[root.id]||[]).indexOf(n))%BDM.length]):c;M[n.id]={d,c:cc,w,h,fs,ls};(K[n.id]||[]).forEach(k=>meas(k,d+1,cc))};meas(root,0,'');
+ const H={},sub=n=>{const k=n.f?[]:(K[n.id]||[]);H[n.id]=k.length?Math.max(M[n.id].h,k.reduce((a,c)=>a+sub(c),0)+GY*(k.length-1)):M[n.id].h;return H[n.id]};sub(root);
+ const place=(n,x,cy,side)=>{const m=M[n.id];m.x=x;m.y=cy-m.h/2;m.side=side;const k=n.f?[]:(K[n.id]||[]);if(!k.length)return;const tot=k.reduce((a,c)=>a+H[c.id],0)+GY*(k.length-1);let y=cy-tot/2;k.forEach(c=>{const cm=M[c.id],cx=side=='r'?x+m.w+GX:x-GX-cm.w;place(c,cx,y+H[c.id]/2,side);y+=H[c.id]+GY})};
+ const rm=M[root.id];rm.x=-rm.w/2;rm.y=-rm.h/2;rm.side='';const rk=root.f?[]:(K[root.id]||[]),R=[],L=[];let hr=0,hl=0;
+ rk.forEach(k=>{const s=b.lay=='right'?'r':k.sd||(hr<=hl?'r':'l');if(s=='r'){R.push(k);hr+=H[k.id]+GY}else{L.push(k);hl+=H[k.id]+GY}});
+ [[R,'r',hr],[L,'l',hl]].forEach(([a,s,t])=>{let y=-(t-GY)/2;a.forEach(c=>{const cm=M[c.id];place(c,s=='r'?rm.w/2+GX:-rm.w/2-GX-cm.w,y+H[c.id]/2,s);y+=H[c.id]+GY})});
+ return{M,root,K}}
+function bdMindSvg(b,ex){const{M,root,K}=bdMindLayout(b);if(!root)return'';const sel=new Set(BD.sel);let e='',n='';
+ (b.nodes||[]).forEach(nd=>{const m=M[nd.id];if(!m||m.x==null)return;const pm=nd.p&&M[nd.p];
+  if(pm&&pm.x!=null){const s=m.side,x1=s=='r'?pm.x+pm.w:pm.x,y1=pm.y+pm.h/2,x2=s=='r'?m.x:m.x+m.w,y2=m.d>=2?m.y+m.h:m.y+m.h/2,mx=(x1+x2)/2,col=BDC[m.c]?.[1]||'#8a94a6';e+=`<path d="M${x1},${y1}C${mx},${y1} ${mx},${y2} ${x2},${y2}" fill="none" stroke="${col}" stroke-width="${m.d==1?4:m.d==2?2.6:1.8}" stroke-linecap="round" opacity=".9"/>`}
+  const sl=sel.has(nd.id),c=BDC[m.c]||BDC.blue,cx=m.x+m.w/2,cy=m.y+m.h/2;let box,col;
+  if(m.d==0){box=`<rect x="${m.x}" y="${m.y}" width="${m.w}" height="${m.h}" rx="${Math.min(22,m.h/2)}" fill="url(#bdrt)" stroke="${sl?'#3b82f6':'none'}" stroke-width="3"/>`;col='#fff'}
+  else if(m.d==1){box=`<rect x="${m.x}" y="${m.y}" width="${m.w}" height="${m.h}" rx="${m.h/2}" fill="${c[0]}" stroke="${sl?'#3b82f6':c[1]}" stroke-width="${sl?3:2}"/>`;col=c[2]}
+  else{box=`<rect x="${m.x-2}" y="${m.y-2}" width="${m.w+4}" height="${m.h+4}" rx="8" fill="${sl?'rgba(59,130,246,.12)':'transparent'}" stroke="${sl?'#3b82f6':'none'}" stroke-dasharray="4 3"/>`;col=bdInk(ex)}
+  const kids=(K[nd.id]||[]).length;let fold='';if(kids){const fx=m.side=='l'?m.x-12:m.x+m.w+12,fy=cy;fold=(nd.f||sl)?`<g data-fold="${nd.id}" style="cursor:pointer"><circle cx="${fx}" cy="${fy}" r="9" fill="${ex?'#fff':'var(--bdl)'}" stroke="${BDC[m.c]?.[1]||'#8a94a6'}" stroke-width="1.6"/><text x="${fx}" y="${fy+4}" text-anchor="middle" font-size="11" font-weight="700" fill="${bdInk(ex)}">${nd.f?kids:'−'}</text></g>`:''}
+  n+=`<g class="bdn" data-nid="${nd.id}"${ex||m.d>1?'':' filter="url(#bdsh)"'}>${box}${m.d>=2?`<line x1="${m.x}" y1="${m.y+m.h}" x2="${m.x+m.w}" y2="${m.y+m.h}" stroke="${BDC[m.c]?.[1]||'#8a94a6'}" stroke-width="2"/>`:''}${bdTxt(m.ls,cx,cy-(m.d>=2?0:0),m.fs,col,'middle',m.d<=1)}</g>${fold}`});
+ return e+n}
+
+/* ================= 感情曲線 ================= */
+const CV={L:78,T:64,PH:320,DX:118,B:84};
+const bdCvX=(b,i)=>CV.L+CV.DX/2+i*CV.DX,bdCvY=(b,v)=>{const lo=b.lo??-5,hi=b.hi??5;return CV.T+(hi-v)/(hi-lo)*CV.PH};
+function bdMono(P){const n=P.length;if(n<2)return'';if(n==2)return`M${P[0].x},${P[0].y}L${P[1].x},${P[1].y}`;const dx=[],m=[];for(let i=0;i<n-1;i++){dx[i]=P[i+1].x-P[i].x;m[i]=(P[i+1].y-P[i].y)/dx[i]}const t=[m[0]];for(let i=1;i<n-1;i++)t[i]=m[i-1]*m[i]<=0?0:(m[i-1]+m[i])/2;t[n-1]=m[n-2];
+ for(let i=0;i<n-1;i++){if(m[i]==0){t[i]=0;t[i+1]=0}else{const a=t[i]/m[i],c=t[i+1]/m[i],s=a*a+c*c;if(s>9){const k=3/Math.sqrt(s);t[i]=k*a*m[i];t[i+1]=k*c*m[i]}}}
+ let d=`M${P[0].x},${P[0].y}`;for(let i=0;i<n-1;i++){const h=dx[i]/3;d+=`C${P[i].x+h},${P[i].y+t[i]*h} ${P[i+1].x-h},${P[i+1].y-t[i+1]*h} ${P[i+1].x},${P[i+1].y}`}return d}
+function bdCurveSize(b){return{w:CV.L+Math.max(5,(b.pts||[]).length)*CV.DX+40,h:CV.T+CV.PH+CV.B}}
+function bdCurveSvg(b,ex){const{w,h}=bdCurveSize(b),lo=b.lo??-5,hi=b.hi??5,P=b.pts||[],S_=b.series||[];let o=`<rect x="0" y="0" width="${w}" height="${h}" rx="18" fill="${ex?'#fff':'var(--bdl)'}" stroke="${ex?'#d3d9e3':'var(--bdb)'}"/>`;
+ const gc=ex?'#e3e7ee':'var(--bdg)',tc=ex?'#6b7587':'var(--mute)';
+ for(let v=lo;v<=hi;v++){const y=bdCvY(b,v),z=v==Math.round((lo+hi)/2)&&lo<0;o+=`<line x1="${CV.L}" y1="${y}" x2="${w-24}" y2="${y}" stroke="${z?(ex?'#9aa5b8':'var(--mute)'):gc}" stroke-width="${z?1.6:1}"${z?' stroke-dasharray="6 4"':''}/><text x="${CV.L-12}" y="${y+4}" text-anchor="end" font-size="11" fill="${tc}">${v>0&&lo<0?'+':''}${v}</text>`}
+ o+=`<text x="${CV.L-12}" y="${CV.T-22}" text-anchor="end" font-size="11" fill="${tc}">${bdEsc(b.top||'')}</text><text x="${CV.L-12}" y="${CV.T+CV.PH+22}" text-anchor="end" font-size="11" fill="${tc}">${bdEsc(b.bot||'')}</text>`;
+ P.forEach((p,i)=>{const x=bdCvX(b,i);o+=`<line x1="${x}" y1="${CV.T}" x2="${x}" y2="${CV.T+CV.PH}" stroke="${gc}" stroke-dasharray="2 5"/>`;const ls=bdWrap(p.l||'',CV.DX-14,12).slice(0,3);o+=bdTxt(ls,x,CV.T+CV.PH+34+((ls.length-1)*8),12,bdInk(ex),'middle',false).replace(/<text /,`<text data-pl="${i}" `);o+=`<text x="${x}" y="${CV.T+CV.PH+16}" text-anchor="middle" font-size="10" fill="${tc}">${i+1}</text>`});
+ S_.forEach((s,si)=>{const c=BDC[s.c]?.[1]||'#4a74b8',pts=P.map((p,i)=>p.v?.[s.id]!=null&&p.v[s.id]!==''?{x:bdCvX(b,i),y:bdCvY(b,+p.v[s.id]),i}:null).filter(Boolean);if(pts.length<1)return;
+  const d=bdMono(pts);if(si==0&&pts.length>1){const z=bdCvY(b,Math.max(lo,Math.min(hi,0)));o+=`<path d="${d}L${pts[pts.length-1].x},${z}L${pts[0].x},${z}Z" fill="url(#bdcg${si})" opacity=".55"/>`}
+  o+=`<path d="${d}" fill="none" stroke="${c}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>`;
+  pts.forEach(q=>{const sl=!ex&&BD.pt&&BD.pt.i==q.i&&BD.pt.s==s.id;o+=`<g data-pt="${q.i}" data-ps="${s.id}" style="cursor:ns-resize"><circle cx="${q.x}" cy="${q.y}" r="${sl?11:8}" fill="#fff" stroke="${c}" stroke-width="3.2"/>${sl?`<text x="${q.x}" y="${q.y-16}" text-anchor="middle" font-size="12" font-weight="700" fill="${c}">${P[q.i].v[s.id]}</text>`:''}<circle cx="${q.x}" cy="${q.y}" r="16" fill="transparent"/></g>`})});
+ const defs=S_.map((s,si)=>si==0?`<linearGradient id="bdcg0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${BDC[s.c]?.[1]||'#4a74b8'}" stop-opacity=".45"/><stop offset="1" stop-color="${BDC[s.c]?.[1]||'#4a74b8'}" stop-opacity=".02"/></linearGradient>`:'').join('');
+ let lx=CV.L;const lg=S_.map(s=>{const c=BDC[s.c]?.[1]||'#4a74b8',t=`<circle cx="${lx+6}" cy="26" r="6" fill="${c}"/><text x="${lx+18}" y="30" font-size="13" font-weight="700" fill="${bdInk(ex)}">${bdEsc(s.n||'')}</text>`;lx+=36+bdTw([s.n||''],13);return t}).join('');
+ return{defs,body:o+lg}}
+
+/* ---- 履歴(元に戻す) ---- */
+const BDKEYS=['nodes','edges','notes','series','pts','lay','lo','hi','top','bot'];
+const bdSnapJ=()=>{const b=bdCur(),o={};BDKEYS.forEach(k=>{if(b[k]!==undefined)o[k]=b[k]});return JSON.stringify(o)};
+const bdPush=()=>{BD.undo.push(bdSnapJ());if(BD.undo.length>60)BD.undo.shift();BD.redo=[]};
+const bdRestore=j=>{const b=bdCur(),o=JSON.parse(j);BDKEYS.forEach(k=>{if(k in o)b[k]=o[k];else delete b[k]})};
+const bdDo=fn=>{if(!bdCan())return;bdPush();fn();bdRender();bdTool();bdSave()};
+const bdUR=(a,b)=>{const x=BD[a].pop();if(!x)return;BD.force=1;BD[b].push(bdSnapJ());bdRestore(x);BD.sel=[];BD.esel='';bdRender();bdTool();bdPanel();bdSave()};
+/* ---- 座標 ---- */
+const bdC=()=>$('#bdc'),bdPt=e=>{const r=bdC().getBoundingClientRect();return{x:(e.clientX-r.left-BD.view.x)/BD.view.k,y:(e.clientY-r.top-BD.view.y)/BD.view.k,sx:e.clientX-r.left,sy:e.clientY-r.top}};
+const bdCenter=()=>{const r=bdC().getBoundingClientRect();return{x:(r.width/2-BD.view.x)/BD.view.k,y:(r.height/2-BD.view.y)/BD.view.k}};
+const bdSn=v=>BD.snap?Math.round(v/10)*10:Math.round(v);
+function bdApplyView(){const{x,y,k}=BD.view,t=`translate(${x} ${y}) scale(${k})`,g=$('#bdg');if(g)g.setAttribute('transform',t);const h=$('#bdhl');if(h)h.style.transform=`translate(${x}px,${y}px) scale(${k})`;const z=$('#bdzp');if(z)z.textContent=Math.round(k*100)+'%';const c=bdC();if(c){c.style.backgroundSize=`${24*k}px ${24*k}px`;c.style.backgroundPosition=`${x}px ${y}px`}}
+function bdBounds(b){let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;const add=(x,y,w,h)=>{x0=Math.min(x0,x);y0=Math.min(y0,y);x1=Math.max(x1,x+w);y1=Math.max(y1,y+h)};
+ if(b.type=='flow')(b.nodes||[]).forEach(n=>add(n.x,n.y,n.w,n.h));else if(b.type=='mind'){const{M}=bdMindLayout(b);Object.values(M).forEach(m=>m.x!=null&&add(m.x-14,m.y,m.w+28,m.h))}else if(b.type=='sticky')(b.notes||[]).forEach(n=>add(n.x,n.y,n.w,n.h));else if(b.type=='curve'){const s=bdCurveSize(b);add(0,0,s.w,s.h)}
+ if(x0>1e8)return{x:0,y:0,w:600,h:400};return{x:x0,y:y0,w:x1-x0,h:y1-y0}}
+function bdFit(){const b=bdCur(),c=bdC();if(!b||!c)return;const B=bdBounds(b),r=c.getBoundingClientRect(),k=Math.min(1.4,Math.max(.15,Math.min((r.width-80)/B.w,(r.height-80)/B.h)));BD.view={k,x:(r.width-B.w*k)/2-B.x*k,y:(r.height-B.h*k)/2-B.y*k};bdApplyView()}
+function bdZoom(f,cx,cy){const c=bdC(),r=c.getBoundingClientRect(),v=BD.view,k=Math.max(.15,Math.min(3,v.k*f));cx??=r.width/2;cy??=r.height/2;BD.view={k,x:cx-(cx-v.x)*(k/v.k),y:cy-(cy-v.y)*(k/v.k)};bdApplyView()}
+
+/* ---- 描画 ---- */
+let bdRaf=0;const bdRender=()=>{if(bdRaf)return;bdRaf=requestAnimationFrame(()=>{bdRaf=0;bdPaint()})};
+function bdOverlay(b){if(b.type!='flow'||!bdCan()||BD.sel.length!=1)return'';const n=bdN(b)[BD.sel[0]];if(!n)return'';let o=`<rect x="${n.x-6}" y="${n.y-6}" width="${n.w+12}" height="${n.h+12}" rx="10" fill="none" stroke="#3b82f6" stroke-width="1.2" stroke-dasharray="4 3" pointer-events="none"/>`;
+ ['t','r','b','l'].forEach(s=>{const p=bdPort(n,s),q=bdNor[s];o+=`<g data-port="${s}" style="cursor:crosshair"><circle cx="${p.x+q[0]*14}" cy="${p.y+q[1]*14}" r="9" fill="#3b82f6" stroke="#fff" stroke-width="2"/><path d="M${p.x+q[0]*14-4},${p.y+q[1]*14}h8M${p.x+q[0]*14},${p.y+q[1]*14-4}v8" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></g>`});
+ return o+`<rect data-rs="1" x="${n.x+n.w-5}" y="${n.y+n.h-5}" width="12" height="12" rx="3" fill="#fff" stroke="#3b82f6" stroke-width="2" style="cursor:nwse-resize"/>`}
+function bdPaint(){const b=bdCur(),g=$('#bdg');if(!b||!g)return;let h='';
+ if(b.type=='flow')h=bdFlowSvg(b)+bdOverlay(b);else if(b.type=='mind')h=bdMindSvg(b);
+ else if(b.type=='curve'){const r=bdCurveSvg(b);$('#bdd2').innerHTML=r.defs;h=r.body}
+ else if(b.type=='sticky')bdNotes();
+ g.innerHTML=h+'<g id="bdtmp"></g>';bdApplyView()}
+const bdSticky=['yellow','pink','blue','green','orange','purple'];
+function bdNotes(){const b=bdCur(),ed=bdCan(),e=$('#bdhl');if(!e)return;if(e.contains(document.activeElement)&&document.activeElement.tagName=='TEXTAREA'&&!BD.force)return;BD.force=0;
+ e.innerHTML=(b.notes||[]).map(n=>{const c=BDC[n.c||'yellow'];return`<div class="stn" data-nid="${n.id}" style="left:${n.x}px;top:${n.y}px;width:${n.w}px;height:${n.h}px;background:${c[0]};border-color:${c[1]};color:${c[2]};transform:rotate(${n.r||0}deg)"><div class="sth" style="background:${c[1]}33"><span class="sdn">${n.done?'✓ 本文に入れた':''}</span>${ed?`<span class="sact"><button data-a="bd_n2t" data-i="${n.id}" title="本文にする（章に追加）">📄</button><button data-a="bd_nc" data-i="${n.id}" title="色を変える">🎨</button><button data-a="bd_nx" data-i="${n.id}" title="削除">×</button></span>`:''}</div><textarea data-nt="${n.id}" placeholder="メモ…"${ed?'':' readonly'} style="color:${c[2]}">${bdEsc(n.t)}</textarea>${ed?'<b class="srz" data-rz="1"></b>':''}</div>`}).join('')}
+
+/* ---- 画面 ---- */
+function bdScopeOpts(){return`<option value="">📁 プロジェクト共通</option>${scs().map(s=>`<option value="${s.id}"${BD.sc==s.id?' selected':''}>📕 ${esc(s.title)}</option>`).join('')}`}
+function showBoards(){VIEW=showBoards;BD.on=1;if(BD.sc&&!(BD.sc in(S.scenarios||{})))BD.sc='';const L=bdList();if(!bdCur()||(bdCur().sc||'')!=BD.sc){BD.cur=L[0]?.id||'';BD.undo=[];BD.redo=[];BD.sel=[];BD.esel='';BD.pt=null}
+ const ed=bdCan(),b=bdCur();
+ sys(`${topBar(`<button data-a="bd_back">‹ 戻る</button><b class="crumbb">🗂 ボード</b>`)}<div class="bdw"><aside class="bdl"><label class="hint">表示する範囲</label><select id="bdsc">${bdScopeOpts()}</select>
+  ${ed?`<button class="on" data-a="bd_new">＋ 新しいボード</button>`:'<div class="hint">閲覧のみ（編集できません）</div>'}
+  <div class="bdli">${L.map(x=>`<div class="bdi${x.id==BD.cur?' on':''}" data-a="bd_sel" data-i="${x.id}"><span class="ic">${BDT[x.type]?.[0]||''}</span><span class="nm">${esc(x.name||'（無題）')}</span><small>${BDT[x.type]?.[1]||''}</small></div>`).join('')||'<div class="hint">まだボードがありません。「＋ 新しいボード」から作れます。</div>'}</div>
+  <div class="hint">${BD.sc?'このシナリオだけのボードです。':'プロジェクト全体で共有するボードです。'}</div></aside>
+  <section class="bdm">${b?`<div class="bdhd"><span class="bdty">${BDT[b.type][0]} ${BDT[b.type][1]}</span><input id="bdnm" data-bd="name" value="${esc(b.name)}"${ed?'':' disabled'}><span class="sp1"></span>${bdHdBtns()}</div><div class="bdt" id="bdt"></div>
+   <div class="bdc" id="bdc"><svg id="bds" xmlns="http://www.w3.org/2000/svg"><defs><filter id="bdsh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity=".16"/></filter><linearGradient id="bdrt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2e3a6e"/><stop offset="1" stop-color="#4f63b5"/></linearGradient><g id="bdd2"></g></defs><g id="bdg"></g></svg><div id="bdhl"></div><div class="bdz"><button data-a="bd_zo">−</button><span id="bdzp">100%</span><button data-a="bd_zi">＋</button><button data-a="bd_fit" title="全体を表示">⤢</button></div></div><div id="bdp" class="bdp"></div>`
+   :`<div class="card empty" style="margin:20px">左の「＋ 新しいボード」から、フローチャート・マインドマップ・付箋ボード・感情曲線を作れます。</div>`}</section></div>`);
+ if(b){bdTool();bdPanel();bdMount();bdPaint();if(!b._fit){bdFit();b._fit=1}}}
+const bdHdBtns=()=>`<button data-a="bd_undo" title="元に戻す (Ctrl+Z)">↶</button><button data-a="bd_redo" title="やり直す (Ctrl+Y)">↷</button><button data-a="bd_exp" title="画像・PDFで保存">⬇ 保存</button>${bdCan()?`<button data-a="bd_dup">⧉ 複製</button><button data-a="bd_del">🗑 削除</button>`:''}`;
+function bdSw(cur,act,extra=''){return`<span class="bsw">${BDK.filter(k=>k!='dark'||act!='bd_sticky').map(k=>`<i class="${k==cur?'on':''}" style="background:${BDC[k][0]};border-color:${BDC[k][1]}" data-a="${act}" data-k="${k}" ${extra} title="${k}"></i>`).join('')}</span>`}
+function bdTool(){const b=bdCur(),e=$('#bdt');if(!b||!e)return;const ed=bdCan();if(!ed){e.innerHTML='<span class="hint">閲覧のみ。ドラッグで移動、Ctrl+ホイールで拡大縮小できます。</span>';return}
+ let h='';const N=b.type=='flow'||b.type=='mind'?bdN(b):{},sn=BD.sel.length==1?N[BD.sel[0]]:null,se=b.type=='flow'&&BD.esel?(b.edges||[]).find(x=>x.id==BD.esel):null;
+ if(b.type=='flow'){
+  const pal=`<b>追加</b>${BDSH.map(([k,l])=>`<button data-a="bd_add" data-s="${k}">${l}</button>`).join('')}<span class="sep"></span>`;
+  if(se)h=pal+`<b>線</b><select data-bd="est"><option value="curve"${(se.st||'curve')=='curve'?' selected':''}>曲線</option><option value="ortho"${se.st=='ortho'?' selected':''}>直角</option><option value="straight"${se.st=='straight'?' selected':''}>直線</option></select><select data-bd="ear"><option value="1"${(se.ar??1)==1?' selected':''}>→ 矢印</option><option value="2"${se.ar==2?' selected':''}>↔ 両方</option><option value="0"${se.ar==0?' selected':''}>なし</option></select><label class="chk"><input type="checkbox" data-bd="eds"${se.ds?' checked':''}> 破線</label>${bdSw(se.c,'bd_ec')}<button data-a="bd_el">ラベル</button><button data-a="bd_rev" title="向きを逆にする">⇄</button><button data-a="bd_xs">🗑 削除</button>`;
+  else if(BD.sel.length)h=pal+`<b>${BD.sel.length>1?BD.sel.length+'個を選択':'図形'}</b><select data-bd="nsh">${BDSH.map(([k,l])=>`<option value="${k}"${sn&&(sn.sh||'round')==k?' selected':''}>${l}</option>`).join('')}</select>${bdSw(sn?.c,'bd_nco')}<button data-a="bd_fs" data-d="-1" title="文字を小さく">A−</button><button data-a="bd_fs" data-d="1" title="文字を大きく">A＋</button><button data-a="bd_bold" title="太字">B</button><button data-a="bd_edt">文字を編集</button><button data-a="bd_cp">⧉ 複製</button><button data-a="bd_fr" title="前面へ">前面</button><button data-a="bd_bk" title="背面へ">背面</button><button data-a="bd_xs">🗑 削除</button>`;
+  else h=pal+`<button data-a="bd_tool" class="${BD.tool=='sel'?'on':''}" title="ドラッグで範囲選択（Shift+ドラッグでも可）">▭ 範囲選択</button><label class="chk"><input type="checkbox" data-bd="snap"${BD.snap?' checked':''}> グリッドに合わせる</label>${bdGenBtns(b)}<span class="hint">図形を選ぶと、まわりの＋から線をつなげて次の図形を作れます。ダブルクリックで文字を入力。</span>`}
+ else if(b.type=='mind'){h=`<b>${sn?'枝':'マップ'}</b><button data-a="bd_mc" ${sn?'':'disabled'} title="Tab">＋ 子</button><button data-a="bd_ms" ${sn&&sn.p?'':'disabled'} title="Enter">＋ 兄弟</button><button data-a="bd_edt" ${sn?'':'disabled'} title="F2">文字を編集</button><button data-a="bd_mf" ${sn&&(b.nodes||[]).some(x=>x.p==sn.id)?'':'disabled'}>${sn?.f?'▸ 開く':'▾ 折りたたむ'}</button>${sn&&sn.p&&(b.nodes||[]).find(x=>x.id==sn.p)?.p==''?bdSw(sn.c,'bd_mco'):''}<button data-a="bd_xs" ${sn&&sn.p?'':'disabled'}>🗑 削除</button><span class="sep"></span><select data-bd="lay"><option value="both"${b.lay!='right'?' selected':''}>左右に広げる</option><option value="right"${b.lay=='right'?' selected':''}>右へ広げる</option></select>${bdGenBtns(b)}<span class="hint">ドラッグで別の枝へ付け替え。Tab=子、Enter=兄弟。</span>`}
+ else if(b.type=='sticky')h=`<b>付箋を貼る</b>${bdSticky.map(k=>`<i class="sw1" style="background:${BDC[k][0]};border-color:${BDC[k][1]}" data-a="bd_na" data-k="${k}" title="${k}の付箋"></i>`).join('')}<span class="sep"></span><button data-a="bd_arr" data-m="grid">▦ 並べ直す</button><button data-a="bd_arr" data-m="color">🎨 色ごとにまとめる</button><span class="hint">上の帯をつかんで移動、右下で大きさを変更。📄で本文（章）に追加できます。</span>`;
+ else if(b.type=='curve')h=`<b>感情曲線</b><button data-a="bd_cp_add" class="on">＋ 点（章・シーン）</button><button data-a="bd_cs_add">＋ 線（系列）</button>${bdGenBtns(b)}<select data-bd="crng"><option value="e"${(b.lo??-5)<0?' selected':''}>−5 〜 ＋5（感情）</option><option value="i"${(b.lo??-5)>=0?' selected':''}>0 〜 10（強度・緊張）</option></select><span class="hint">点を上下にドラッグ。グラフの何もない所をダブルクリックで点を追加。</span>`;
+ e.innerHTML=h}
+function bdGenBtns(b){const o=[];if(b.type=='flow'){if(S.kind=='trpg'&&!BD.sc)o.push(['scene','🎬 シーンの流れから作る']);o.push(['ch','📖 章を並べて作る'])}if(b.type=='mind')o.push(['ch','📖 章から作る']);if(b.type=='curve'){o.push(['ch','📖 章から点を作る']);if(S.kind=='trpg'&&!BD.sc)o.push(['scene','🎬 シーンから点を作る'])}
+ return o.length?`<span class="sep"></span>${o.map(([k,l])=>`<button data-a="bd_gen" data-k="${k}">${l}</button>`).join('')}`:''}
+function bdMount(){const c=bdC(),b=bdCur();if(!c||!b)return;const P=new Map();let pinch=null;
+ c.onpointerdown=e=>{if(e.target.closest('.bdz,.sth button,textarea.bded'))return;if(e.target.matches('textarea')&&e.target.dataset.nt)return;P.set(e.pointerId,e);if(P.size==2){const[a,d]=[...P.values()];pinch={d:Math.hypot(a.clientX-d.clientX,a.clientY-d.clientY),k:BD.view.k};BD.drag=null;return}bdDown(e)};
+ c.onpointermove=e=>{if(P.has(e.pointerId))P.set(e.pointerId,e);if(P.size==2&&pinch){const[a,d]=[...P.values()],r=c.getBoundingClientRect();bdZoom(Math.max(.2,Math.min(3,pinch.k*Math.hypot(a.clientX-d.clientX,a.clientY-d.clientY)/pinch.d))/BD.view.k,(a.clientX+d.clientX)/2-r.left,(a.clientY+d.clientY)/2-r.top);return}bdMove(e)};
+ const up=e=>{P.delete(e.pointerId);if(P.size<2)pinch=null;bdUp(e)};c.onpointerup=up;c.onpointercancel=up;
+ c.onwheel=e=>{e.preventDefault();if(e.ctrlKey||e.metaKey){const r=c.getBoundingClientRect();bdZoom(Math.exp(-e.deltaY*.0022),e.clientX-r.left,e.clientY-r.top)}else{BD.view.x-=e.deltaX;BD.view.y-=e.deltaY;bdApplyView()}};
+ c.ondblclick=bdDbl;
+ const hl=$('#bdhl');if(hl){hl.oninput=e=>{const t=e.target,n=(b.notes||[]).find(x=>x.id==t.dataset.nt);if(n&&bdCan()){n.t=t.value;bdSave()}};hl.onfocusin=e=>{if(e.target.dataset.nt&&bdCan())bdPush()}}}
+
+/* ---- ポインタ操作 ---- */
+const bdHit=(b,p)=>{const L=[...(b.nodes||[])].reverse();return L.find(n=>n.sh!='frame'&&p.x>=n.x&&p.x<=n.x+n.w&&p.y>=n.y&&p.y<=n.y+n.h)||L.find(n=>n.sh=='frame'&&p.x>=n.x&&p.x<=n.x+n.w&&p.y>=n.y&&p.y<=n.y+n.h)};
+const bdMHit=(b,p)=>{const{M}=bdMindLayout(b);return(b.nodes||[]).find(n=>{const m=M[n.id];return m&&m.x!=null&&p.x>=m.x-4&&p.x<=m.x+m.w+4&&p.y>=m.y-4&&p.y<=m.y+m.h+4})};
+function bdDown(e){const b=bdCur(),p=bdPt(e),T=e.target,ed=bdCan();if(BD.ed)bdEditEnd(1);
+ const pan=()=>{BD.drag={k:'pan',sx:e.clientX,sy:e.clientY,vx:BD.view.x,vy:BD.view.y,moved:0};bdC().setPointerCapture(e.pointerId)};
+ if(b.type=='sticky'){const nt=T.closest('.stn');if(!nt){if(BD.sel.length){BD.sel=[]}return pan()}if(!ed)return;const n=(b.notes||[]).find(x=>x.id==nt.dataset.nid);if(!n)return;
+  if(T.closest('[data-rz]')){bdPush();BD.drag={k:'rz',n,w:n.w,h:n.h,p0:p};bdC().setPointerCapture(e.pointerId);return}
+  if(T.closest('.sth')){bdPush();const i=b.notes.indexOf(n);if(i<b.notes.length-1){b.notes.push(b.notes.splice(i,1)[0]);BD.force=1;bdNotes()}BD.drag={k:'nm',n,x:n.x,y:n.y,p0:p,el:$(`.stn[data-nid="${n.id}"]`)};bdC().setPointerCapture(e.pointerId)}return}
+ if(b.type=='curve'){const pt=T.closest('[data-pt]');if(pt&&ed){bdPush();BD.pt={i:+pt.dataset.pt,s:pt.dataset.ps};BD.drag={k:'cp',moved:0};bdC().setPointerCapture(e.pointerId);bdRender();bdPanelSel();return}return pan()}
+ if(b.type=='mind'){const fo=T.closest('[data-fold]');if(fo){const n=bdN(b)[fo.dataset.fold];if(n&&ed)bdDo(()=>{n.f=n.f?0:1});return}
+  const nd=T.closest('[data-nid]');if(nd){BD.sel=[nd.dataset.nid];bdTool();bdRender();if(ed&&bdN(b)[nd.dataset.nid]?.p){BD.drag={k:'mv',id:nd.dataset.nid,moved:0,p0:p};bdC().setPointerCapture(e.pointerId)}return}
+  BD.sel=[];bdTool();bdRender();return pan()}
+ /* flow */
+ const pr=T.closest('[data-port]'),rs=T.closest('[data-rs]'),nd=T.closest('[data-nid]'),eg=T.closest('[data-eid]');
+ if(pr&&ed){const n=bdN(b)[BD.sel[0]];BD.drag={k:'conn',n,s:pr.dataset.port,p0:p,moved:0};bdC().setPointerCapture(e.pointerId);return}
+ if(rs&&ed){const n=bdN(b)[BD.sel[0]];bdPush();BD.drag={k:'rsz',n,w:n.w,h:n.h,p0:p};bdC().setPointerCapture(e.pointerId);return}
+ if(nd){const n=bdN(b)[nd.dataset.nid];BD.esel='';if(e.shiftKey)BD.sel=BD.sel.includes(n.id)?BD.sel.filter(x=>x!=n.id):[...BD.sel,n.id];else if(!BD.sel.includes(n.id))BD.sel=[n.id];bdTool();bdRender();if(!ed)return;
+  const ids=new Set(BD.sel);BD.sel.forEach(i=>{const f=bdN(b)[i];if(f?.sh=='frame')b.nodes.forEach(o=>{if(o.sh!='frame'&&o.x+o.w/2>f.x&&o.x+o.w/2<f.x+f.w&&o.y+o.h/2>f.y&&o.y+o.h/2<f.y+f.h)ids.add(o.id)})});
+  BD.drag={k:'mv',ids:[...ids].map(i=>{const o=bdN(b)[i];return{o,x:o.x,y:o.y}}),p0:p,moved:0,snap:bdSnapJ()};bdC().setPointerCapture(e.pointerId);return}
+ if(eg){BD.esel=eg.dataset.eid;BD.sel=[];bdTool();bdRender();return}
+ if(e.shiftKey||BD.tool=='sel'){BD.drag={k:'band',p0:p};bdC().setPointerCapture(e.pointerId);return}
+ if(BD.sel.length||BD.esel){BD.sel=[];BD.esel='';bdTool();bdRender()}pan()}
+function bdMove(e){const d=BD.drag;if(!d)return;const b=bdCur(),p=bdPt(e);
+ if(d.k=='pan'){const dx=e.clientX-d.sx,dy=e.clientY-d.sy;if(Math.abs(dx)+Math.abs(dy)>3)d.moved=1;BD.view.x=d.vx+dx;BD.view.y=d.vy+dy;bdApplyView();return}
+ if(d.k=='mv'&&b.type=='flow'){const dx=p.x-d.p0.x,dy=p.y-d.p0.y;if(!d.moved&&Math.abs(dx)+Math.abs(dy)<3)return;if(!d.moved){bdPush();d.moved=1}const sx=bdSn(d.ids[0].x+dx)-d.ids[0].x,sy=bdSn(d.ids[0].y+dy)-d.ids[0].y;d.ids.forEach(q=>{q.o.x=q.x+sx;q.o.y=q.y+sy});bdRender();return}
+ if(d.k=='mv'&&b.type=='mind'){if(!d.moved&&Math.hypot(p.x-d.p0.x,p.y-d.p0.y)<6)return;d.moved=1;const g=$('#bdtmp'),n=bdN(b)[d.id],t=bdMHit(b,p),m=bdMindLayout(b).M[d.id];g.innerHTML=(t&&t.id!=d.id?`<rect x="${bdMindLayout(b).M[t.id].x-5}" y="${bdMindLayout(b).M[t.id].y-5}" width="${bdMindLayout(b).M[t.id].w+10}" height="${bdMindLayout(b).M[t.id].h+10}" rx="12" fill="rgba(59,130,246,.15)" stroke="#3b82f6" stroke-width="2"/>`:'')+`<g opacity=".8" transform="translate(${p.x-d.p0.x} ${p.y-d.p0.y})"><rect x="${m.x}" y="${m.y}" width="${m.w}" height="${m.h}" rx="${m.h/2}" fill="#fff" stroke="#3b82f6" stroke-width="2"/>${bdTxt(m.ls,m.x+m.w/2,m.y+m.h/2,m.fs,'#222','middle')}</g>`;return}
+ if(d.k=='conn'){const a=bdPort(d.n,d.s);if(Math.hypot(p.x-d.p0.x,p.y-d.p0.y)>6)d.moved=1;$('#bdtmp').innerHTML=d.moved?`<path d="M${a.x},${a.y}L${p.x},${p.y}" stroke="#3b82f6" stroke-width="2.4" stroke-dasharray="6 4" fill="none"/><circle cx="${p.x}" cy="${p.y}" r="5" fill="#3b82f6"/>`:'';return}
+ if(d.k=='rsz'){d.n.w=Math.max(60,bdSn(d.w+p.x-d.p0.x));d.n.h=Math.max(36,bdSn(d.h+p.y-d.p0.y));bdRender();return}
+ if(d.k=='band'){const x=Math.min(p.x,d.p0.x),y=Math.min(p.y,d.p0.y),w=Math.abs(p.x-d.p0.x),h=Math.abs(p.y-d.p0.y);d.r={x,y,w,h};$('#bdtmp').innerHTML=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="rgba(59,130,246,.1)" stroke="#3b82f6" stroke-dasharray="5 4"/>`;return}
+ if(d.k=='cp'){const s=BD.pt,pp=b.pts[s.i],lo=b.lo??-5,hi=b.hi??5;let v=hi-(p.y-CV.T)/CV.PH*(hi-lo);v=Math.max(lo,Math.min(hi,Math.round(v*2)/2));if(pp.v[s.s]!==v){pp.v[s.s]=v;d.moved=1;bdRender();bdPanelSync()}return}
+ if(d.k=='nm'){d.n.x=bdSn(d.x+p.x-d.p0.x);d.n.y=bdSn(d.y+p.y-d.p0.y);d.el.style.left=d.n.x+'px';d.el.style.top=d.n.y+'px';return}
+ if(d.k=='rz'){d.n.w=Math.max(110,bdSn(d.w+p.x-d.p0.x));d.n.h=Math.max(80,bdSn(d.h+p.y-d.p0.y));const el=$(`.stn[data-nid="${d.n.id}"]`);el.style.width=d.n.w+'px';el.style.height=d.n.h+'px'}}
+function bdUp(e){const d=BD.drag;BD.drag=null;if(!d)return;const b=bdCur(),p=bdPt(e);
+ if(d.k=='mv'&&b.type=='flow'){if(d.moved){if(bdSnapJ()==BD.undo[BD.undo.length-1])BD.undo.pop();else bdSave()}return}
+ if(d.k=='mv'&&b.type=='mind'){$('#bdtmp').innerHTML='';if(!d.moved)return;const n=bdN(b)[d.id],t=bdMHit(b,p),root=b.nodes.find(x=>!x.p);let ok=false;
+  if(t&&t.id!=n.id){let q=t,bad=false;while(q){if(q.id==n.id){bad=true;break}q=q.p?bdN(b)[q.p]:null}if(!bad)ok=true}
+  if(ok)bdDo(()=>{n.p=t.id;n.o=Math.max(0,...b.nodes.filter(x=>x.p==t.id).map(x=>x.o||0))+1;t.f=0;if(t==root)n.sd=p.x<0?'l':'r';else delete n.sd});
+  else if(!t&&n.p==root.id&&b.lay!='right')bdDo(()=>{n.sd=p.x<0?'l':'r';n.o=Math.max(0,...b.nodes.filter(x=>x.p==root.id).map(x=>x.o||0))+1});return}
+ if(d.k=='conn'){const t=bdHit(b,p),a=d.n;$('#bdtmp').innerHTML='';
+  if(t&&t.id!=a.id&&t.sh!='frame'){bdDo(()=>{(b.edges??=[]).push({id:bdId(),a:a.id,b:t.id,fs:d.s,st:'curve',ar:1})});return}
+  const nn={id:bdId(),x:0,y:0,w:a.w,h:a.h,sh:a.sh=='frame'?'round':a.sh||'round',c:a.c||'blue',t:'',fs:14};
+  if(d.moved&&!t){nn.x=bdSn(p.x-nn.w/2);nn.y=bdSn(p.y-nn.h/2)}else{const q=bdNor[d.s],g=80;nn.x=bdSn(a.x+(q[0]>0?a.w+g:q[0]<0?-nn.w-g:0));nn.y=bdSn(a.y+(q[1]>0?a.h+g:q[1]<0?-nn.h-g:0))}
+  bdDo(()=>{b.nodes.push(nn);b.edges.push({id:bdId(),a:a.id,b:nn.id,fs:d.s,st:'curve',ar:1});BD.sel=[nn.id]});setTimeout(()=>bdEdit('n',nn.id),30);return}
+ if(d.k=='rsz'){if(bdSnapJ()==BD.undo[BD.undo.length-1])BD.undo.pop();else bdSave();return}
+ if(d.k=='band'){$('#bdtmp').innerHTML='';const r=d.r;if(r)BD.sel=(b.nodes||[]).filter(n=>n.x+n.w>r.x&&n.x<r.x+r.w&&n.y+n.h>r.y&&n.y<r.y+r.h).map(n=>n.id);bdTool();bdRender();return}
+ if(d.k=='cp'){bdSave();bdTool();return}
+ if(d.k=='nm'||d.k=='rz'){if(Math.hypot(p.x-d.p0.x,p.y-d.p0.y)<1)BD.undo.pop();else bdSave()}}
+function bdDbl(e){const b=bdCur(),T=e.target;if(!bdCan())return;
+ if(b.type=='flow'){const nd=T.closest('[data-nid]'),eg=T.closest('[data-eid]');if(nd)return bdEdit('n',nd.dataset.nid);if(eg)return bdEdit('e',eg.dataset.eid);if(T.closest('.bdz'))return;const p=bdPt(e),n={id:bdId(),x:bdSn(p.x-85),y:bdSn(p.y-32),w:170,h:64,sh:'round',c:'blue',t:'',fs:14};bdDo(()=>{b.nodes.push(n);BD.sel=[n.id]});bdEdit('n',n.id)}
+ else if(b.type=='mind'){const nd=T.closest('[data-nid]');if(nd)bdEdit('n',nd.dataset.nid)}
+ else if(b.type=='curve'){const p=bdPt(e);if(p.x<CV.L||p.x>bdCurveSize(b).w||p.y<CV.T||p.y>CV.T+CV.PH)return;const lo=b.lo??-5,hi=b.hi??5,v=Math.max(lo,Math.min(hi,Math.round((hi-(p.y-CV.T)/CV.PH*(hi-lo))*2)/2)),idx=Math.max(0,Math.min(b.pts.length,Math.round((p.x-CV.L-CV.DX/2)/CV.DX)+((p.x-CV.L-CV.DX/2)/CV.DX>Math.round((p.x-CV.L-CV.DX/2)/CV.DX)?1:0)));bdDo(()=>{const sid=BD.pt?.s||b.series[0]?.id;b.pts.splice(Math.min(idx,b.pts.length),0,{id:bdId(),l:'',v:sid?{[sid]:v}:{}})});bdPanel()}}
+
+/* ---- 文字の編集(重ねて表示する入力欄) ---- */
+function bdEdit(kind,id){const b=bdCur();if(!b||!bdCan())return;bdEditEnd(1);let x,y,w,h,fs=14,val='',ctr=true;const k=BD.view.k;
+ if(kind=='n'){const n=bdN(b)[id];if(!n)return;val=n.t||'';if(b.type=='mind'){const m=bdMindLayout(b).M[id];x=m.x;y=m.y;w=Math.max(m.w,120);h=m.h;fs=m.fs}else{x=n.x;y=n.y;w=n.w;h=n.h;fs=n.fs||14;if(n.sh=='frame'){h=34;ctr=false}}}
+ else{const e=(b.edges||[]).find(q=>q.id==id),g=e&&bdEdgeGeo(e,bdN(b));if(!g)return;val=e.l||'';w=150;h=36;x=g.mid.x-w/2;y=g.mid.y-h/2;fs=12}
+ const ta=document.createElement('textarea');ta.className='bded';ta.value=val;ta.style.cssText=`left:${BD.view.x+x*k}px;top:${BD.view.y+y*k}px;width:${w*k}px;height:${h*k}px;font-size:${fs*k}px;text-align:${ctr?'center':'left'}`;bdC().append(ta);BD.ed={kind,id,ta};ta.focus();ta.select();
+ ta.onkeydown=ev=>{ev.stopPropagation();if(ev.key=='Escape'){BD.ed.cancel=1;bdEditEnd(0)}else if(b.type=='mind'&&kind=='n'&&ev.key=='Enter'&&!ev.shiftKey){ev.preventDefault();bdEditEnd(1)}else if(b.type=='mind'&&ev.key=='Tab'){ev.preventDefault();bdEditEnd(1);ACT.bd_mc()}else if((ev.ctrlKey||ev.metaKey)&&ev.key=='Enter'){ev.preventDefault();bdEditEnd(1)}};
+ ta.onblur=()=>bdEditEnd(1);ta.onpointerdown=ev=>ev.stopPropagation()}
+function bdEditEnd(commit){const E=BD.ed;if(!E)return;BD.ed=null;const b=bdCur(),v=E.ta.value;E.ta.onblur=null;E.ta.remove();if(!b)return;
+ if(E.cancel||!commit){if(E.kind=='n'&&b.type=='mind'&&BD.fresh==E.id&&!bdN(b)[E.id]?.t){bdDo(()=>{b.nodes=b.nodes.filter(x=>x.id!=E.id);BD.sel=[]})}BD.fresh='';return}
+ bdDo(()=>{if(E.kind=='n'){const n=bdN(b)[E.id];if(!n)return;n.t=v;if(b.type=='flow'){const need=bdWrap(v,n.w-(n.sh=='diamond'?n.w*.42:n.sh=='circle'?n.w*.3:30),n.fs||14).length*(n.fs||14)*1.38+24;if(need>n.h&&n.sh!='frame')n.h=bdSn(need+(n.sh=='diamond'?40:0))}}else{const e=b.edges.find(q=>q.id==E.id);if(e){if(v)e.l=v;else delete e.l}}});BD.fresh=''}
+
+/* ---- 操作(ボタン) ---- */
+const bdSel=()=>{const b=bdCur(),N=bdN(b);return BD.sel.map(i=>N[i]).filter(Boolean)};
+const bdNewNode=(b,sh,p)=>{const[w,h]=BDS0[sh]||BDS0.round;let x=bdSn(p.x-w/2),y=bdSn(p.y-h/2);while((b.nodes||[]).some(n=>n.x==x&&n.y==y)){x+=24;y+=24}return{id:bdId(),x,y,w,h,sh,c:sh=='frame'?'gray':'blue',t:sh=='frame'?'グループ':'',fs:14}};
+const bdDelNodes=(b,ids)=>{const s=new Set(ids);b.nodes=b.nodes.filter(n=>!s.has(n.id));b.edges=(b.edges||[]).filter(e=>!s.has(e.a)&&!s.has(e.b))};
+const bdMDesc=(b,id)=>{const o=[id];(b.nodes||[]).forEach(n=>{if(n.p==id)o.push(...bdMDesc(b,n.id))});return o};
+const bdChs=()=>BD.sc?chsOf(BD.sc):allChs();
+Object.assign(ACT,{
+ bd_back(){BD.on=0;(BD.from&&BD.from!==showBoards?BD.from:showProject)()},
+ bd_sel(b){BD.cur=b.dataset.i;BD.undo=[];BD.redo=[];BD.sel=[];BD.esel='';BD.pt=null;showBoards()},
+ async bd_new(){const r=await askForm('新しいボード',`<div class="bdty-g">${Object.entries(BDT).map(([k,v],i)=>`<label class="bdty-c"><input type="radio" name="bdty" value="${k}"${i?'':' checked'}><span><b>${v[0]} ${v[1]}</b><small>${v[2]}</small></span></label>`).join('')}</div><input id="askv" placeholder="ボードの名前" style="width:100%;margin-top:8px"><div class="hint">範囲：${BD.sc?'このシナリオ':'プロジェクト共通'}</div>`,()=>({t:document.querySelector('input[name=bdty]:checked').value,n:$('#askv').value.trim()}),'作成');if(!r)return;
+  const L=bdList(),b={id:bdId(),name:r.n||BDT[r.t][1],type:r.t,sc:BD.sc,ord:(L.length?Math.max(...L.map(x=>x.ord||0)):0)+1,created:Date.now()};
+  if(r.t=='flow'){b.nodes=[];b.edges=[]}else if(r.t=='mind'){b.nodes=[{id:bdId(),p:'',t:b.name}];b.lay='both'}else if(r.t=='sticky')b.notes=[];else{b.series=[{id:bdId(),n:'感情',c:'blue'}];b.pts=[];b.lo=-5;b.hi=5;b.top='ポジティブ';b.bot='ネガティブ'}
+  (S.boards??={})[b.id]=b;BD.cur=b.id;BD.undo=[];BD.redo=[];BD.sel=[];mk(bdPath(b.id));save();showBoards()},
+ bd_dup(){const b=bdCur(),n=JSON.parse(JSON.stringify(b));delete n._fit;n.id=bdId();n.name=b.name+'（複製）';n.ord=(b.ord||0)+.5;S.boards[n.id]=n;BD.cur=n.id;mk(bdPath(n.id));save();showBoards()},
+ bd_del(){const b=bdCur();if(!confirm(`ボード「${b.name}」を削除します。よろしいですか？`))return;delete S.boards[b.id];mk(bdPath(b.id));save();BD.cur='';showBoards()},
+ bd_undo(){bdUR('undo','redo')},bd_redo(){bdUR('redo','undo')},bd_zi(){bdZoom(1.2)},bd_zo(){bdZoom(1/1.2)},bd_fit(){bdFit()},
+ bd_tool(){BD.tool=BD.tool=='sel'?'pan':'sel';bdTool()},
+ bd_add(b){const bb=bdCur(),n=bdNewNode(bb,b.dataset.s,bdCenter());bdDo(()=>{bb.nodes.push(n);BD.sel=[n.id];BD.esel=''});if(n.sh!='frame')setTimeout(()=>bdEdit('n',n.id),30)},
+ bd_nco(b){const bb=bdCur();bdDo(()=>bdSel().forEach(n=>n.c=b.dataset.k))},
+ bd_ec(b){const bb=bdCur(),e=bb.edges.find(x=>x.id==BD.esel);bdDo(()=>{if(e)e.c=b.dataset.k})},
+ bd_fs(b){const d=+b.dataset.d;bdDo(()=>bdSel().forEach(n=>n.fs=Math.max(10,Math.min(32,(n.fs||14)+d*2))))},
+ bd_bold(){bdDo(()=>bdSel().forEach(n=>n.b=n.b?0:1))},
+ bd_edt(){const b=bdCur();if(BD.esel)return bdEdit('e',BD.esel);const n=bdSel()[0];if(n)bdEdit('n',n.id)},
+ bd_el(){if(BD.esel)bdEdit('e',BD.esel)},
+ bd_rev(){const b=bdCur(),e=b.edges.find(x=>x.id==BD.esel);if(e)bdDo(()=>{[e.a,e.b]=[e.b,e.a];[e.fs,e.ts]=[e.ts,e.fs]})},
+ bd_cp(){const b=bdCur(),ns=bdSel();if(!ns.length)return;bdDo(()=>{const m={},nn=ns.map(n=>{const c={...n,id:bdId(),x:n.x+30,y:n.y+30};m[n.id]=c.id;return c});b.nodes.push(...nn);(b.edges||[]).filter(e=>m[e.a]&&m[e.b]).forEach(e=>b.edges.push({...e,id:bdId(),a:m[e.a],b:m[e.b]}));BD.sel=nn.map(n=>n.id)})},
+ bd_fr(){const b=bdCur(),s=new Set(BD.sel);bdDo(()=>{b.nodes=[...b.nodes.filter(n=>!s.has(n.id)),...b.nodes.filter(n=>s.has(n.id))]})},
+ bd_bk(){const b=bdCur(),s=new Set(BD.sel);bdDo(()=>{b.nodes=[...b.nodes.filter(n=>s.has(n.id)),...b.nodes.filter(n=>!s.has(n.id))]})},
+ bd_xs(){const b=bdCur();if(b.type=='flow'){if(BD.esel){const i=BD.esel;bdDo(()=>{b.edges=b.edges.filter(e=>e.id!=i);BD.esel=''})}else if(BD.sel.length){const s=[...BD.sel];bdDo(()=>{bdDelNodes(b,s);BD.sel=[]})}}
+  else if(b.type=='mind'){const n=bdSel()[0];if(!n||!n.p)return;bdDo(()=>{const ids=new Set(bdMDesc(b,n.id));b.nodes=b.nodes.filter(x=>!ids.has(x.id));BD.sel=[n.p]})}},
+ /* マインドマップ */
+ bd_mc(){const b=bdCur(),n=bdSel()[0]||b.nodes.find(x=>!x.p);if(!n)return;const nn={id:bdId(),p:n.id,t:'',o:Math.max(0,...b.nodes.filter(x=>x.p==n.id).map(x=>x.o||0))+1};BD.fresh=nn.id;bdDo(()=>{n.f=0;b.nodes.push(nn);BD.sel=[nn.id]});setTimeout(()=>bdEdit('n',nn.id),30)},
+ bd_ms(){const b=bdCur(),n=bdSel()[0];if(!n||!n.p)return;const nn={id:bdId(),p:n.p,t:'',o:(n.o||0)+.5};if(n.sd)nn.sd=n.sd;BD.fresh=nn.id;bdDo(()=>{b.nodes.push(nn);BD.sel=[nn.id]});setTimeout(()=>bdEdit('n',nn.id),30)},
+ bd_mf(){const n=bdSel()[0];if(n)bdDo(()=>{n.f=n.f?0:1})},
+ bd_mco(b){const n=bdSel()[0];if(n)bdDo(()=>{n.c=b.dataset.k})},
+ /* 付箋 */
+ bd_na(b){const bb=bdCur(),c=bdCenter(),n={id:bdId(),x:bdSn(c.x-90+(bb.notes.length%5)*20),y:bdSn(c.y-70+(bb.notes.length%5)*20),w:190,h:150,c:b.dataset.k,t:'',r:+(Math.random()*3-1.5).toFixed(1)};bdPush();bb.notes.push(n);BD.force=1;bdNotes();bdSave();setTimeout(()=>$(`.stn[data-nid="${n.id}"] textarea`)?.focus(),30)},
+ bd_nx(b){const bb=bdCur();bdDo(()=>{bb.notes=bb.notes.filter(n=>n.id!=b.dataset.i)});BD.force=1;bdNotes()},
+ bd_nc(b){const bb=bdCur(),n=bb.notes.find(x=>x.id==b.dataset.i),i=bdSticky.indexOf(n.c);bdPush();n.c=bdSticky[(i+1)%bdSticky.length];BD.force=1;bdNotes();bdSave()},
+ bd_arr(b){const bb=bdCur();let L=[...bb.notes];if(b.dataset.m=='color')L.sort((p,q)=>bdSticky.indexOf(p.c)-bdSticky.indexOf(q.c)||p.y-q.y||p.x-q.x);else L.sort((p,q)=>p.y-q.y||p.x-q.x);bdPush();const cols=b.dataset.m=='color'?null:Math.max(2,Math.ceil(Math.sqrt(L.length)));
+  if(cols)L.forEach((n,i)=>{n.x=40+(i%cols)*(n.w+24);n.y=40+Math.floor(i/cols)*(n.h+24)});else{let x=40,y=40,cc=L[0]?.c,mh=0;L.forEach(n=>{if(n.c!=cc){x+=n.w+40;y=40;cc=n.c}n.x=x;n.y=y;y+=n.h+20})}
+  BD.force=1;bdNotes();bdSave();bdFit()},
+ async bd_n2t(b){const bb=bdCur(),n=bb.notes.find(x=>x.id==b.dataset.i);if(!n||!(n.t||'').trim())return toast('付箋が空です');
+  const sl=(BD.sc?[S.scenarios[BD.sc]]:scs()).filter(s=>s&&(S.roles||{})[s.id]=='edit');if(!sl.length)return toast('章を編集できる権限がありません');
+  const r=await askForm('📄 付箋を本文にする',`<div class="hint">付箋の内容を、選んだ章の本文の最後に追加します（付箋はそのまま残ります）。</div><select id="n2c" style="width:100%">${sl.map(s=>`<optgroup label="${esc(s.title)}">${chsOf(s.id).map(c=>`<option value="${c.id}">${esc(c.title)}</option>`).join('')}<option value="+${s.id}">＋ 新しい章として作る（${esc(s.title)}）</option></optgroup>`).join('')}</select><div class="card" style="white-space:pre-wrap;font-size:13px;max-height:140px;overflow:auto">${esc(n.t)}</div>`,()=>$('#n2c').value,'本文に追加');if(!r)return;
+  let ch;if(r[0]=='+'){const sc=r.slice(1),a=chsOf(sc),i=id('c');ch=S.chapters[i]={id:i,title:n.t.split('\n')[0].slice(0,24)||'新しい章',order:a.length?Math.max(...a.map(x=>x.order||0))+1:1,text:'',sc}}else ch=S.chapters[r];
+  if(!ch)return;ch.text=(ch.text||'').replace(/\s+$/,'')+((ch.text||'').trim()?'\n\n':'')+n.t.trim();mk(`chapters/${ch.id}.json`);bdPush();n.done=1;BD.force=1;bdNotes();bdSave();toast(`「${ch.title}」の本文に追加しました`)},
+ /* 感情曲線 */
+ bd_cp_add(){const b=bdCur();bdDo(()=>{b.pts.push({id:bdId(),l:'',v:{}})});bdPanel()},
+ bd_cs_add(){const b=bdCur();bdDo(()=>{b.series.push({id:bdId(),n:'線'+(b.series.length+1),c:BDM[b.series.length%BDM.length]})});bdPanel()},
+ bd_cp_x(b){const bb=bdCur();bdDo(()=>{bb.pts.splice(+b.dataset.i,1)});BD.pt=null;bdPanel()},
+ bd_cp_u(b){const bb=bdCur(),i=+b.dataset.i;if(i>0)bdDo(()=>{[bb.pts[i-1],bb.pts[i]]=[bb.pts[i],bb.pts[i-1]]});bdPanel()},
+ bd_cp_d(b){const bb=bdCur(),i=+b.dataset.i;if(i<bb.pts.length-1)bdDo(()=>{[bb.pts[i+1],bb.pts[i]]=[bb.pts[i],bb.pts[i+1]]});bdPanel()},
+ bd_cs_x(b){const bb=bdCur();if(bb.series.length<2)return toast('線は1本は必要です');bdDo(()=>{bb.series=bb.series.filter(s=>s.id!=b.dataset.i)});bdPanel()},
+ bd_cs_c(b){const bb=bdCur(),s=bb.series.find(x=>x.id==b.dataset.i),i=BDM.indexOf(s.c);bdDo(()=>{s.c=BDM[(i+1)%BDM.length]});bdPanel()},
+ bd_gen(b){bdGen(b.dataset.k)},
+ bd_exp(){dlgOpen(`<h3>⬇ ボードを保存</h3><div class="r"><button class="on" data-a="bd_ex" data-k="png">🖼 画像（PNG）</button><button data-a="bd_ex" data-k="svg">SVG</button><button data-a="bd_ex" data-k="pdf">🖨 PDF（印刷）</button><button data-a="dx">閉じる</button></div>`)},
+ bd_ex(b){dlgClose();bdExport(b.dataset.k)},
+ bdo(b){BD.from=VIEW;BD.sc=b.dataset.sc||'';BD.cur='';showBoards()}
+});
+
+/* ---- 感情曲線の表 ---- */
+const bdLinkOpts=sel=>{const o=['<option value=""></option>'];const cs=bdChs();if(cs.length)o.push(`<optgroup label="章">${cs.map(c=>`<option value="c:${c.id}"${sel=='c:'+c.id?' selected':''}>${esc(c.title)}</option>`).join('')}</optgroup>`);if(S.kind=='trpg'){const sc=trItems('scene');if(sc.length)o.push(`<optgroup label="TRPGシーン">${sc.map(c=>`<option value="s:${c.id}"${sel=='s:'+c.id?' selected':''}>${esc(c.name||'（無題）')}</option>`).join('')}</optgroup>`)}return o.join('')};
+const bdLinkTitle=v=>!v?'':v[0]=='c'?S.chapters[v.slice(2)]?.title:trc('scene')[v.slice(2)]?.name;
+function bdPanel(){const b=bdCur(),p=$('#bdp');if(!p)return;if(!b||b.type!='curve'){p.innerHTML='';p.hidden=true;return}p.hidden=false;const ed=bdCan(),dis=ed?'':' disabled';
+ p.innerHTML=`<div class="r"><b>線</b>${b.series.map(s=>`<span class="scp"><i class="sw1" style="background:${BDC[s.c][0]};border-color:${BDC[s.c][1]}" data-a="bd_cs_c" data-i="${s.id}"></i><input data-cs="${s.id}" value="${esc(s.n)}"${dis}>${ed?`<button data-a="bd_cs_x" data-i="${s.id}">×</button>`:''}</span>`).join('')}</div>
+ <div class="r"><label class="hint">上の見出し <input data-cx="top" value="${esc(b.top||'')}" style="width:9em"${dis}></label><label class="hint">下の見出し <input data-cx="bot" value="${esc(b.bot||'')}" style="width:9em"${dis}></label></div>
+ <div class="bdct-w"><table class="rt bdct"><thead><tr><th>#</th><th>章・シーン</th><th>ラベル</th>${b.series.map(s=>`<th style="color:${BDC[s.c][1]}">${esc(s.n)}</th>`).join('')}<th>メモ</th><th></th></tr></thead><tbody>${b.pts.map((q,i)=>`<tr data-pi="${i}"><td class="bpn">${i+1}</td><td><select data-cp="ch" data-i="${i}"${dis}>${bdLinkOpts(q.ch)}</select></td><td><input data-cp="l" data-i="${i}" value="${esc(q.l)}"${dis}></td>${b.series.map(s=>`<td><input type="number" step=".5" min="${b.lo??-5}" max="${b.hi??5}" data-cp="v" data-s="${s.id}" data-i="${i}" value="${q.v?.[s.id]??''}" style="width:5em"${dis}></td>`).join('')}<td><input data-cp="note" data-i="${i}" value="${esc(q.note||'')}"${dis}></td><td class="rb">${ed?`<button data-a="bd_cp_u" data-i="${i}">↑</button><button data-a="bd_cp_d" data-i="${i}">↓</button><button data-a="bd_cp_x" data-i="${i}">×</button>`:''}</td></tr>`).join('')}</tbody></table></div>${b.pts.length?'':'<div class="hint">「＋ 点」か「章から点を作る」で、物語の流れに沿って感情の高さを入れていきます。</div>'}`;
+ p.onfocusin=e=>{if(ed&&e.target.matches('input,select')&&!BD.fi){BD.fi=1;bdPush()}};p.onfocusout=()=>{BD.fi=0};
+ p.oninput=p.onchange=e=>{const t=e.target,d=t.dataset;if(!ed)return;if(d.cs!=null){b.series.find(s=>s.id==d.cs).n=t.value}else if(d.cx){b[d.cx]=t.value}else if(d.cp){const q=b.pts[+d.i];if(!q)return;if(d.cp=='v'){if(t.value==='')delete q.v[d.s];else q.v[d.s]=Math.max(b.lo??-5,Math.min(b.hi??5,+t.value))}else if(d.cp=='ch'){const old=bdLinkTitle(q.ch);q.ch=t.value;if(!q.l||q.l==old){q.l=bdLinkTitle(q.ch)||q.l;const li=p.querySelector(`input[data-cp=l][data-i="${d.i}"]`);if(li)li.value=q.l||''}}else q[d.cp]=t.value}else return;bdRender();bdSave()}}
+const bdPanelSync=()=>{const b=bdCur();$$('#bdp input[data-cp=v]').forEach(i=>{const v=b.pts[+i.dataset.i]?.v?.[i.dataset.s];i.value=v??''})};
+const bdPanelSel=()=>{$$('#bdp tr[data-pi]').forEach(r=>r.classList.toggle('on',BD.pt&&+r.dataset.pi==BD.pt.i))};
+
+/* ---- 自動生成 ---- */
+const BDSC={導入:'teal',探索:'blue',調査:'blue',会話:'purple',交渉:'purple',戦闘:'red',イベント:'orange',判定:'yellow',クライマックス:'pink',エンディング:'gray',幕間:'gray','冒険・探索':'blue',ダンジョン:'orange',オープニング:'teal',ミドル:'blue'};
+function bdGen(kind){const b=bdCur();if(!bdCan())return;const has=(b.nodes||[]).length||(b.pts||[]).length;if(has&&!confirm('いまの内容は残したまま、続けて追加します。よろしいですか？'))return;
+ bdDo(()=>{
+  if(b.type=='flow'&&kind=='scene'){const N=trItems('scene');if(!N.length)return toast('シーンがありません');const idx=Object.fromEntries(N.map((x,i)=>[x.id,i])),E=[];N.forEach(x=>(x.exits||[]).forEach(e=>{if(e.to&&idx[e.to]!=null)E.push([x.id,e.to,e.cond||''])}));
+   const L={};N.forEach(x=>L[x.id]=0);for(let n=0;n<N.length;n++){let ch=0;E.forEach(([a,c])=>{if(a!=c&&L[c]<L[a]+1&&L[a]+1<N.length){L[c]=L[a]+1;ch=1}});if(!ch)break}
+   const B=bdBounds(b),ox=has?B.x+B.w+100:0,col={},map={};N.forEach(x=>(col[L[x.id]]??=[]).push(x));
+   Object.entries(col).forEach(([l,a])=>a.forEach((x,i)=>{const n={id:bdId(),x:ox+l*260,y:i*110,w:190,h:64,sh:'round',c:BDSC[x.type]||'gray',t:x.name||'（無題）',fs:14};map[x.id]=n.id;b.nodes.push(n)}));
+   E.forEach(([a,c,l])=>{const e={id:bdId(),a:map[a],b:map[c],st:'curve',ar:1};if(l)e.l=l;(b.edges??=[]).push(e)})}
+  else if(b.type=='flow'&&kind=='ch'){const cs=bdChs();if(!cs.length)return toast('章がありません');const B=bdBounds(b),oy=has?B.y+B.h+100:0,per=4;let prev=null;cs.forEach((c,i)=>{const n={id:bdId(),x:(i%per)*250,y:oy+Math.floor(i/per)*130,w:190,h:64,sh:'round',c:BDM[Math.floor(i/per)%BDM.length],t:c.title||'（無題）',fs:14};b.nodes.push(n);if(prev)(b.edges??=[]).push({id:bdId(),a:prev,b:n.id,st:'curve',ar:1});prev=n.id})}
+  else if(b.type=='mind'){const cs=bdChs();if(!cs.length)return toast('章がありません');const root=b.nodes.find(x=>!x.p);cs.forEach((c,i)=>b.nodes.push({id:bdId(),p:root.id,t:c.title||'（無題）',o:100+i}))}
+  else if(b.type=='curve'){const sid=b.series[0]?.id;if(kind=='ch')bdChs().forEach(c=>b.pts.push({id:bdId(),l:c.title,ch:'c:'+c.id,v:sid?{[sid]:0}:{}}));else trItems('scene').forEach(c=>b.pts.push({id:bdId(),l:c.name||'（無題）',ch:'s:'+c.id,v:sid?{[sid]:0}:{}}));bdPanel()}});
+ setTimeout(()=>{bdFit();bdPanel()},40)}
+
+/* ---- 保存(画像・SVG・PDF) ---- */
+function bdExSvg(){const b=bdCur();let inner='',defs='',B;
+ if(b.type=='flow')inner=bdFlowSvg(b,true);else if(b.type=='mind'){inner=bdMindSvg(b,true);defs='<linearGradient id="bdrt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2e3a6e"/><stop offset="1" stop-color="#4f63b5"/></linearGradient>'}
+ else if(b.type=='curve'){const r=bdCurveSvg(b,true);inner=r.body;defs=r.defs}
+ else inner=(b.notes||[]).map(n=>{const c=BDC[n.c||'yellow'];return`<g><rect x="${n.x}" y="${n.y}" width="${n.w}" height="${n.h}" rx="6" fill="${c[0]}" stroke="${c[1]}" stroke-width="1.4"/><rect x="${n.x}" y="${n.y}" width="${n.w}" height="20" rx="6" fill="${c[1]}" opacity=".25"/>`+bdTxt(bdWrap(n.t,n.w-22,14).slice(0,Math.floor((n.h-34)/19)),n.x+12,n.y+26+(n.h-34)/2,14,c[2],'start').replace(/<text /,'<text style="dominant-baseline:auto" ').replace(/y="([\d.]+)"/g,(m,y)=>m)+'</g>'}).join('');
+ B=bdBounds(b);const P=40,x=B.x-P,y=B.y-P,w=B.w+2*P,h=B.h+2*P;
+ return{svg:`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${x} ${y} ${w} ${h}" width="${w}" height="${h}" font-family="'Hiragino Sans','Yu Gothic','Noto Sans JP',sans-serif"><defs>${defs}</defs><rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#fff"/>${inner}</svg>`,w,h}}
+async function bdExport(kind){const b=bdCur(),{svg,w,h}=bdExSvg(),nm=(b.name||'ボード').replace(/[\\/:*?"<>|]/g,'_');
+ if(kind=='svg')return dlBlob(new Blob([svg],{type:'image/svg+xml'}),nm+'.svg');
+ if(kind=='png'){const im=new Image();im.onload=()=>{const k=Math.min(2,7000/Math.max(w,h)),c=document.createElement('canvas');c.width=Math.round(w*k);c.height=Math.round(h*k);const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(im,0,0,c.width,c.height);c.toBlob(bl=>dlBlob(bl,nm+'.png'),'image/png')};im.onerror=()=>toast('画像にできませんでした');im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);return}
+ const out=$('#pdfarea'),old=document.title;out.innerHTML=`<div class="bdpr"><h2>${esc(b.name)}</h2>${svg.replace(/width="[\d.]+" height="[\d.]+"/,'style="width:100%;height:auto;max-height:178mm"')}</div>`;document.title=b.name;
+ let st=$('#trps');if(!st){st=document.createElement('style');st.id='trps';document.head.append(st)}st.textContent='@media print{@page{size:A4 landscape;margin:10mm}}';
+ const done=()=>{st.textContent='';document.title=old;removeEventListener('afterprint',done)};addEventListener('afterprint',done);setTimeout(()=>print(),120)}
+
+/* ---- キー・入力欄 ---- */
+addEventListener('keydown',e=>{if(VIEW!==showBoards||!BD.on||!bdCur()||e.target.closest?.('input,textarea,select,[contenteditable]'))return;const k=e.key,c=e.ctrlKey||e.metaKey,b=bdCur();
+ if(c&&k.toLowerCase()=='z'){e.preventDefault();return e.shiftKey?ACT.bd_redo():ACT.bd_undo()}if(c&&k.toLowerCase()=='y'){e.preventDefault();return ACT.bd_redo()}if(!bdCan())return;
+ if(b.type=='flow'){if(k=='Delete'||k=='Backspace'){e.preventDefault();ACT.bd_xs()}else if(c&&k.toLowerCase()=='d'){e.preventDefault();ACT.bd_cp()}else if(c&&k.toLowerCase()=='a'){e.preventDefault();BD.sel=b.nodes.map(n=>n.id);bdTool();bdRender()}else if(k=='Enter'){e.preventDefault();ACT.bd_edt()}else if(k=='Escape'){BD.sel=[];BD.esel='';bdTool();bdRender()}
+  else if(k.startsWith('Arrow')&&BD.sel.length){e.preventDefault();const s=e.shiftKey?1:10,dx=k=='ArrowLeft'?-s:k=='ArrowRight'?s:0,dy=k=='ArrowUp'?-s:k=='ArrowDown'?s:0;bdDo(()=>bdSel().forEach(n=>{n.x+=dx;n.y+=dy}))}}
+ else if(b.type=='mind'){if(k=='Tab'){e.preventDefault();ACT.bd_mc()}else if(k=='Enter'){e.preventDefault();ACT.bd_ms()}else if(k=='Delete'||k=='Backspace'){e.preventDefault();ACT.bd_xs()}else if(k=='F2'||k==' '){e.preventDefault();ACT.bd_edt()}}});
+$('#sys').addEventListener('input',e=>{const t=e.target;if(t.dataset?.bd=='name'&&bdCan()){const b=bdCur();b.name=t.value;bdSave();const li=$(`.bdi[data-i="${b.id}"] .nm`);if(li)li.textContent=t.value||'（無題）'}});
+$('#sys').addEventListener('change',e=>{const t=e.target,d=t.dataset?.bd,b=bdCur();if(t.id=='bdsc'){BD.sc=t.value;BD.cur='';showBoards();return}if(!d||!b||!bdCan())return;
+ if(d=='est'||d=='ear'||d=='eds'){const x=b.edges.find(q=>q.id==BD.esel);if(x)bdDo(()=>{if(d=='est')x.st=t.value;else if(d=='ear')x.ar=+t.value;else x.ds=t.checked?1:0})}
+ else if(d=='nsh')bdDo(()=>bdSel().forEach(n=>{n.sh=t.value;if(n.sh=='frame'&&n.w<200){n.w=360;n.h=240}}));
+ else if(d=='snap'){BD.snap=t.checked}
+ else if(d=='lay')bdDo(()=>{b.lay=t.value});
+ else if(d=='crng')bdDo(()=>{if(t.value=='i'){b.lo=0;b.hi=10;b.top='強い';b.bot='弱い'}else{b.lo=-5;b.hi=5;b.top='ポジティブ';b.bot='ネガティブ'}b.pts.forEach(p=>Object.keys(p.v||{}).forEach(k=>{p.v[k]=Math.max(b.lo,Math.min(b.hi,p.v[k]))}));bdPanel()})});
+
+
 document.execCommand('defaultParagraphSeparator',false,'p');setTool('pen');boot();
 </script></body></html>
